@@ -11,13 +11,13 @@ The **Sphere to Surface Distances** tool computes the closest distance from each
 <img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/prox_panel.png" /> 
 
 ### Selecting Objects for Analysis
-* Select first object, then click {{Button|Set Object 1}}.
-* Select second object, then click {{Button|Set Object 2}}.
+* Select first object, then click **Set Object 1**.
+* Select second object, then click **Set Object 2**.
 * Object order does not matter.
 
 
 ### Define Search Distance
-* Enter the desired search distance as the "Max Distance".  The computation will search for all distinct regions of the two object surfaces that are within this distance of each other.  See "d" in the image below.
+* Enter the desired search distance as the **Max Distance**.  The computation will search for all distinct regions of the two object surfaces that are within this distance of each other.  See "d" in the image below.
 
 <p align="center">
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/proximity_close_d.png" />
@@ -26,7 +26,7 @@ The **Sphere to Surface Distances** tool computes the closest distance from each
 ### Perform Calculation
 
 * Define the output file name and location where the interacting region surface areas will be exported.
-* Click {{Button|Compute Interactions}}.  Computation time grows exponentially with the number of vertices, so can take minutes (or even hours) for large objects.
+* Click **Compute Interactions**.  Computation time grows exponentially with the number of vertices, so can take minutes (or even hours) for large objects.
 
 
 ### Output
