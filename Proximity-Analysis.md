@@ -2,9 +2,10 @@ The **Proximity Analysis** module calculates the regions of two surfaces that ar
 
 The **Sphere to Surface Distances** tool computes the closest distance from each vesicle sphere to a synapse mesh. Outputs list of distances from each vesicle.
 
-<p align="right">
+<p align="center">
 <img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/prox_panel.png" /> 
 </p>
+
 
 # Proximity Analysis
 
@@ -48,6 +49,7 @@ The **Sphere to Surface Distances** tool computes the closest distance from each
 * **Note: Doubly counted overlapping regions**:
 ** The provided results consist of pairs of individual contiguous mesh regions from each object.  If a region on one object corresponds to two separate regions on the second object, its surface area will be included in two separate entries in the output file.  For this reason, summing the interacting surface areas may result in a greater overall surface area than the true area in space.  This may be the desired result, depending on the application.
 ** The last line of the output file provides the total non-overlapping surface area for each object.  (This total is created by joining all sub-regions and removing doubles.)
+<br><br>
 
 
 # Sphere to Surface Distances
