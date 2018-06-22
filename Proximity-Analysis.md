@@ -30,7 +30,7 @@ The [**Sphere to Surface Distances**](#sphere-to-surface-distances) tool compute
 
 ### Output
 
-* All interacting sub-regions of the two input objects will be created as children of the original objects.  The objects are initially not visible, but can be viewed individually, or all made visible using the [NeuroMorph Parent-Child Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools).  For example, see examples of interacting regions below.
+* All interacting sub-regions of the two input objects will be created as children of the original objects.  The objects are initially not visible, but can be viewed individually, or all made visible using the [NeuroMorph Parent-Child Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools).  For example, see pairs of interacting regions below.
 
 <p align="center">
 <img height="175px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/proximity_before.png" /> <img height="175px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/proximity_after.png" /> 
