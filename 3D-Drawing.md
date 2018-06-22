@@ -1,0 +1,3 @@
+The **3D Drawing** module allows the user to scroll through images stacks in all 3 dimensions, place spherical markers (vesicles) on images in 3D, and draw lines on images that can be constructed into both open surfaces (synapses) and closed surfaces (mitochondria) in 3D. Open surfaces with holes are handled.
+
+The **Retrieve Object from Image** module is an additional tool to aid in scene exploration and connectivity analysis when there are many hidden objects in the scene.
