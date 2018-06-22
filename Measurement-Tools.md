@@ -1,0 +1,3 @@
+This module measures surface areas, volumes, and lengths of regions of meshes specified by a user-defined selection of vertices.  New objects are created as children of the original mesh object, and the measurements are stored in appropriate property variables of these children objects in the Geometry Properties panel of the Object context (bottom right of the Blender interface, see below for details).  Measurements can be exported into a .csv file that can be read by Excel.  
+
+<p align="center"><img src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/measurements.png" /></p>
