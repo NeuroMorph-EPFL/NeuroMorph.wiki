@@ -57,7 +57,8 @@ The [**Sphere to Surface Distances**](#sphere-to-surface-distances) tool compute
 This tool computes the closest distance from the center of each sphere (vesicle) to a mesh surface (synapse).
 
 <p align="center">
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/syn_vsc_light.png" />
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/syn_vsc_light.png" /> 
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/graph_vscl_hist.png" />
 </p>
 
 ### Set-up
