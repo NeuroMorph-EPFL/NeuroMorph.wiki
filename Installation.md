@@ -1,5 +1,3 @@
-## Installing NeuroMorph
-
 Install [Blender](https://www.blender.org/).
 
 Download the desired NeuroMorph add-ons from the [NeuroMorph GitHub page](https://github.com/NeuroMorph-EPFL/NeuroMorph).
