@@ -1,7 +1,10 @@
+### NeuroMorph Documentation  
 [Home](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki)  
 [Installation](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Installation)  
-[3D Drawing](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing)  
-[Measurement Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Measurement-Tools)  
-[Center Lines and Cross Sections](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Center-Lines-and-Cross-Sections)  
-[Proximity Analysis](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Proximity-Analysis)  
-[Other Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools)
+
+### Modules  
+* [3D Drawing](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing)  
+* [Measurement Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Measurement-Tools)  
+* [Center Lines and Cross Sections](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Center-Lines-and-Cross-Sections)  
+* [Proximity Analysis](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Proximity-Analysis)  
+* [Other Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools)
