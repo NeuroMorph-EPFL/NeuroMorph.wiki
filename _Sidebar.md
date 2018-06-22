@@ -1,8 +1,8 @@
-### NeuroMorph Documentation  
+## NeuroMorph Documentation  
 [Home](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki)  
 [Installation](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Installation)  
 
-### Modules  
+#### Modules  
 * [3D Drawing](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing)  
 * [Measurement Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Measurement-Tools)  
 * [Center Lines and Cross Sections](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Center-Lines-and-Cross-Sections)  
