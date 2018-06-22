@@ -44,11 +44,11 @@ The [**Sphere to Surface Distances**](#sphere-to-surface-distances) tool compute
 * The output .csv file contains a column with the names of the sub-regions of the first object (eg ob1.001), their surface areas, the corresponding regions of the second object (eg ob2.027), their surface areas, and the centroid of the two regions.
 
 * **Note: Regions where Surface Area = 0**:  
-** Edges and vertices that are not part of any faces are removed at the end of the procedure.  This means that there may be a region of mesh faces on one object with no corresponding region on the second object, because the corresponding region consisted only of vertices or edges, so had a surface area of 0.
+  * Edges and vertices that are not part of any faces are removed at the end of the procedure.  This means that there may be a region of mesh faces on one object with no corresponding region on the second object, because the corresponding region consisted only of vertices or edges, so had a surface area of 0.
 
 * **Note: Doubly counted overlapping regions**:
-** The provided results consist of pairs of individual contiguous mesh regions from each object.  If a region on one object corresponds to two separate regions on the second object, its surface area will be included in two separate entries in the output file.  For this reason, summing the interacting surface areas may result in a greater overall surface area than the true area in space.  This may be the desired result, depending on the application.
-** The last line of the output file provides the total non-overlapping surface area for each object.  (This total is created by joining all sub-regions and removing doubles.)
+  * The provided results consist of pairs of individual contiguous mesh regions from each object.  If a region on one object corresponds to two separate regions on the second object, its surface area will be included in two separate entries in the output file.  For this reason, summing the interacting surface areas may result in a greater overall surface area than the true area in space.  This may be the desired result, depending on the application.
+  * The last line of the output file provides the total non-overlapping surface area for each object.  (This total is created by joining all sub-regions and removing doubles.)
 <br><br>
 
 
