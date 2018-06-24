@@ -44,23 +44,21 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
 
 ## Mark Points on Image (single click)
 
+* **Marker Prefix**:  Default name given to spherical marker objects.
 
-* '''Marker Prefix''':  Default name given to spherical marker objects.
+* **Add Marker**:  Add a spherical marker to the scene at the cursor location on the selected image.
+  * Adjust radius by setting **marker radius (microns)**.
+  * Shortcut: *alt-m*, works from scroll mode.
 
-* '''Add Marker''':  Add a spherical marker to the scene at the cursor location on the selected image.
-** Adjust radius by setting '''marker radius (microns)'''.
-** Shortcut:  {{Shortcut|alt|m}}, works from scroll mode.
+* **Coarse Markers**:  Create coarse marker spheres with fewer vertices, keep this checked when using scenes with many markers.
 
-* '''Coarse Markers''':  Create coarse marker spheres with fewer vertices, keep this checked when using scenes with many markers.
-
-[[File:markers.png|250px]]   [[File:markers2.png|250px]]
-
+<p align="center">
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/marking_vesicles1.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/marking_vesicles2.png" /> 
+</p>
+<br>
 
 
-
-== Draw Curves and Surfaces on Image (free draw) == 
-
-[[File:gp_drawing.png|250px|right]]  
+## Draw Curves and Surfaces on Image (free draw)
 
 * '''Surface Prefix''':  Default name given to surface objects.
 
