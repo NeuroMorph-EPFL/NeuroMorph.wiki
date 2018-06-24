@@ -76,7 +76,7 @@ Select a mesh object (assumed to be a number of possibly overlapping but distinc
 
 Select a mesh object (assumed to be a number of possibly distinct surface meshes joined into a single object) and a centerline object, then click **Project Surface Areas to Centerline**.  This will project the center of each individual surface polygon to the closest centerline vertex, and sum up the areas of the polygons projected to each vertex for a total projected surface area per vertex.  The total areas projected to each centerline vertex can be exported for analysis.
 
-The image shows the individual polygons on a surface that would be projected to the highlighted centerline vertex.
+The image on the right shows the individual polygons on a surface that would be projected to the highlighted centerline vertex.
 
 <p align="center">
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/syn_proj.png" /> 
@@ -133,7 +133,7 @@ Extract a sub-region of an axon by selecting two points from the centerline to b
 ## Centerlines from VMTK
 
 * Install VMTK as instructed on their [website](http://www.vmtk.org/download/).
-* From the command line, navigate to the folder containing your "mesh.vtp" file, then run the following two commands:
+* From the command line, navigate to the folder containing your "mesh.vtp" file, then run the following two commands:  
 ```vmtkcenterlines -ifile mesh.vtp -ofile tmp.vtp```  
 ```vmtksurfacewriter -mode ascii -ifile tmp.vtp -ofile centerline.vtp```  
 * Once the mesh loads in the VMTK viewer, 
