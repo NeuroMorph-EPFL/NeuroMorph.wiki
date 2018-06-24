@@ -60,15 +60,15 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
 
 ## Draw Curves and Surfaces on Image (free draw)
 
-* '''Surface Prefix''':  Default name given to surface objects.
+* **Surface Prefix**:  Default name given to surface objects.
 
-* '''Draw Object Outline''':  Draw curve on image surface using Blender's grease pencil.
-** Shortcut:  {{Shortcut|ctrl|d}}
-** From scroll mode both {{Shortcut|ctrl|d}} and simply {{Shortcut|d}} will work.
+* **Draw Object Outline**:  Draw curve on image surface using Blender's grease pencil.
+  * Shortcut: *ctrl-d*
+  * From scroll mode both *ctrl-d* and simply *d* will work.
 
-* '''Erase''' part of the curve if necessary and continue to draw to achieve the desired curve.
-** Shortcut:  {{Shortcut|ctrl|e}}
-** From scroll mode both {{Shortcut|ctrl|e}} and simply {{Shortcut|e}} will work.
+* **Erase** part of the curve if necessary and continue to draw to achieve the desired curve.
+  * Shortcut:  *ctrl-e*
+  * From scroll mode both *ctrl-e* and simply *e* will work.
 
 * '''Use This Curve''':  Once you are satisfied with the drawn curve, click to convert drawn curve to Blender mesh object curve.
 ** Shortcut:  {{Shortcut|ctrl|shift|d}} 
