@@ -3,6 +3,7 @@ This module processes centerlines of tubular structures, such as axons, as gener
 VMTK is only able to generate centerlines of "clean" meshes.  This add-on provides a tool to help clean meshes in Blender, but meshes with significant non-manifold self-intersecting regions may require non-trivial manual adjustments.  Alternately, an approximate centerline may be constructed by hand, and the functions of this add-on will still work.
 
 <p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Centerline_crosssections.png" /> 
 <img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_panel.png" /> 
 </p>
 
