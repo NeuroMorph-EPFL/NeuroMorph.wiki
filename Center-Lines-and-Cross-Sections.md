@@ -102,33 +102,29 @@ Clicking **Write Centerline Data** will export all the data that has been calcul
 The **Detect Boutons** button places colored spheres on centerline vertices whose cross-sections meet certain geometric criteria that might indicate the presence of a bouton (a swelling of the tubular structure).
 
 * *Increasing/decreasing cross-sectional surface area*: If the cross-sectional surface area is increasing or decreasing by at least a factor of **Area Change (ratio)** (eg 1.3 in the example below) over a distance of **Distance for Area Change** (eg 0.2 in the example below) along the axon, then red or green spheres are added to the centerline.  (The direction of increase is defined from the lowest to the highest centerline index.)
-  * A <span style="color:#339900">green</span> sphere indicates that somewhere over the next 0.2 distance along the centerline, there is a vertex whose cross-sectional surface area is at least 1.3 times *larger* than the surface area at the vertex with the green sphere.  If there are two green spheres in a row, this condition is true for each of them independently; the spheres do not mark the entire region of area increase, they only mark where the condition starts.
-  * A <span style="color:#990033">red</span> sphere indicates that somewhere over the next 0.2 distance along the centerline, there is a vertex whose cross-sectional surface area is at least 1.3 times *smaller*.
+  * A *green* sphere indicates that somewhere over the next 0.2 distance along the centerline, there is a vertex whose cross-sectional surface area is at least 1.3 times *larger* than the surface area at the vertex with the green sphere.  If there are two green spheres in a row, this condition is true for each of them independently; the spheres do not mark the entire region of area increase, they only mark where the condition starts.
+  * A *red* sphere indicates that somewhere over the next 0.2 distance along the centerline, there is a vertex whose cross-sectional surface area is at least 1.3 times *smaller*.
 
-* *Large cross-sectional radius*: If the maximum radius of the cross section at a vertex is greater than **Minimum Max Radius** (eg 0.2), then a <span style="color:#003399">blue</span> sphere is placed at the centerline vertex.  The radius is measured from the centroid of the cross section (the average location of all its vertices) to each of its vertices separately, and the maximum radius is defined as the largest of these distances.
+* *Large cross-sectional radius*: If the maximum radius of the cross section at a vertex is greater than **Minimum Max Radius** (eg 0.2), then a *blue* sphere is placed at the centerline vertex.  The radius is measured from the centroid of the cross section (the average location of all its vertices) to each of its vertices separately, and the maximum radius is defined as the largest of these distances.
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Bouton_markers.png" /> 
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Bouton_vol.png" />
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Bouton_markers.png" />
 </p>
 
 
 ## Extract Axon Regions Between Points
 
-Extract a sub-region of an axon by selecting two points from the centerline to bound it.  The volume of the region can then be calculated using the [https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/NeuroMorph/Measurement_Tools NeuroMorph Measurement Tools].  Select either two centerline vertices from Edit mode, or two centerline spheres as created with the {{Button|Detect Boutons}} button, then click {{Button|Extract Axon Regions Between Points}}.  This will create a new object that is a sub-region of the axon to which the centerline belongs, bounded by the cross sections from the two input points.
+Extract a sub-region of an axon by selecting two points from the centerline to bound it.  The volume of the region can then be calculated using the [NeuroMorph Measurement Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Measurement-Tools).  Select either two centerline vertices from Edit mode, or two centerline spheres as created with the **Detect Boutons** button, then click **Extract Axon Regions Between Points**.  This will create a new object that is a sub-region of the axon to which the centerline belongs, bounded by the cross sections from the two input points.
 
-* This tool uses the <b>Search Radius around Centerline Point</b> to determine the size of the planes it generates perpendicular to the centerline.  These planes are then joined into a box, and the the tool extracts the region of the axon mesh that is inside this box.  For particularly large boutons, the search radius value may need to be increased.
+* This tool uses the **Search Radius around Centerline Point** to determine the size of the planes it generates perpendicular to the centerline.  These planes are then joined into a box, and the the tool extracts the region of the axon mesh that is inside this box.  For particularly large boutons, the search radius value may need to be increased.
 
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Bouton_vol.png" />
+</p>
 
-
-<div style="clear: both"></div>
-
-</div>
 
 
 # VMTK Instructions for Computing Centerlines
-
-<div class="tableNormal">
 
 * Install VMTK as instructed on their [http://www.vmtk.org/download/ website].
 * From the command line, navigate to the folder containing your "mesh.vtp" file, and run the following script:
