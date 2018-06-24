@@ -70,18 +70,22 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
   * Shortcut:  *ctrl-e*
   * From scroll mode both *ctrl-e* and simply *e* will work.
 
+<p align="center">
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp_drawing.png" />
+</p>
+
 * **Use This Curve**:  Once you are satisfied with the drawn curve, click to convert drawn curve to Blender mesh object curve.
-** Shortcut:  *ctrl-shift-d* 
+  * Shortcut:  *ctrl-shift-d* 
 
 * **Convert Curve on Release**:  For faster annotations, check this box to convert drawn curve to mesh curve immediately on mouse release.
+
+<p align="center">
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp1.png" />
+</p>
 
 * **Drawing Precision**:  Adjust number of points to use when creating curves and surfaces (points per image length, eg 500).
 
 * **Closed Curve**:  Check this box if you are drawing closed tube-like surfaces.  Note that this add-on cannot handle branching.
-
-<p align="center">
-<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp_drawing.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp1.png" />
-</p>
 
 * **Construct Mesh Surface from Curves**:  Select several mesh curves, then click to combine them into a single smooth mesh surface.  For a smoother surface, use more individual curves.
 
