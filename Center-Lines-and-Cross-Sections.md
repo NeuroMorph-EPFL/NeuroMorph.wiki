@@ -63,20 +63,24 @@ Select a mesh object (assumed to be a number of possibly overlapping but distinc
 * This function only considers the centroid of each distinct object of the input mesh object.  Non-spherical objects can also be processed.  Distinct objects of the input mesh are determined using Blender's "Separate - By loose parts" function.
 
 <p align="center">
-<img height="300px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/vesicle_proj.png" /> 
-<img height="300px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/graph_vscl_ctrline.png" />
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/vesicle_proj.png" /> 
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/graph_vscl_ctrline.png" />
 </p>
 
 
 
 ## Project Surface Areas to Centerline
 
-Select a mesh object (assumed to be a number of possibly distinct surface meshes joined into a single object) and a centerline object, then click {{Button|Project Surface Areas to Centerline}}.  This will project the center of each individual surface polygon to the closest centerline vertex, and sum up the areas of the polygons projected to each vertex for a total projected surface area per vertex.  The image on the right shows the individual polygons on a surface that would be projected to the highlighted centerline vertex.
+Select a mesh object (assumed to be a number of possibly distinct surface meshes joined into a single object) and a centerline object, then click **Project Surface Areas to Centerline**.  This will project the center of each individual surface polygon to the closest centerline vertex, and sum up the areas of the polygons projected to each vertex for a total projected surface area per vertex.  The image on the right shows the individual polygons on a surface that would be projected to the highlighted centerline vertex.
 
-<div style="clear: both"></div>
+<p align="center">
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/syn_proj.png" /> 
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Proj_areas_straight_arrows.png" />
+</p>
 
 
-==Export Data==
+
+## Export Data
 
 Clicking {{Button|Write Centerline Data}} will export all the data that has been calculated to a csv file.  Data that may exist for each centerline vertex:
 
