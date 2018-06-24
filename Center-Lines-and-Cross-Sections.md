@@ -124,34 +124,32 @@ Extract a sub-region of an axon by selecting two points from the centerline to b
 
 
 
-# VMTK Instructions for Computing Centerlines
+# Instructions for Computing Centerlines
 
-* Install VMTK as instructed on their [http://www.vmtk.org/download/ website].
+## Centerlines from VMTK
+
+* Install VMTK as instructed on their [website](http://www.vmtk.org/download/).
 * From the command line, navigate to the folder containing your "mesh.vtp" file, and run the following script:
-  vmtkcenterlines -ifile mesh.vtp -ofile tmp.vtp; vmtksurfacewriter -mode ascii -ifile tmp.vtp -ofile centerline.vtp
+```vmtkcenterlines -ifile mesh.vtp -ofile tmp.vtp; vmtksurfacewriter -mode ascii -ifile tmp.vtp -ofile centerline.vtp```
 * Once the mesh loads in the VMTK viewer, 
-*# Position the mouse at one end point of the mesh, hit space, then hit q
-*# Position the mouse at the other end point, hit space, then hit q
-*# Wait for the file to be created: can take between a couple seconds to several minutes
+  * Position the mouse at one end point of the mesh, hit space, then hit q
+  * Position the mouse at the other end point, hit space, then hit q
+  * Wait for the file to be created: can take between a couple seconds to several minutes
 * Most of the VMTK text output can be ignored, unless it says "Target not reached" at the end before the final "Done executing vmtkcenterlines" report, in which case the output is not correct.
 * A file "centerline.vtp" will be created, which can be read back into Blender using the tools above.  The temporary file "tmp.vtp" can be deleted or ignored.
 
 Note:  if the above command does not work, try running it as two separate commands:
-  vmtkcenterlines -ifile mesh.vtp -ofile tmp.vtp
-  vmtksurfacewriter -mode ascii -ifile tmp.vtp -ofile centerline.vtp
+```vmtkcenterlines -ifile mesh.vtp -ofile tmp.vtp  
+vmtksurfacewriter -mode ascii -ifile tmp.vtp -ofile centerline.vtp```
 
-Complete instructions can be found on the [http://www.vmtk.org/tutorials/Centerlines.html VMTK Computing Centerlines] website.
-
-</div>
+Complete instructions can be found on the [VMTK Computing Centerlines](http://www.vmtk.org/tutorials/Centerlines.html) website.
 
 
-=A Method for Manually Creating or Extending Centerlines=
-
-<div class="tableNormal">
+## A Method for Manually Creating or Extending Centerlines
 
 * Given at least one line segment, click and drag end point to the desired final locations (end points of the mesh).
-* Use {{Menu|Mesh Tools|Subdivide}} to get more vertices; adjust their locations as necessary.
-* Use {{Menu|Mesh Tools|Remove Doubles}} with a non-zero "Merge Distance" to achieve the vertex spacing of your choice.
-* Once the desired centerline is achieved, {{Button|Update Centerline}} must be clicked.
+* Use *Mesh Tools - Subdivide* to get more vertices; adjust their locations as necessary.
+* Use *Mesh Tools - Remove Doubles* with a non-zero "Merge Distance" to achieve the vertex spacing of your choice.
+* Once the desired centerline is achieved, **Update Centerline** must be clicked.
 
-{{Note|Note about centerline precision|Extreme precision of centerline vertices is not required.  As long as the centerline runs near the middle of the mesh with near-evenly spaced vertices, the tools in this add-on will function sufficiently well.  The centerline must always be completely in the interior of the mesh.}}
+**Note about centerline precision**: Extreme precision of centerline vertices is not required.  As long as the centerline runs near the middle of the mesh with near-evenly spaced vertices, the tools in this add-on will function sufficiently well.  The centerline must always be completely in the interior of the mesh.
