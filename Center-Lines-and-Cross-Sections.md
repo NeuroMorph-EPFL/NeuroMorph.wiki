@@ -38,33 +38,38 @@ Click **Load Centerline from vtp**, navigate to the "centerline.vtp" file, click
 
 ## Get Cross-sectional Surface Areas
 
-Select a mesh and its corresponding centerline object, then click {{Button|Get Cross-sectional Surface Areas}}.  This will create a cross sectional surface of the mesh at every centerline vertex.
+Select a mesh and its corresponding centerline object, then click **Get Cross-sectional Surface Areas**.  This will create a cross sectional surface of the mesh at every centerline vertex.  The areas of these cross sections can be exported for analysis.
 
-* This function uses the <b>Search Radius around Centerline Point</b> to determine the size of the planes it generates perpendicular to the centerline, whose intersections with the mesh result in the cross-sectional areas.  This value should generally be at least twice the expected maximum radius of the tubular mesh.  When this value is too small, irregular geometry can result in the intersecting plane not reaching all the way from the centerline to the mesh in every direction, and the function will fail.  Using a value that is too large will significantly increase processing time.
+* This function uses the **Search Radius around Centerline Point** to determine the size of the planes it generates perpendicular to the centerline, whose intersections with the mesh result in the cross-sectional areas.  This value should generally be at least twice the expected maximum radius of the tubular mesh.  When this value is too small, irregular geometry can result in the intersecting plane not reaching all the way from the centerline to the mesh in every direction, and the function will fail.  Using a value that is too large will significantly increase processing time.
 
-<div style="clear: both"></div>
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Centerline_crosssections_full.png" /> 
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/graph_SA.png" />
+</p>
 
 
-==Get Maximum Radius of each Cross Section==
 
-Select a centerline object whose cross sections have already been computed via the above button, then click {{Button|Get Maximum Radius of each Cross Section}}.  This will calculate the maximum radius of each cross section object, and store the values internally, to be provided on export.
+## Get Maximum Radius of each Cross Section
+
+Select a centerline object whose cross sections have already been computed via the above button, then click **Get Maximum Radius of each Cross Section**.  This will calculate the maximum radius of each cross section object, and store the values internally, to be provided on export.
 
 * The radius is measured from the centroid of the cross section (the average location of all its vertices) to each of its vertices separately.  The location of the intersection of the centerline and the cross section does not affect this calculation.  The maximum radius is defined as the largest of these radius distances.
 
 
 
-[[File:Ctrline_vesicles.png|right|250px]]
-==Project Spheres to Centerline==
+## Project Spheres to Centerline
 
-Select a mesh object (assumed to be a number of possibly overlapping but distinct spherical meshes joined into a single object, where the spheres may represent objects such as vesicles) and a centerline object, then click {{Button|Project Spheres to Centerline}}.  This will project the center of each individual sphere to the closest centerline vertex, and count the number of spheres projected to each vertex.
+Select a mesh object (assumed to be a number of possibly overlapping but distinct spherical meshes joined into a single object, where the spheres may represent objects such as vesicles) and a centerline object, then click **Project Spheres to Centerline**.  This will project the center of each individual sphere to the closest centerline vertex, and count the number of spheres projected to each vertex.
 * This function only considers the centroid of each distinct object of the input mesh object.  Non-spherical objects can also be processed.  Distinct objects of the input mesh are determined using Blender's "Separate - By loose parts" function.
 
-<div style="clear: both"></div>
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/vesicle_proj.png" /> 
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/graph_vscl_ctrline.png" />
+</p>
 
 
 
-[[File:proj_areas.png|right|200px]]
-==Project Surface Areas to Centerline==
+## Project Surface Areas to Centerline
 
 Select a mesh object (assumed to be a number of possibly distinct surface meshes joined into a single object) and a centerline object, then click {{Button|Project Surface Areas to Centerline}}.  This will project the center of each individual surface polygon to the closest centerline vertex, and sum up the areas of the polygons projected to each vertex for a total projected surface area per vertex.  The image on the right shows the individual polygons on a surface that would be projected to the highlighted centerline vertex.
 
