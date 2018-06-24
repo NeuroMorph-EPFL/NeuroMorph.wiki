@@ -70,26 +70,28 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
   * Shortcut:  *ctrl-e*
   * From scroll mode both *ctrl-e* and simply *e* will work.
 
-* '''Use This Curve''':  Once you are satisfied with the drawn curve, click to convert drawn curve to Blender mesh object curve.
-** Shortcut:  {{Shortcut|ctrl|shift|d}} 
+* **Use This Curve**:  Once you are satisfied with the drawn curve, click to convert drawn curve to Blender mesh object curve.
+** Shortcut:  *ctrl-shift-d* 
 
-[[File:gp1.png|250px|right]]
+* **Convert Curve on Release**:  For faster annotations, check this box to convert drawn curve to mesh curve immediately on mouse release.
 
-* '''Convert Curve on Release''':  For faster annotations, check this box to convert drawn curve to mesh curve immediately on mouse release.
+* **Drawing Precision**:  Adjust number of points to use when creating curves and surfaces (points per image length, eg 500).
 
-* '''Drawing Precision''':  Adjust number of points to use when creating curves and surfaces (points per image length, eg 500).
+* **Closed Curve**:  Check this box if you are drawing closed tube-like surfaces.  Note that this add-on cannot handle branching.
 
-* '''Closed Curve''':  Check this box if you are drawing closed tube-like surfaces.  Note that this add-on cannot handle branching.
+<p align="center">
+<img hsrc="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp_drawing.png" /> <img hsrc="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp1.png" />
+</p>
 
-* '''Construct Mesh Surface from Curves''':  Select several mesh curves, then click to combine them into a single smooth mesh surface.  For a smoother surface, use more individual curves.
+* **Construct Mesh Surface from Curves**:  Select several mesh curves, then click to combine them into a single smooth mesh surface.  For a smoother surface, use more individual curves.
 
-[[File:gp2.png|264px]]   [[File:gp3.png|150px]]
+<p align="center">
+<img hsrc="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp2.png" /> <img hsrc="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp3.png" />
+</p>
+<br>
 
 
-
-== Surfaces with Holes == 
-
-[[File:hole1.png|250px|right]]
+## Surfaces with Holes 
 
 * The 2D surface construction tool is able to handle any number of holes in the surface mesh.
 
