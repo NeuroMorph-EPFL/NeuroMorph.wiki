@@ -129,8 +129,8 @@ Extract a sub-region of an axon by selecting two points from the centerline to b
 ## Centerlines from VMTK
 
 * Install VMTK as instructed on their [website](http://www.vmtk.org/download/).
-* From the command line, navigate to the folder containing your "mesh.vtp" file, and run the following script:
-```vmtkcenterlines -ifile mesh.vtp -ofile tmp.vtp; vmtksurfacewriter -mode ascii -ifile tmp.vtp -ofile centerline.vtp```
+* From the command line, navigate to the folder containing your "mesh.vtp" file, and run the following script:  
+```vmtkcenterlines -ifile mesh.vtp -ofile tmp.vtp; vmtksurfacewriter -mode ascii -ifile tmp.vtp -ofile centerline.vtp```  
 * Once the mesh loads in the VMTK viewer, 
   * Position the mouse at one end point of the mesh, hit space, then hit q
   * Position the mouse at the other end point, hit space, then hit q
@@ -139,10 +139,10 @@ Extract a sub-region of an axon by selecting two points from the centerline to b
 * A file "centerline.vtp" will be created, which can be read back into Blender using the tools above.  The temporary file "tmp.vtp" can be deleted or ignored.
 
 Note:  if the above command does not work, try running it as two separate commands:
-```vmtkcenterlines -ifile mesh.vtp -ofile tmp.vtp  
-vmtksurfacewriter -mode ascii -ifile tmp.vtp -ofile centerline.vtp```
+```vmtkcenterlines -ifile mesh.vtp -ofile tmp.vtp```  
+```vmtksurfacewriter -mode ascii -ifile tmp.vtp -ofile centerline.vtp```
 
-Complete instructions can be found on the [VMTK Computing Centerlines](http://www.vmtk.org/tutorials/Centerlines.html) website.
+Complete instructions can be found on the [VMTK Computing Centerlines website](http://www.vmtk.org/tutorials/Centerlines.html).
 
 
 ## A Method for Manually Creating or Extending Centerlines
