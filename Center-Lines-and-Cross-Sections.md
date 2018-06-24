@@ -5,18 +5,18 @@ VMTK is only able to generate centerlines of "clean" meshes.  This add-on provid
 
 ## Clean and Export Mesh for Processing in VMTK
 
-* Delete all children of mesh to be processed (see [NeuroMorph_Parent_Child_Tools add-on](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#Parent-Child-Tools).  
+* Delete all children of mesh to be processed (see [NeuroMorph_Parent_Child_Tools add-on](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#parent-child-tools).  
 * Select the tubular mesh and click **Clean Mesh for Processing​**.  This will delete any problematic non-manifold regions from the mesh, and fill in the holes with smooth surfaces.  Such regions often result from the mesh generation process, but can prevent VMTK from processing.
   * Modified vertices are returned in a selected state (highlighted orange in Edit mode), so that you can easily see where modifications have been made.
   * If the function deletes any large pieces of the mesh, you will have to undo and clean those regions of the mesh by hand, then try this button again until it works.  
   * If this function deletes large pieces of the mesh, it is very likely that VMTK also will not be able to process the mesh as it is, and you will have to clean the mesh by hand enough so that this function is able to run without deleting any important parts of the mesh.
 * Select the mesh and click **Write Mesh to vtp**. This will bring up a window where you can choose where to save the vtp file.  Make sure it is called "mesh.vtp".
-* See [VMTK Instructions for Computing Centerlines](link) section below for instructions on how to get the centerline using VMTK.
+* See [VMTK Instructions for Computing Centerlines](vmtk-instructions-for-computing-centerlines) section below for instructions on how to get the centerline using VMTK.
 
 
 
 
-==Load Centerline File from VMTK==
+## Load Centerline File from VMTK
 
 [[File:Centerline_thick.png|right|250px]]
 Click {{Button|Load Centerline from vtp}}, navigate to the "centerline.vtp" file, click "Load centerline from vtp file".
@@ -108,7 +108,7 @@ Extract a sub-region of an axon by selecting two points from the centerline to b
 </div>
 
 
-=VMTK Instructions for Computing Centerlines=
+# VMTK Instructions for Computing Centerlines
 
 <div class="tableNormal">
 
