@@ -63,8 +63,8 @@ Select a mesh object (assumed to be a number of possibly overlapping but distinc
 * This function only considers the centroid of each distinct object of the input mesh object.  Non-spherical objects can also be processed.  Distinct objects of the input mesh are determined using Blender's "Separate - By loose parts" function.
 
 <p align="center">
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/vesicle_proj.png" /> 
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/graph_vscl_ctrline.png" />
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/vesicle_proj.png" /> 
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/graph_vscl_ctrline.png" />
 </p>
 
 
@@ -82,7 +82,7 @@ Select a mesh object (assumed to be a number of possibly distinct surface meshes
 
 ## Export Data
 
-Clicking {{Button|Write Centerline Data}} will export all the data that has been calculated to a csv file.  Data that may exist for each centerline vertex:
+Clicking **Write Centerline Data** will export all the data that has been calculated to a csv file.  Data that may exist for each centerline vertex:
 
 * Length from endpoint along the centerline (always provided)
 * Minimum radius of mesh (comes from VMTK, will be lost if centerline has been adjusted by hand)
@@ -93,8 +93,8 @@ Clicking {{Button|Write Centerline Data}} will export all the data that has been
 
 
 
-[[File:bouton_markers.png|right|200px]]
-==Detect Boutons (Experimental)==
+
+## Detect Boutons (Experimental)
 
 The {{Button|Detect Boutons}} button places colored spheres on centerline vertices whose cross-sections meet certain geometric criteria that might indicate the presence of a bouton (a swelling of the tubular structure).
 
