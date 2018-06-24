@@ -18,7 +18,7 @@ VMTK is only able to generate centerlines of "clean" meshes.  This add-on provid
   * If the function deletes any large pieces of the mesh, you will have to undo and clean those regions of the mesh by hand, then try this button again until it works.  
   * If this function deletes large pieces of the mesh, it is very likely that VMTK also will not be able to process the mesh as it is, and you will have to clean the mesh by hand enough so that this function is able to run without deleting any important parts of the mesh.
 * Select the mesh and click **Write Mesh to vtp**. This will bring up a window where you can choose where to save the vtp file.  Make sure it is called "mesh.vtp".
-* See [VMTK Instructions for Computing Centerlines](vmtk-instructions-for-computing-centerlines) section below for instructions on how to get the centerline using VMTK.
+* See the [Instructions for Computing Centerlines](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Center-Lines-and-Cross-Sections#instructions-for-computing-centerlines) section below for instructions on how to get the centerline using VMTK, or optionally to create one by hand.
 
 
 
@@ -121,7 +121,7 @@ Extract a sub-region of an axon by selecting two points from the centerline to b
 <p align="center">
 <img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Bouton_vol.png" />
 </p>
-
+<br><br>
 
 
 # Instructions for Computing Centerlines
@@ -129,18 +129,15 @@ Extract a sub-region of an axon by selecting two points from the centerline to b
 ## Centerlines from VMTK
 
 * Install VMTK as instructed on their [website](http://www.vmtk.org/download/).
-* From the command line, navigate to the folder containing your "mesh.vtp" file, and run the following script:  
-```vmtkcenterlines -ifile mesh.vtp -ofile tmp.vtp; vmtksurfacewriter -mode ascii -ifile tmp.vtp -ofile centerline.vtp```  
+* From the command line, navigate to the folder containing your "mesh.vtp" file, then run the following two commands:
+```vmtkcenterlines -ifile mesh.vtp -ofile tmp.vtp```  
+```vmtksurfacewriter -mode ascii -ifile tmp.vtp -ofile centerline.vtp```  
 * Once the mesh loads in the VMTK viewer, 
   * Position the mouse at one end point of the mesh, hit space, then hit q
   * Position the mouse at the other end point, hit space, then hit q
   * Wait for the file to be created: can take between a couple seconds to several minutes
 * Most of the VMTK text output can be ignored, unless it says "Target not reached" at the end before the final "Done executing vmtkcenterlines" report, in which case the output is not correct.
 * A file "centerline.vtp" will be created, which can be read back into Blender using the tools above.  The temporary file "tmp.vtp" can be deleted or ignored.
-
-Note:  if the above command does not work, try running it as two separate commands:
-```vmtkcenterlines -ifile mesh.vtp -ofile tmp.vtp```  
-```vmtksurfacewriter -mode ascii -ifile tmp.vtp -ofile centerline.vtp```
 
 Complete instructions can be found on the [VMTK Computing Centerlines website](http://www.vmtk.org/tutorials/Centerlines.html).
 
