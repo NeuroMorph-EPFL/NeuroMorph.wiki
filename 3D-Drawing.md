@@ -6,40 +6,43 @@ The **3D Drawing** module allows the user to scroll through images stacks in all
 
 The **Retrieve Object from Image** module is an additional tool to aid in scene exploration and connectivity analysis when there are many hidden objects in the scene.
 
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/3D_drawing_panel.png" /> 
+</p>
+<br>
 
 
 ## Navigating with the Image Stack Ladder
 
-This tool allows the user to load, scroll through, and draw on images in 3D image stacks.  A standard image stack (images in the X-Y plane are stacked in the Z dimension) must always be loaded; X- and Y- stacks can optionally also be used.  The tool will create a red '''Image Stack Ladder''', which is a column the height of the image stack, with a vertex in the ladder for every image plane.  This object allows the user to navigate through the images by clicking on any vertex and displaying the image at that point.  Once an image is loaded, the stack can be scrolled through with the mouse scroll wheel.
+This tool allows the user to load, scroll through, and draw on images in 3D image stacks.  A standard image stack (images in the X-Y plane are stacked in the Z dimension) must always be loaded; X- and Y- stacks can optionally also be used.  The tool will create a red "Image Stack Ladder" object, which is a column the height of the image stack, with a vertex in the ladder for every image plane.  This object allows the user to navigate through the images by clicking on any vertex and displaying the image at that point.  Once an image is loaded, the stack can be scrolled through with the mouse scroll wheel.
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/ISL1.png" /> <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/ISL2.png" /> 
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/ISL1.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/ISL2.png" /> 
 </p>
+<br>
 
 
-[[File:3D_drawing_panel.png|right]]
+## Display Images from Stack
 
-== Display Images from Stack == 
+* **Image Stack Dimensions (microns)**: The x-, y-, and z-dimensions of the original image stack used to obtain the mesh objects, in microns. (Must be consistent with the imported meshes, else the images will display incorrectly.)
 
-* '''Image Stack Dimensions (microns)''': The x-, y-, and z-dimensions of the original image stack used to obtain the mesh objects, in microns. (Must be consistent with the imported meshes, else the images will display incorrectly.)
+* **Source Z**: Click to navigate to the folder containing the images of the original image stack (the Z-dimension).
+  * Optionally, also add image stacks in the X- and/or Y- dimensions, to be able to visualize images in all 3 dimensions.
+  * The X and Y image stacks can be generated using the provided [Generate 3D Image Stacks](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#generate-3d-image-stacks) macro for [Fiji](https://fiji.sc/).
 
-* '''Source Z''': Click to navigate to the folder containing the images of the original image stack (the Z-dimension).
-** Optionally, also add image stacks in the X- and Y- dimensions, to be able to visualize images in all 3 dimensions.
-** The X and Y image stacks can be generated using the Fiji macro Generate_3D_image_stacks.ijm provided on our GitHub page.
+* **Show Image at Vertex**:  Displays image plane(s) from stack at the location of highlighted mesh point (in Edit mode), either from the Image Stack Ladder or from any scene object.  Can display multiple images at once.  (It is not recommended to click this button with more than just a few highlighted points.)
+  * Check the **Center to Image** box to center the view to the new image.
 
-* '''Show Image at Vertex''':  Displays image plane(s) from stack at the location of highlighted mesh point (in Edit mode), either from the Image Stack Ladder or from any scene object.  Can display multiple images at once.  (It is not recommended to click this button with more than just a few highlighted points.)
-** Check the '''Center to Image''' box to center the view to the new image.
+* **Scroll Through Image Stack**:  From an active image, use the mouse scroll wheel to scroll through the image stack and have the images displayed at their proper locations superimposed on the mesh objects.  (Shortcut: *ctrl-y*)
+  * Can add markers, draw and erase on images from scroll mode.
+  * Optionally scroll through the image stack faster by pressing shift while scrolling, moving the image by the **shift step** instead of 1.
 
-* '''Scroll Through Image Stack''':  From an active image, use the mouse scroll wheel to scroll through the image stack and have the images displayed at their proper locations superimposed on the mesh objects.  (Shortcut:  {{Shortcut|ctrl|y}})
-** Can add markers, draw and erase on images from scroll mode.
-** Optionally scroll through the image stack faster by pressing shift while scrolling, moving the image by the '''shift step''' instead of 1.
-
-* '''Include images in render''':  Must be checked to have images rendered as visible textured planes in an animation.
-
+* **Include images in render**:  Must be checked to have images rendered as visible textured planes in an animation.
+<br>
 
 
 
-== Mark Points on Image (single click) == 
+## Mark Points on Image (single click)
 
 
 * '''Marker Prefix''':  Default name given to spherical marker objects.
