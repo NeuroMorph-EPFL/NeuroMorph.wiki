@@ -63,8 +63,8 @@ Select a mesh object (assumed to be a number of possibly overlapping but distinc
 * This function only considers the centroid of each distinct object of the input mesh object.  Non-spherical objects can also be processed.  Distinct objects of the input mesh are determined using Blender's "Separate - By loose parts" function.
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/vesicle_proj.png" /> 
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/graph_vscl_ctrline.png" />
+<img height="300px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/vesicle_proj.png" /> 
+<img height="300px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/graph_vscl_ctrline.png" />
 </p>
 
 
