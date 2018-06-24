@@ -1,6 +1,6 @@
 *This documentation is in progress.  For now please refer to the [NeuroMorph documentation on the Blender wiki](https://en.blender.org/index.php/Extensions:2.6/Py/Scripts/NeuroMorph).*
 
-This wiki contains installation and usage instructions for the NeuroMorph Analysis and Visualization Toolkit.  
+This wiki contains installation and usage instructions for the **NeuroMorph Analysis and Visualization Toolkit**.  
 
 The toolkit has been developed as a series of add-ons for the [Blender](https://www.blender.org/) 3D modeling software.
 
