@@ -19,7 +19,7 @@ VMTK is only able to generate centerlines of "clean" meshes.  This add-on provid
   * If this function deletes large pieces of the mesh, it is very likely that VMTK also will not be able to process the mesh as it is, and you will have to clean the mesh by hand enough so that this function is able to run without deleting any important parts of the mesh.
 * Select the mesh and click **Write Mesh to vtp**. This will bring up a window where you can choose where to save the vtp file.  Make sure it is called "mesh.vtp".
 * See the [Instructions for Computing Centerlines](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Center-Lines-and-Cross-Sections#instructions-for-computing-centerlines) section below for instructions on how to get the centerline using VMTK, or optionally to create one by hand.
-
+<br>
 
 
 
@@ -36,7 +36,7 @@ Click **Load Centerline from vtp**, navigate to the "centerline.vtp" file, click
 <p align="center">
 <img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Centerline_bright.png" />
 </p>
-
+<br>
 
 
 ## Get Cross-sectional Surface Areas
