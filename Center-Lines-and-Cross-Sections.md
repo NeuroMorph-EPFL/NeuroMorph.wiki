@@ -2,10 +2,13 @@ This module processes centerlines of tubular structures, such as axons, as gener
 
 VMTK is only able to generate centerlines of "clean" meshes.  This add-on provides a tool to help clean meshes in Blender, but meshes with significant non-manifold self-intersecting regions may require non-trivial manual adjustments.  Alternately, an approximate centerline may be constructed by hand, and the functions of this add-on will still work.
 
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_panel.png" /> 
+</p>
 
 ## Clean and Export Mesh for Processing in VMTK
 
-* Delete all children of mesh to be processed (see [NeuroMorph_Parent_Child_Tools add-on](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#parent-child-tools).  
+* Delete all children of mesh to be processed (see the [NeuroMorph_Parent_Child_Tools add-on](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#parent-child-tools)).
 * Select the tubular mesh and click **Clean Mesh for Processing​**.  This will delete any problematic non-manifold regions from the mesh, and fill in the holes with smooth surfaces.  Such regions often result from the mesh generation process, but can prevent VMTK from processing.
   * Modified vertices are returned in a selected state (highlighted orange in Edit mode), so that you can easily see where modifications have been made.
   * If the function deletes any large pieces of the mesh, you will have to undo and clean those regions of the mesh by hand, then try this button again until it works.  
