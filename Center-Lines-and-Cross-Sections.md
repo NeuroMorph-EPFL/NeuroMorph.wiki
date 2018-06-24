@@ -49,7 +49,7 @@ Select a mesh and its corresponding centerline object, then click **Get Cross-se
 <img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Centerline_crosssections_full.png" /> 
 <img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/graph_SA.png" />
 </p>
-
+<br>
 
 
 ## Get Maximum Radius of each Cross Section
@@ -57,29 +57,32 @@ Select a mesh and its corresponding centerline object, then click **Get Cross-se
 Select a centerline object whose cross sections have already been computed via the above button, then click **Get Maximum Radius of each Cross Section**.  This will calculate the maximum radius of each cross section object, and store the values internally, to be provided on export.
 
 * The radius is measured from the centroid of the cross section (the average location of all its vertices) to each of its vertices separately.  The location of the intersection of the centerline and the cross section does not affect this calculation.  The maximum radius is defined as the largest of these radius distances.
-
+<br>
 
 
 ## Project Spheres to Centerline
 
-Select a mesh object (assumed to be a number of possibly overlapping but distinct spherical meshes joined into a single object, where the spheres may represent objects such as vesicles) and a centerline object, then click **Project Spheres to Centerline**.  This will project the center of each individual sphere to the closest centerline vertex, and count the number of spheres projected to each vertex.
+Select a mesh object (assumed to be a number of possibly overlapping but distinct spherical meshes joined into a single object, where the spheres may represent objects such as vesicles) and a centerline object, then click **Project Spheres to Centerline**.  This will project the center of each individual sphere to the closest centerline vertex, and count the number of spheres projected to each vertex.  The total numbers of spheres projected to each centerline vertex can be exported for analysis.
 * This function only considers the centroid of each distinct object of the input mesh object.  Non-spherical objects can also be processed.  Distinct objects of the input mesh are determined using Blender's "Separate - By loose parts" function.
 
 <p align="center">
 <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/vesicle_proj.png" /> 
 <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/graph_vscl_ctrline.png" />
 </p>
-
+<br>
 
 
 ## Project Surface Areas to Centerline
 
-Select a mesh object (assumed to be a number of possibly distinct surface meshes joined into a single object) and a centerline object, then click **Project Surface Areas to Centerline**.  This will project the center of each individual surface polygon to the closest centerline vertex, and sum up the areas of the polygons projected to each vertex for a total projected surface area per vertex.  The image on the right shows the individual polygons on a surface that would be projected to the highlighted centerline vertex.
+Select a mesh object (assumed to be a number of possibly distinct surface meshes joined into a single object) and a centerline object, then click **Project Surface Areas to Centerline**.  This will project the center of each individual surface polygon to the closest centerline vertex, and sum up the areas of the polygons projected to each vertex for a total projected surface area per vertex.  The total areas projected to each centerline vertex can be exported for analysis.
+
+The image shows the individual polygons on a surface that would be projected to the highlighted centerline vertex.
 
 <p align="center">
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/syn_proj.png" /> 
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Proj_areas_straight_arrows.png" />
 </p>
+<br>
 
 
 
@@ -93,7 +96,7 @@ Clicking **Write Centerline Data** will export all the data that has been calcul
 * Maximum radius of mesh
 * Number of spheres projected
 * Sum of surface areas projected
-
+<br><br>
 
 
 
@@ -110,6 +113,7 @@ The **Detect Boutons** button places colored spheres on centerline vertices whos
 <p align="center">
 <img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Bouton_markers.png" />
 </p>
+<br>
 
 
 ## Extract Axon Regions Between Points
@@ -140,7 +144,7 @@ Extract a sub-region of an axon by selecting two points from the centerline to b
 * A file "centerline.vtp" will be created, which can be read back into Blender using the tools above.  The temporary file "tmp.vtp" can be deleted or ignored.
 
 Complete instructions can be found on the [VMTK Computing Centerlines website](http://www.vmtk.org/tutorials/Centerlines.html).
-
+<br>
 
 ## A Method for Manually Creating or Extending Centerlines
 
