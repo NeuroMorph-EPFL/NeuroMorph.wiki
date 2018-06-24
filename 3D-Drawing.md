@@ -80,13 +80,13 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
 * **Closed Curve**:  Check this box if you are drawing closed tube-like surfaces.  Note that this add-on cannot handle branching.
 
 <p align="center">
-<img hsrc="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp_drawing.png" /> <img hsrc="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp1.png" />
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp_drawing.png" /> <img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp1.png" />
 </p>
 
 * **Construct Mesh Surface from Curves**:  Select several mesh curves, then click to combine them into a single smooth mesh surface.  For a smoother surface, use more individual curves.
 
 <p align="center">
-<img hsrc="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp2.png" /> <img hsrc="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp3.png" />
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp2.png" /> <img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp3.png" />
 </p>
 <br>
 
