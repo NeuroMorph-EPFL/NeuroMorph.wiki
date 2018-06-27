@@ -44,6 +44,8 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
 
 ## Mark Points on Image (single click)
 
+Place spheres of any size on images with a single click.
+
 * **Marker Prefix**:  Default name given to spherical marker objects.
 
 * **Add Marker**:  Add a spherical marker to the scene at the cursor location on the selected image.
@@ -59,6 +61,8 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
 
 
 ## Draw Curves and Surfaces on Image (free draw)
+
+Draw curves on an image with a pencil, combine several curves into a surface.
 
 * **Surface Prefix**:  Default name given to surface objects.
 
@@ -101,16 +105,19 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
 
 * To "draw" a hole, simply draw the surface curves that are on either side of the hole, leaving a gap where the hole should be.  Both sides of the hole must be drawn on the same image slice (see red curves on the right), otherwise the tool will not recognize the two curves as being on either side of a single hole.  
 
-* Select all curves and click 'Construct Mesh Surface from Curves' as before. 
+* Select all curves and click **Construct Mesh Surface from Curves** as before. 
 
-[[File:hole2.png|250px|center]]
+<p align="center">
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Hole1.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Hole2.png" />
+</p>
+<br>
 
 
-== Closed Surfaces (Tubes) == 
+## Closed Surfaces (Tubes)
 
-* It is also possible to draw and construct closed tubular surfaces.  Check the '''Closed Curve''' check box before drawing.
+* It is also possible to draw and construct closed tubular surfaces.  Check the **Closed Curve** check box before drawing.
 
-* After a tubular mesh surface is constructed from its curves, the ends of the tube will be open.  To close off these ends, for example to construct a mitochondria, click '''Close Open Tube'''.
+* After a tubular mesh surface is constructed from its curves, the ends of the tube will be open.  To close off these ends, for example to construct a mitochondria, click **Close Open Tube**.
 
 * The tool cannot handle branching tubes at this time.
 
