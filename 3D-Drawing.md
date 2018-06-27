@@ -129,7 +129,7 @@ Draw curves on an image, combine several curves into a surface.
 <br>
 
 
-## Mesh Transparency 
+## Mesh Transparency and Color
 
 * **Add Transparency**:  Define transparency and color of selected object.  Provides alpha (transparency) and color boxes for user input.
 
@@ -141,18 +141,22 @@ Draw curves on an image, combine several curves into a surface.
 
 # Retrieve Object from Image
 
-[[File:retrieve_obj.png‎ | right]]
+Select a grid point on an image and make visible any objects in the scene that contain that point that are currently hidden.
 
-Users can select a grid point on an image and make visible any scene objects that exist around that point that are currently hidden.
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/retrieve_obj_panel.png" /> 
+</p>
 
-* '''Display Grid''':  Overlays a grid of ''nx'' by ''ny'' points on the active image.  (For images from the X or Y image stacks, nz is also used.)
+**Display Grid**:  Overlays a grid of **nx** by **ny** points on the active image.  (For images from the X or Y image stacks, **nz** is also used.)
 
-* '''Display Object at Selected Vertex''':  Makes visible all objects that contain the currently selected grid point(s) (in Edit mode).  If objects are stored in separate layers, they will be made visible in their respective layers.  (It is not recommended to click this button with the entire grid highlighted.)
+* **Display Object at Selected Vertex**:  Makes visible all objects that contain the currently selected grid point(s) (in Edit mode).  If objects are stored in separate layers, they will be made visible in their respective layers.  (It is not recommended to click this button with the entire grid highlighted.)
 
-[[File:imagegrid_highlighted.png|269px]] [[File:objectretrieved.png|300px]]
+[[imagegrid_highlighted.png|269px]] [[objectretrieved.png|300px]]
 
-* '''Show Names''':  Displays the names of currently selected objects in the scene and their child objects.
+<p align="center">
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/imagegrid_highlighted.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Objectretrieved.png" />
+</p>
 
-* '''Hide Names''': Hides the names of currently selected objects in the scene and their child objects.
+* **Show Names**:  Displays the names of currently selected objects in the scene and their child objects.
 
-
+* **Hide Names**: Hides the names of currently selected objects in the scene and their child objects.
