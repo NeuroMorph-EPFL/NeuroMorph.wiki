@@ -147,7 +147,7 @@ Select a grid point on an image and make visible any objects in the scene that c
 <img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/retrieve_obj_panel.png" /> 
 </p>
 
-**Display Grid**:  Overlays a grid of **nx** by **ny** points on the active image.  (For images from the X or Y image stacks, **nz** is also used.)
+* **Display Grid**:  Overlays a grid of **nx** by **ny** points on the active image.  (For images from the X or Y image stacks, **nz** is also used.)
 
 * **Display Object at Selected Vertex**:  Makes visible all objects that contain the currently selected grid point(s) (in Edit mode).  If objects are stored in separate layers, they will be made visible in their respective layers.  (It is not recommended to click this button with the entire grid highlighted.)
 
