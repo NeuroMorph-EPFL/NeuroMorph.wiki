@@ -2,6 +2,8 @@
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/annotations.png" /> 
 </p>
 
+## Intro
+
 The **3D Drawing** module allows the user to scroll through images stacks in all 3 dimensions, place spherical markers (vesicles) on images in 3D, and draw lines on images that can be constructed into both open surfaces (synapses) and closed surfaces (mitochondria) in 3D. Open surfaces with holes are handled.
 
 The **Retrieve Object from Image** module is an additional tool to aid in scene exploration and connectivity analysis when there are many hidden objects in the scene.
@@ -22,7 +24,7 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
 <br>
 
 
-## Display Images from Stack
+## Display Images from an Image Stack
 
 * **Image Stack Dimensions (microns)**: The x-, y-, and z-dimensions of the original image stack used to obtain the mesh objects, in microns. (Must be consistent with the imported meshes, else the images will display incorrectly.)
 
@@ -42,7 +44,7 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
 
 
 
-## Mark Points on Image (single click)
+## Mark Points on Images (single click)
 
 Place spheres of any size on images with a single click.
 
@@ -60,9 +62,9 @@ Place spheres of any size on images with a single click.
 <br>
 
 
-## Draw Curves and Surfaces on Image (free draw)
+## Draw Curves and Surfaces on Images (free draw)
 
-Draw curves on an image with a pencil, combine several curves into a surface.
+Draw curves on an image, combine several curves into a surface.
 
 * **Surface Prefix**:  Default name given to surface objects.
 
@@ -115,31 +117,29 @@ Draw curves on an image with a pencil, combine several curves into a surface.
 
 ## Closed Surfaces (Tubes)
 
-* It is also possible to draw and construct closed tubular surfaces.  Check the **Closed Curve** check box before drawing.
+* It is also possible to draw and construct closed tubular surfaces such as mitochondria.  Check the **Closed Curve** check box before drawing.
 
-* After a tubular mesh surface is constructed from its curves, the ends of the tube will be open.  To close off these ends, for example to construct a mitochondria, click **Close Open Tube**.
+* After a tubular mesh surface is constructed from its curves, the ends of the tube will be open.  To close off these ends, click **Close Open Tube**.
 
 * The tool cannot handle branching tubes at this time.
 
-[[File:tube1.png|x250px]]   [[File:tube2.png|x250px]]   [[File:tube3.png|x250px]]   [[File:tube4.png|x250px]]
+<p align="center">
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/mito_curves.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/mito_surface.png" />
+</p>
+<br>
 
 
+## Mesh Transparency 
 
+* **Add Transparency**:  Define transparency and color of selected object.  Provides alpha (transparency) and color boxes for user input.
 
-== Mesh Transparency == 
-
-* '''Add Transparency''':  Define transparency and color of selected object.  Provides alpha (transparency) and color boxes for user input.
-
-* '''Delete Transparency''':  Removes transparency of selected object.
-
-</div>
-
+* **Delete Transparency**:  Removes transparency of selected object.
 <br>
 <br>
 
-=Retrieve Object from Image: Description=
 
-<div class="tableNormal">
+
+# Retrieve Object from Image
 
 [[File:retrieve_obj.png‎ | right]]
 
