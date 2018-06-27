@@ -10,7 +10,7 @@ This module measures surface areas, volumes, and lengths of regions of meshes sp
 
 * Select the mesh object to be measured and enter Edit Mode by clicking tab on the keyboard.
 
-* Select the vertices of the subregion to be measured.  This can be done using the lasso select (shortcut: *ctrl - left click*) to drag the mouse to form a freehand selection area.  Non-visible vertices can be selected by disabling the "Limit selection to visible" option in Blender ([[File:LimitSelectionToVisible.png]] at the bottom of the Blender interface in Edit Mode).  Vertices can be deselected by hitting the *a* key.
+* Select the vertices of the subregion to be measured.  This can be done using the lasso select (shortcut: *ctrl - left click*) to drag the mouse to form a freehand selection area.  Non-visible vertices can be selected by disabling the [Limit selection to visible](https://blenderartists.org/uploads/default/original/3X/9/2/927718e196fdc809ec34fcd5dd91da527f8bd1a1.jpeg) option in Blender at the bottom of the Blender interface in Edit Mode).  Vertices can be deselected by hitting the *a* key.
 
 {|align=center 
 | [[File:select_lasso1.png|150px]] 
