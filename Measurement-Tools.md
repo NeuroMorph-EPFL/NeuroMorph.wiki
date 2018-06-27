@@ -6,7 +6,7 @@ This module measures surface areas, volumes, and lengths of regions of meshes sp
 
 [[File:Measurement_Tools_panel.png|right]]
 
-##Surface Area and Volume Measurements
+## Surface Area and Volume Measurements
 
 * Select the mesh object to be measured and enter Edit Mode by clicking tab on the keyboard.
 
@@ -18,12 +18,14 @@ This module measures surface areas, volumes, and lengths of regions of meshes sp
 |}
 
 * Click on either the **Surface Area** or the **Volume** button. Make sure to give a name to the feature measured, eg. "spine1".
-** {{Button|Surface Area}}:  Measures the surface area of the continuous region defined by the currently selected vertices.  Creates a new mesh object as a child of the active object called ''name''_surf that consists of exactly those vertices selected.
-** {{Button|Volume}}:  Measures the volume of the continuous regions defined by the current selected vertices.  Creates a new mesh object as a child of the active object called ''name''_vol that consists of the selected vertices, and in addition, any additional vertices that are required to close any open holes of the selected region, as volume can only be defined on a closed mesh.  Provides both volume and surface area measurements, where the surface area includes the areas of the triangles required to close any open holes, so may be larger than the surface area found from the "Surface Area" button.<br />
+  * **Surface Area**:  Measures the surface area of the continuous region defined by the currently selected vertices.  Creates a new mesh object as a child of the active object called "name"_surf that consists of exactly those vertices selected.
+  * **Volume**:  Measures the volume of the continuous regions defined by the current selected vertices.  Creates a new mesh object as a child of the active object called "name"_vol that consists of the selected vertices, and in addition, any additional vertices that are required to close any open holes of the selected region, as volume can only be defined on a closed mesh.  Provides both volume and surface area measurements, where the surface area includes the areas of the triangles required to close any open holes, so may be larger than the surface area found from the "Surface Area" button.
+
 {|align=center 
 | [[File:openmesh.png|150px]] 
 | [[File:closedmesh.png|150px]] 
 |}
+
 ** {{Button|Both}}:  Calls both Surface Area and Volume.
 ** {{Button|Multi Object}}:  Measures both surface area and volume of all selected objects.  This button is useful for measuring many small closed objects at once, and only the ''name''_vol objects (which contain both surface area and volume measurements) are created.
 
