@@ -11,8 +11,6 @@ The **Retrieve Object from Image** module is an additional tool to aid in scene 
 </p>
 <br>
 
-__TOC__
-
 
 ## Navigating with the Image Stack Ladder
 
