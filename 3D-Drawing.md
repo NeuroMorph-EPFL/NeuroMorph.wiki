@@ -124,7 +124,7 @@ Draw curves on an image, combine several curves into a surface.
 * The tool cannot handle branching tubes at this time.
 
 <p align="center">
-<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/mito_curves.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/mito_surface.png" />
+<img height="150px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/mito_curves.png" /> <img height="150px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/mito_surface.png" />
 </p>
 <br>
 
@@ -151,10 +151,8 @@ Select a grid point on an image and make visible any objects in the scene that c
 
 * **Display Object at Selected Vertex**:  Makes visible all objects that contain the currently selected grid point(s) (in Edit mode).  If objects are stored in separate layers, they will be made visible in their respective layers.  (It is not recommended to click this button with the entire grid highlighted.)
 
-[[imagegrid_highlighted.png|269px]] [[objectretrieved.png|300px]]
-
 <p align="center">
-<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/imagegrid_highlighted.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Objectretrieved.png" />
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Imagegrid_highlighted.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Objectretrieved.png" />
 </p>
 
 * **Show Names**:  Displays the names of currently selected objects in the scene and their child objects.
