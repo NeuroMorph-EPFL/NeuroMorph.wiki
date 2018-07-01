@@ -87,26 +87,26 @@ Previously part of the deprecated NeuroMorph Measurement Tools, provides an opti
 These instructions describe how to move an [IMOD](http://bio3d.colorado.edu/imod/) model into Blender for use with NeuroMorph tools.  
 *Contributed by Tom Boissonnet*
 
-1. In IMOD, set the pixel scales.
-* ex: if 10nm in X,Y and 16nm in Z -> X:1  Y:1  Z:1.6
+* In IMOD, set the pixel scales.
+  * ex: if 10nm in X,Y and 16nm in Z -> X:1  Y:1  Z:1.6
 
-2. These three steps generate an .obj file from your IMOD mesh, and must be executed in the same console you usually use to launch IMOD.
+* These three steps generate an .obj file from your IMOD mesh, and must be executed in the same console you usually use to launch IMOD.
 
-* Move to the directory where your imod project is located: 
-    cd c:\MyFolders\NotSameAsYou\imodProject\
+  * Move to the directory where your imod project is located:  
+    ```cd c:\MyFolders\NotSameAsYou\imodProject\```
 
-* Execute the following command to generate the mesh of your model.  WARNING: It modifies the way your model is represented in IMOD. Save a copy of the original project.  Documentation [here](http://bio3d.colorado.edu/imod/doc/man/imodmesh.html).
+  * Execute the following command to generate the mesh of your model.  WARNING: It modifies the way your model is represented in IMOD. Save a copy of the original project.  Documentation [here](http://bio3d.colorado.edu/imod/doc/man/imodmesh.html).
     imodmesh.exe nameOfMyModel.imod
 
-* Execute the following command to export the IMOD model into obj files (importable with NeuroMorphTools).  Documentation [here](http://bio3d.colorado.edu/imod/doc/man/imod2obj.html).
+  * Execute the following command to export the IMOD model into obj files (importable with NeuroMorphTools).  Documentation [here](http://bio3d.colorado.edu/imod/doc/man/imod2obj.html).
     imod2obj.exe nameOfMyModel.imod newObjFileName.obj
 
-3. The imported .obj file will be mirrored in the Y axis in Blender. This can be corrected using the python script **correct_Y_mirroring.py** (provided on the NeuroMorph github page), which should be placed in the same directory as the .obj file.
+* The imported .obj file will be mirrored in the Y axis in Blender. This can be corrected using the python script **correct_Y_mirroring.py** (provided on the NeuroMorph github page), which should be placed in the same directory as the .obj file.
 
-* Ensure python is installed on your machine (should be the case if you are running Blender).
-* Determine the height of your image stack in pixels, and divide by 2 to obtain the Y axis value for mirroring, ex: 450 pixels.
-* Execute the following command in the console from the same directory of the .obj file, where 
-  * objFileName.obj is the exported IMOD file to transform
-  * resultFile.obj is the corrected file to use in Blender
-  * 450 is your calculated Y axis value for mirroring.
+  * Ensure python is installed on your machine (should be the case if you are running Blender).
+  * Determine the height of your image stack in pixels, and divide by 2 to obtain the Y axis value for mirroring, ex: 450 pixels.
+  * Execute the following command in the console from the same directory of the .obj file, where 
+    * objFileName.obj is the exported IMOD file to transform
+    * resultFile.obj is the corrected file to use in Blender
+    * 450 is your calculated Y axis value for mirroring.
     python correct_Y_mirroring.py objFileName.obj resultFile.obj 450
