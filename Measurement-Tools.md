@@ -2,50 +2,50 @@
 
 This module measures surface areas, volumes, and lengths of regions of meshes specified by a user-defined selection of vertices.  New objects are created as children of the original mesh object, and the measurements are stored in appropriate property variables of these children objects in the Geometry Properties panel of the Object context (bottom right of the Blender interface, see below for details).  Measurements can be exported into a .csv file that can be read by Excel.  
 
-<p align="center"><img src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/measurements.png" /></p>
+<p align="center">
+<img align="top" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/measurements.png" /> 
+<img align="top" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Measurement_Tools_panel.png" />
+</p>
 <br>
 
-
-[[File:Measurement_Tools_panel.png|right]]
 
 ## Surface Area and Volume Measurements
 
 * Select the mesh object to be measured and enter Edit Mode by clicking tab on the keyboard.
 
-* Select the vertices of the subregion to be measured.  This can be done using the lasso select (shortcut: *ctrl - left click*) to drag the mouse to form a freehand selection area.  Non-visible vertices can be selected by disabling the [Limit selection to visible](https://blenderartists.org/uploads/default/original/3X/9/2/927718e196fdc809ec34fcd5dd91da527f8bd1a1.jpeg) option in Blender at the bottom of the Blender interface in Edit Mode).  Vertices can be deselected by hitting the *a* key.
+* Select the vertices of the subregion to be measured.  This can be done using the lasso select (shortcut: *ctrl - left click*) to drag the mouse to form a freehand selection area.  Non-visible vertices can be selected by disabling the ["limit selection to visible"](https://blenderartists.org/uploads/default/original/3X/9/2/927718e196fdc809ec34fcd5dd91da527f8bd1a1.jpeg) option in Blender at the bottom of the Blender interface in Edit Mode).  Vertices can be deselected by hitting the *a* key.
 
-{|align=center 
-| [[File:select_lasso1.png|150px]] 
-| [[File:select_lasso2.png|150px]] 
-|}
+<p align="center">
+<img height="250px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Select_lasso1.png" /> 
+<img height="250px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Select_lasso2.png" />
+</p>
+<br>
 
 * Click on either the **Surface Area** or the **Volume** button. Make sure to give a name to the feature measured, eg. "spine1".
   * **Surface Area**:  Measures the surface area of the continuous region defined by the currently selected vertices.  Creates a new mesh object as a child of the active object called "name"_surf that consists of exactly those vertices selected.
   * **Volume**:  Measures the volume of the continuous regions defined by the current selected vertices.  Creates a new mesh object as a child of the active object called "name"_vol that consists of the selected vertices, and in addition, any additional vertices that are required to close any open holes of the selected region, as volume can only be defined on a closed mesh.  Provides both volume and surface area measurements, where the surface area includes the areas of the triangles required to close any open holes, so may be larger than the surface area found from the "Surface Area" button.
 
-{|align=center 
-| [[File:openmesh.png|150px]] 
-| [[File:closedmesh.png|150px]] 
-|}
+<p align="center">
+<img height="250px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Openmesh.png" /> 
+<img height="250px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Closedmesh.png" />
+</p>
+<br>
 
-** {{Button|Both}}:  Calls both Surface Area and Volume.
-** {{Button|Multi Object}}:  Measures both surface area and volume of all selected objects.  This button is useful for measuring many small closed objects at once, and only the ''name''_vol objects (which contain both surface area and volume measurements) are created.
-
-
+  * **Both**:  Calls both Surface Area and Volume.
+  * **Multi Object**:  Measures both surface area and volume of all selected objects.  This button is useful for measuring many small closed objects at once, and only the "name"_vol objects (which contain both surface area and volume measurements) are created.
 
 * The measured feature will be a child of the original object, and will be hidden (to make visible, click on the eye icon). It will be listed in the "Outliner" window on the right.
 
-[[File:scenewithchildren.png|center|292px]]
-
-
-
 * The measured values are displayed in the "Geometry Properties" panel of the "Object" context ([[File:Manual-Interface-Contexts-Btn_Object-25.png‎]]) in the Properties window (bottom right of the Blender interface).
 
-[[File:ObjectProperties_cropped.png|center|308px]]
+<p align="center">
+<img src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/ObjectProperties_cropped.png" />
+</p>
+<br>
 
 
 
-==Length Measurements==
+## Length Measurements
 
 All length measurements calculated will be displayed directly in the panel.  
 
