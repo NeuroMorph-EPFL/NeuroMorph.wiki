@@ -61,12 +61,13 @@ Uncheck "Create Length Object" if you do not want to create a child object of ed
 </p>
 
 * **Length of Selected Edges**:  Total distance of all selected edges (select all desired edges or points to include, then click).  Child object will be called "name"_dist_edges.
-
+<br>
 
 
 ## Scale
 
 * **Apply Scale**:  Rescales all objects and child objects by the scale factor defined by "scale".
+<br>
 
 
 ## Output Data
