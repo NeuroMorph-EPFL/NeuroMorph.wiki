@@ -1,31 +1,17 @@
-[**Generate 3D Image Stacks**](#generate-3D-image-stacks)
-Macro for Fiji to creates image stacks in the X and Y dimensions, given an original image stack.
-
-# Parent-Child Tools
+[**Parent-Child Tools**](#parent-child-tools)
 An easy interface to show/hide/delete all children of an object and assign the parent of selected objects.
 
-# Import Objects
+[**Generate 3D Image Stacks**](#generate-3d-image-stacks)
+Macro for Fiji to creates image stacks in the X and Y dimensions, given an original image stack.
+
+[**Import Objects**](#import-objects)
 Import object models from .obj files obtained through 3D image segmentation software into Blender.
 
-# NeuroMorph Naming
+[**NeuroMorph Naming**](#neuroMorph-naming)
 An interface for naming objects according to a naming convention developed for neural structures.
 
-# IMOD to Blender
+[**IMOD to Blender**](#imod-to-blender)
 A pipeline for importing IMOD meshes into Blender.
-
-
-# Generate 3D Image Stacks
-
-Macro for [Fiji](https://fiji.sc/) that creates image stacks in the X and Y dimensions, given an original image stack (which we define to be stacked in the Z dimension). 
-
-To use:  
-* Open the original image stack in Fiji (File - Import - Image Sequence)  
-* Open the Generate_3D_image_stacks.ijm macro file in Fiji  
-* Click "Run"  
-* Choose the desired location of the new image stack folders  
-* Confirm the voxel dimensions from the original imaging procedure  
-
-(Macro courtesy of Tom Boissonnet.)
 
 
 
@@ -44,6 +30,21 @@ An easy interface to show/hide/delete all children of an object and assign the p
 {{Button|Delete Children}}:  Delete all children of active object.  Note: parent object must be visible.
 
 {{Button|Assign Parent Object}}:  Assigns all selected objects to be children of the object chosen from the drop-down menu.
+
+
+
+# Generate 3D Image Stacks
+
+Macro for [Fiji](https://fiji.sc/) that creates image stacks in the X and Y dimensions, given an original image stack (which we define to be stacked in the Z dimension). 
+
+To use:  
+* Open the original image stack in Fiji (File - Import - Image Sequence)  
+* Open the Generate_3D_image_stacks.ijm macro file in Fiji  
+* Click "Run"  
+* Choose the desired location of the new image stack folders  
+* Confirm the voxel dimensions from the original imaging procedure  
+
+(Macro courtesy of Tom Boissonnet.)
 
 
 
@@ -75,11 +76,10 @@ Previously part of the deprecated NeuroMorph Measurement Tools, provides an opti
 
 * {{Button|Update Object Name}}:  Changes name of currently selected object to abide by the naming convention.
 
-</div>
+
 
 
 # IMOD to Blender
-<div class="tableNormal">
 
 These instructions describe how to move an [http://bio3d.colorado.edu/imod/ IMOD] model into Blender for use with NeuroMorph tools.  (Contributed by Tom Boissonnet.)
 
