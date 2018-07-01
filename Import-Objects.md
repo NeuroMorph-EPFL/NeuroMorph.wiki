@@ -1,9 +1,11 @@
-This module is used to import one or many object models from .obj files obtained through 3D image segmentation software (e.g. [ilastik](www.ilastik.org) or [TrakEM2](www.ini.uzh.ch/~acardona/trakem2.html)) into Blender.
+This module is used to import one or many object models from .obj files obtained through 3D image segmentation software (e.g. [TrakEM2](www.ini.uzh.ch/~acardona/trakem2.html) or [ilastik](www.ilastik.org)) into Blender.
+
+See the [**Presetting Measurement Units from TrakEM2 and ilastik**](#presetting-measurement-units-from-trakem2-and-ilastik) section below for information specific to these software tools.
 
 The import procedure allows the objects to be remeshed and rescaled according to user needs.  Remeshing can smooth and downsample an input mesh, making it more manageable for real-time operations.  The rescaling ensures that the Blender units corresponds to the correct measurement scale, which in the intended application is usually microns.
 
-The use of this module is not required to use the rest of the NeuroMorph toolkit.  However, its use ensures appropriate mesh scaling which is important for obtaining measurements in the correct units and for correctly overlying images from the original image stack onto the imported mesh objects.
-
+The use of this module is not required to use the rest of the NeuroMorph toolkit.  However, its use ensures appropriate mesh scaling which is important for obtaining measurements in the correct units and for correctly overlying images from the original image stack onto the imported mesh objects.  
+<br>
 
 
 ## Interface Overview
@@ -46,11 +48,11 @@ The script inserts a panel called "Import Objects" into the Scene context of the
 <br>
 
 
-## Presetting Measurement Units from Fiji and ilastik
+# Presetting Measurement Units from TrakEM2 and ilastik
 
 To obtain meaningful measurements from NeuroMorph, lengths must correspond to known units.  Below we explain how to obtain the correct rescaling of imported meshes within Blender, by presetting measurement units in the segmentation-reconstruction software used to obtain the original meshes.
 
-### Importing meshes from Fiji (TrakEM2)
+## Importing meshes from TrakEM2 (Fiji)
 
 [TrakEM2](www.ini.uzh.ch/~acardona/trakem2.html) is an analysis tool in Fiji, specifically designed for the manual reconstruction and measurement of features in serial microscopy images. The reconstructions can be exported as .obj files.
 
@@ -60,20 +62,30 @@ TrakEM2 displays the serial images, and it is important to provide the image dim
 <img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Fiji1.png" />  
 <img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Fiji2.png" /> 
 </p>
-<br>
 
 TrakEM2 will retain this information, and is assigned to the reconstructed meshes, even when they are exported. Therefore, when importing the mesh to Blender there is no need to rescale the .obj files so a scale factor of 1:1 is given, ie 1 micron corresponding to 1 blender unit.
 
 The setting for the import, therefore, should be to check the box marked 'Use scaling factor', and make sure the scale is 1.00.
+<br>
 
 
-### Importing meshes from ilastik
+## Importing meshes from ilastik
 
-[ilastik](www.ilastik.org) open source software allows semi-automated segmentation and 3D reconstruction of objects from EM stacks. ilastik does not allow the user to introduce a scale factor to the input stacks. Meshes exported from this software need to be rescaled according to their size directly in Blender.
+The [ilastik](www.ilastik.org) open source software allows semi-automated segmentation and 3D reconstruction of objects from EM stacks. ilastik does not allow the user to introduce a scale factor to the input stacks. Meshes exported from this software need to be rescaled according to their size directly in Blender.
 
 Consider as an example a cube of serial images representing 5x5x5 microns, corresponding to 1001x1001x304 pixels (x,y,z).
 
 When the .obj files are exported from Ilastik they need to be rescaled upon import to blender. In the case here, the meshes come from a stack whose side length is 5 microns, that comprises 304 pixels. Therefore, in this case the user must check the box labelled 'Rescale by pixel size' and 304 is given as 'Pixel number', and 5 as 'Image side length'. The meshes will then be rescaled correctly once imported.
 
+**Important information about using Ilastik on EM image stacks**
 
+When the stack is loaded into iLastik, if the voxels are not isotropic (such as in this case), images will need to be resampled to be able to export meshes with the correct x-y-z ratio. Three options are possible:  
+* oversampling z to the x-y value
+* downsampling x-y to the z value
+* oversampling z and downsampling x-y to achieve a reasonable compromise
 
+Oversampling z is not recommended as the smallest misalignment will result in resampled stacks showing artefacts severely affecting the segmentation. The software is high memory demanding. For a MacPro, 8 cores, 16GB RAM, sampling until 450x450x450 pixels represented a reasonable compromise between segmentation accuracy and time consumption to evaluate the segmentation.
+
+<p align="center">
+<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Ilastik1.png" />  
+</p>
