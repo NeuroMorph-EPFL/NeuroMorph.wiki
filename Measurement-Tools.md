@@ -16,8 +16,8 @@ This module measures surface areas, volumes, and lengths of regions of meshes sp
 * Select the vertices of the subregion to be measured.  This can be done using the lasso select (shortcut: *ctrl - left click*) to drag the mouse to form a freehand selection area.  Non-visible vertices can be selected by disabling the ["limit selection to visible"](https://blenderartists.org/uploads/default/original/3X/9/2/927718e196fdc809ec34fcd5dd91da527f8bd1a1.jpeg) option in Blender at the bottom of the Blender interface in Edit Mode).  Vertices can be deselected by hitting the *a* key.
 
 <p align="center">
-<img height="200px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Select_lasso1.png" /> 
-<img height="200px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Select_lasso2.png" />
+<img height="170px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Select_lasso1.png" /> 
+<img height="170px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Select_lasso2.png" />
 </p>
 <br>
 
