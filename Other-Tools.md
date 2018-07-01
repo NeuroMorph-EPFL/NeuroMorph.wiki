@@ -95,11 +95,11 @@ These instructions describe how to move an [IMOD](http://bio3d.colorado.edu/imod
   * Move to the directory where your imod project is located:  
     ```cd c:\MyFolders\NotSameAsYou\imodProject\```
 
-  * Execute the following command to generate the mesh of your model.  WARNING: It modifies the way your model is represented in IMOD. Save a copy of the original project.  Documentation [here](http://bio3d.colorado.edu/imod/doc/man/imodmesh.html).
-    imodmesh.exe nameOfMyModel.imod
+  * Execute the following command to generate the mesh of your model.  WARNING: It modifies the way your model is represented in IMOD. Save a copy of the original project.  Documentation [here](http://bio3d.colorado.edu/imod/doc/man/imodmesh.html).  
+    ```imodmesh.exe nameOfMyModel.imod```
 
-  * Execute the following command to export the IMOD model into obj files (importable with NeuroMorphTools).  Documentation [here](http://bio3d.colorado.edu/imod/doc/man/imod2obj.html).
-    imod2obj.exe nameOfMyModel.imod newObjFileName.obj
+  * Execute the following command to export the IMOD model into obj files (importable with NeuroMorphTools).  Documentation [here](http://bio3d.colorado.edu/imod/doc/man/imod2obj.html).  
+    ```imod2obj.exe nameOfMyModel.imod newObjFileName.obj```
 
 * The imported .obj file will be mirrored in the Y axis in Blender. This can be corrected using the python script **correct_Y_mirroring.py** (provided on the NeuroMorph github page), which should be placed in the same directory as the .obj file.
 
@@ -108,5 +108,5 @@ These instructions describe how to move an [IMOD](http://bio3d.colorado.edu/imod
   * Execute the following command in the console from the same directory of the .obj file, where 
     * objFileName.obj is the exported IMOD file to transform
     * resultFile.obj is the corrected file to use in Blender
-    * 450 is your calculated Y axis value for mirroring.
-    python correct_Y_mirroring.py objFileName.obj resultFile.obj 450
+    * 450 is your calculated Y axis value for mirroring.  
+    ```python correct_Y_mirroring.py objFileName.obj resultFile.obj 450```
