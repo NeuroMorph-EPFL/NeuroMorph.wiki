@@ -26,10 +26,9 @@ This module measures surface areas, volumes, and lengths of regions of meshes sp
   * **Volume**:  Measures the volume of the continuous regions defined by the current selected vertices.  Creates a new mesh object as a child of the active object called "name"_vol that consists of the selected vertices, and in addition, any additional vertices that are required to close any open holes of the selected region, as volume can only be defined on a closed mesh.  Provides both volume and surface area measurements, where the surface area includes the areas of the triangles required to close any open holes, so may be larger than the surface area found from the "Surface Area" button.
 
 <p align="center">
-<img height="250px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Openmesh.png" /> 
-<img height="250px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Closedmesh.png" />
+<img height="200px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Openmesh.png" /> 
+<img height="200px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Closedmesh.png" />
 </p>
-<br>
 
   * **Both**:  Calls both Surface Area and Volume.
   * **Multi Object**:  Measures both surface area and volume of all selected objects.  This button is useful for measuring many small closed objects at once, and only the "name"_vol objects (which contain both surface area and volume measurements) are created.
