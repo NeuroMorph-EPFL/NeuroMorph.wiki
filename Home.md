@@ -8,7 +8,7 @@ Use the navigation bar on the right to view the documentation for the 5 NeuroMor
 * [**Proximity Analysis**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Proximity-Analysis)   
 * [**Other Tools**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools)
 
-Please visit the [NeuroMorph project website](http://neuromorph.epfl.ch) for more information about the project.
+Please visit the [**NeuroMorph project website**](http://neuromorph.epfl.ch) for more information about the project.
 
 <p align="center">
 <img height="400px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/NeuroMorph_splash.png" /> 
