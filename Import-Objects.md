@@ -32,13 +32,13 @@ The script inserts a panel called "Import Objects" into the Scene context of the
 <br>
 
 
-## INSTRUCTIONS FOR IMPORTING OBJ FILES
+## Instructions for Importing .obj Files
 
 1. Select the **Use Remesh** box, and the **Smooth Shading** box, and set the **Remesh Resolution** setting to 7 (as shown in the image above); leave **Finalize Remesh** unchecked.
 
 2. If the software you have used to make a model has saved its size (in microns) then leave the 'Scale (microns per pixel)' at 1.000. If the size of the models was not specified in the reconstruction software, give the pixel size here. For the sample .obj files provided, the models were made in ilastik from the images that had a pixel size of 0.01167 microns, so enter this value as the scale.
 
-4. Click on **Import Objects**, navigate to the desired .obj file, and then click "Import" in this window.
+4. Click on **Import Object(s)**, navigate to the desired .obj file, and then click "Import" in this window.
 
 5. After a few seconds the mesh (which is a dendrite in the provided examples) will appear in the 3D window.
 
@@ -46,7 +46,34 @@ The script inserts a panel called "Import Objects" into the Scene context of the
 <br>
 
 
-## Additional Information about Presetting Measurement Units
+## Presetting Measurement Units from Fiji and ilastik
 
 To obtain meaningful measurements from NeuroMorph, lengths must correspond to known units.  Below we explain how to obtain the correct rescaling of imported meshes within Blender, by presetting measurement units in the segmentation-reconstruction software used to obtain the original meshes.
+
+### Importing meshes from Fiji (TrakEM2)
+
+[TrakEM2](www.ini.uzh.ch/~acardona/trakem2.html) is an analysis tool in Fiji, specifically designed for the manual reconstruction and measurement of features in serial microscopy images. The reconstructions can be exported as .obj files.
+
+TrakEM2 displays the serial images, and it is important to provide the image dimensions in the *Image- Properties* panel. These measurements must to be given in microns as these numbers are used by Blender. Therefore, if the voxel size is 5x5x16.5 nm (x,y,z), the parameters are loaded as 0.005x0.005x0165 microns.
+
+<p align="center">
+<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Fiji1.png" />  
+<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Fiji2.png" /> 
+</p>
+<br>
+
+TrakEM2 will retain this information, and is assigned to the reconstructed meshes, even when they are exported. Therefore, when importing the mesh to Blender there is no need to rescale the .obj files so a scale factor of 1:1 is given, ie 1 micron corresponding to 1 blender unit.
+
+The setting for the import, therefore, should be to check the box marked 'Use scaling factor', and make sure the scale is 1.00.
+
+
+### Importing meshes from ilastik
+
+[ilastik](www.ilastik.org) open source software allows semi-automated segmentation and 3D reconstruction of objects from EM stacks. ilastik does not allow the user to introduce a scale factor to the input stacks. Meshes exported from this software need to be rescaled according to their size directly in Blender.
+
+Consider as an example a cube of serial images representing 5x5x5 microns, corresponding to 1001x1001x304 pixels (x,y,z).
+
+When the .obj files are exported from Ilastik they need to be rescaled upon import to blender. In the case here, the meshes come from a stack whose side length is 5 microns, that comprises 304 pixels. Therefore, in this case the user must check the box labelled 'Rescale by pixel size' and 304 is given as 'Pixel number', and 5 as 'Image side length'. The meshes will then be rescaled correctly once imported.
+
+
 
