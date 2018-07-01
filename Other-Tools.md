@@ -7,7 +7,7 @@ Macro for Fiji to creates image stacks in the X and Y dimensions, given an origi
 [**Import Objects**](#import-objects)
 Import object models from .obj files obtained through 3D image segmentation software into Blender.
 
-[**NeuroMorph Naming**](#neuroMorph-naming)
+[**NeuroMorph Naming**](#neuromorph-naming)
 An interface for naming objects according to a naming convention developed for neural structures.
 
 [**IMOD to Blender**](#imod-to-blender)
@@ -17,20 +17,21 @@ A pipeline for importing IMOD meshes into Blender.
 
 # Parent-Child Tools
 
-[[File:parentchildtools.png|right]]
-
 An easy interface to show/hide/delete all children of an object and assign the parent of selected objects.
 
-{{Button|Show Children}}:  Make visible all children of active object.
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/parentchildtools.png" />
 
-{{Button|Hide Children}}:  Make invisible all children of active object.
+* **Show Children**:  Make visible all children of active object.
 
-{{Button|Select Children}}:  Select all children of active object.
+* **Hide Children**:  Make invisible all children of active object.
 
-{{Button|Delete Children}}:  Delete all children of active object.  Note: parent object must be visible.
+* **Select Children**:  Select all children of active object.
 
-{{Button|Assign Parent Object}}:  Assigns all selected objects to be children of the object chosen from the drop-down menu.
+* **Delete Children**:  Delete all children of active object.  Note: parent object must be visible.
 
+* **Assign Parent Object**:  Assigns all selected objects to be children of the object chosen from the drop-down menu.
+<br>
 
 
 # Generate 3D Image Stacks
