@@ -25,17 +25,15 @@ This module measures surface areas, volumes, and lengths of regions of meshes sp
   * **Surface Area**:  Measures the surface area of the continuous region defined by the currently selected vertices.  Creates a new mesh object as a child of the active object called "name"_surf that consists of exactly those vertices selected.
   * **Volume**:  Measures the volume of the continuous regions defined by the current selected vertices.  Creates a new mesh object as a child of the active object called "name"_vol that consists of the selected vertices, and in addition, any additional vertices that are required to close any open holes of the selected region, as volume can only be defined on a closed mesh.  Provides both volume and surface area measurements, where the surface area includes the areas of the triangles required to close any open holes, so may be larger than the surface area found from the "Surface Area" button.
 
-<p align="center">
 <img height="200px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Openmesh.png" /> 
 <img height="200px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Closedmesh.png" />
-</p>
 
   * **Both**:  Calls both Surface Area and Volume.
   * **Multi Object**:  Measures both surface area and volume of all selected objects.  This button is useful for measuring many small closed objects at once, and only the "name"_vol objects (which contain both surface area and volume measurements) are created.
 
 * The measured feature will be a child of the original object, and will be hidden (to make visible, click on the eye icon). It will be listed in the "Outliner" window on the right.
 
-* The measured values are displayed in the "Geometry Properties" panel of the "Object" context ([[File:Manual-Interface-Contexts-Btn_Object-25.png‎]]) in the Properties window (bottom right of the Blender interface).
+* The measured values are displayed in the "Geometry Properties" panel of the "Object" context in the Properties window (bottom right of the Blender interface).
 
 <p align="center">
 <img src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/ObjectProperties_cropped.png" />
