@@ -13,6 +13,6 @@
 * [Other Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools)
   * [Generate 3D Image Stacks](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#generate-3d-image-stacks)
   * [Parent-Child Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#parent-child-tools)
-  * [Import Objects](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#import-objects)
   * [NeuroMorph Naming](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#neuromorph-naming)
   * [IMOD to Blender](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#imod-to-blender)
+  * [Import Objects](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Import-Objects)
