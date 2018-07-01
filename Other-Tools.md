@@ -40,6 +40,10 @@ An easy interface to show/hide/select/delete all children of an object and assig
 Macro for [Fiji](https://fiji.sc/) that creates image stacks in the X and Y dimensions, given an original image stack (which we define to be stacked in the Z dimension).  
 *Contributed by Tom Boissonnet*
 
+<p align="center">
+<img height="300px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/3D_images.png" />
+</p>
+
 To use:  
 * Open the original image stack in Fiji (File - Import - Image Sequence)  
 * Open the Generate_3D_image_stacks.ijm macro file in Fiji  
