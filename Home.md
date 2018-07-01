@@ -1,4 +1,4 @@
-**NeuroMorph Analysis and Visualization Toolkit** documentation is found here in this wiki.  Please use the navigation bar on the right to view the user's manuels of the 5 NeuroMorph modules:
+**The NeuroMorph Analysis and Visualization Toolkit** documentation is found here in this wiki.  Please use the navigation bar on the right to view the user's manuels for the 5 NeuroMorph modules:
 
 * [**3D Drawing**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing)  
 * [**Measurement Tools**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Measurement-Tools)  
