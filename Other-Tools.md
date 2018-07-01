@@ -25,7 +25,7 @@ Macro for [Fiji](https://fiji.sc/) that creates image stacks in the X and Y dime
 </p>
 
 To use:  
-* Open the original image stack in Fiji (File - Import - Image Sequence)  
+* Open the original image stack in Fiji (*File - Import - Image Sequence*)  
 * Open the Generate_3D_image_stacks.ijm macro file in Fiji  
 * Click "Run"  
 * Choose the desired location of the new image stack folders  
