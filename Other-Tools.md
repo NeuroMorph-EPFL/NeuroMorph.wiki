@@ -12,7 +12,7 @@ An interface for naming objects according to a naming convention developed for n
 
 [**IMOD to Blender**](#imod-to-blender)
 A pipeline for importing IMOD meshes into Blender.
-<br>
+<br><br>
 
 
 # Parent-Child Tools
@@ -37,7 +37,8 @@ An easy interface to show/hide/select/delete all children of an object and assig
 
 # Generate 3D Image Stacks
 
-Macro for [Fiji](https://fiji.sc/) that creates image stacks in the X and Y dimensions, given an original image stack (which we define to be stacked in the Z dimension).  *Contributed by Tom Boissonnet*
+Macro for [Fiji](https://fiji.sc/) that creates image stacks in the X and Y dimensions, given an original image stack (which we define to be stacked in the Z dimension).  
+*Contributed by Tom Boissonnet*
 
 To use:  
 * Open the original image stack in Fiji (File - Import - Image Sequence)  
@@ -52,7 +53,7 @@ To use:
 
 Import object models from .obj files obtained through 3D image segmentation software (e.g. [ilastik](http://www.ilastik.org) or [TrakEM2](http://www.ini.uzh.ch/~acardona/trakem2.html)) into Blender.  Allows the objects to be remeshed and rescaled according to user needs.
 
-See full instructions [https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Neuro_tool/import here].
+See full instructions [here](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Neuro_tool/import).
 <br>
 
 
@@ -83,7 +84,8 @@ Previously part of the deprecated NeuroMorph Measurement Tools, provides an opti
 
 # IMOD to Blender
 
-These instructions describe how to move an [IMOD](http://bio3d.colorado.edu/imod/) model into Blender for use with NeuroMorph tools.  *Contributed by Tom Boissonnet*
+These instructions describe how to move an [IMOD](http://bio3d.colorado.edu/imod/) model into Blender for use with NeuroMorph tools.  
+*Contributed by Tom Boissonnet*
 
 1. In IMOD, set the pixel scales.
 * ex: if 10nm in X,Y and 16nm in Z -> X:1  Y:1  Z:1.6
