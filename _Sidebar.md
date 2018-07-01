@@ -4,6 +4,8 @@
 
 #### Modules  
 * [**3D Drawing**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing)  
+  * [Mark Points on Images](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing#mark-points-on-images)
+  * [Draw Surfaces on Images](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing#draw-surfaces-on-images)
   * [Retrieve Object from Image](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing#retrieve-object-from-image)
 * [**Measurement Tools**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Measurement-Tools)  
 * [**Centerlines and Cross Sections**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Centerlines-and-Cross-Sections)  
