@@ -1,4 +1,4 @@
-The [**3D Drawing**](#navigating-with-the-image-stack-ladder) module allows the user to scroll through images stacks in all 3 dimensions, place spherical markers (vesicles) on images in 3D, and draw lines on images that can be constructed into both open surfaces (synapses) and closed surfaces (mitochondria) in 3D. Open surfaces with holes are handled.
+The [**3D Drawing**](#navigating-with-the-image-stack-ladder) module allows the user to scroll through images stacks in all 3 dimensions, place spherical markers (vesicles) on images in 3D, and draw curves on images that can be constructed into both open surfaces (synapses) and closed surfaces (mitochondria) in 3D. Open surfaces with holes can also be constructed.
 
 The [**Retrieve Object from Image**](#retrieve-object-from-image) module is an additional tool to aid in scene exploration and connectivity analysis when there are many hidden objects in the scene.
 
@@ -39,7 +39,7 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
 
 
 
-## Mark Points on Images (single click)
+## Mark Points on Images
 
 Place spheres of any size on images with a single click.
 
@@ -57,7 +57,7 @@ Place spheres of any size on images with a single click.
 <br>
 
 
-## Draw Curves and Surfaces on Images (free draw)
+## Draw Surfaces on Images
 
 Draw curves on an image, combine several curves into a surface.
 
