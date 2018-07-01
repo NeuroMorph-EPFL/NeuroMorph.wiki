@@ -11,7 +11,7 @@ The use of this module is not required to use the rest of the NeuroMorph toolkit
 The script inserts a panel called "Import Objects" into the Scene context of the Properties panel at the bottom right of the Blender interface.  The user is then able to define settings appropriate for the specific .obj files to be imported.
 
 <p align="center">
-<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/importing_panel_location.png" />  
+<img align="top" height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/importing_panel_location.png" />  
 <img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Importing_panel.png" /> 
 </p>
 
@@ -23,19 +23,17 @@ The script inserts a panel called "Import Objects" into the Scene context of the
 
 * **import octree depth**:  Controls the "Remesh resolution" parameter, which sets the resolution of the meshes.  Small values lower the number of polygons defining the mesh surfaces, higher values generate denser meshes by better preserving the object shape details and increasing memory allocation.
 
-[[File:octree_varying_depths.png|center|400px]]
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Octree_varying_depths.png" /> 
+</p>
 
-* '''Scale (microns per pixel)''':  Each mesh will be rescaled according to this scale factor, so that Blender units are equivalent to microns, if applicable.  This is relevant if segmentation software such as ilastik or Fiji has been used to generate the mesh objects.
+* **Scale (microns per pixel)**:  Each mesh will be rescaled according to this scale factor, so that Blender units are equivalent to microns, if applicable.  This is relevant if segmentation software such as ilastik or Fiji has been used to generate the mesh objects.
 
-* '''Import Object(s)''':  Navigate to the appropriate folder and select one or many .obj files to be imported.  The upload procedure can take several minutes depending on the size and the number of files being imported.
+* **Import Object(s)**:  Navigate to the appropriate folder and select one or many .obj files to be imported.  The upload procedure can take several minutes depending on the size and the number of files being imported.
+<br>
 
-</div>
 
-
-<div class="tableNormal">
-
-=== INSTRUCTIONS FOR IMPORTING OBJ FILES ===
-----
+## INSTRUCTIONS FOR IMPORTING OBJ FILES
 
 1. Under the 'Scene' context tab ([[File:Manual-Interface-Contexts-Btn_Scene-25.png]] as shown in the image above), find the 'Import Objects' tool at the bottom.
 
@@ -48,11 +46,10 @@ The script inserts a panel called "Import Objects" into the Scene context of the
 5. After a few seconds the mesh (which is a dendrite in the provided examples) will appear in the 3D window.
 
 6. Click on the 'Modifiers' context tab ([[File:Manual-Interface-Contexts-Btn_Modifiers-25.png]]) to finalize the Remesh (if 'Finalize Remesh' was left unchecked on import).  From here the 'Octree Depth' can be adjusted to suit the specific application and objects being imported.  When the parameters look acceptable, click 'Apply' finalize the Remesh.
+<br>
 
-</div>
 
-=== Additional Information ===
-----
+## Additional Information
 
 To obtain meaningful measurements from NeuroMorph, lengths must correspond to known units.  In the following page we explain how to obtain the correct rescaling of imported meshes within Blender, by presetting measurement units in the segmentation-reconstruction software used to obtain the original meshes.
 
