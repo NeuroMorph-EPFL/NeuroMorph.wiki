@@ -84,7 +84,7 @@ Draw curves on an image, combine several curves into a surface.
 <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp1.png" />
 </p>
 
-* **Drawing Precision**:  Adjust number of points to use when creating curves and surfaces (points per image length, eg 500).
+* **Drawing Precision**:  Adjust number of points to use when creating curves and surfaces (points per image length, eg 500).  For large images, this value must be increased.
 
 * **Closed Curve**:  Check this box if you are drawing closed tube-like surfaces.  Note that this add-on cannot handle branching.
 
