@@ -20,8 +20,9 @@
   * [Proximity Analysis](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Proximity-Analysis#proximity-analysis)
   * [Sphere to Surface Distances](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Proximity-Analysis#sphere-to-surface-distances)
 * [**Other Tools**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools)
-  * [Generate 3D Image Stacks](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#generate-3d-image-stacks)
+  * [Import Objects](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Import-Objects)  
   * [Parent-Child Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#parent-child-tools)
   * [NeuroMorph Naming](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#neuromorph-naming)
+  * [Generate 3D Image Stacks](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#generate-3d-image-stacks)
   * [IMOD to Blender](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#imod-to-blender)
-  * [Import Objects](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Import-Objects)
+  
