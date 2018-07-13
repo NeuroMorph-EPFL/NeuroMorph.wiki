@@ -1,4 +1,4 @@
-After installing [Blender](https://www.blender.org/), download the desired NeuroMorph add-ons from the [NeuroMorph GitHub page](https://github.com/NeuroMorph-EPFL/NeuroMorph).
+After installing [Blender](https://www.blender.org/), download the desired NeuroMorph add-ons (".py" files) from the [NeuroMorph GitHub page](https://github.com/NeuroMorph-EPFL/NeuroMorph).
 
 * Open Blender and go to *Menu - File - User Preferences - Addons - Install from File* (at the bottom).
 
