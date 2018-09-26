@@ -7,20 +7,31 @@ VMTK is only able to generate centerlines of "clean" meshes.  This add-on provid
 <img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_panel.png" /> 
 </p>
 
-## Clean and Export Mesh for Processing in VMTK
+## Clean Mesh for Processing
+
+This function must be used before processing a mesh in VMTK, but it can also be used in many other situations when a simple mesh with clean water-tight geometry is desired.
 
 * Delete all children of mesh to be processed (see the [NeuroMorph_Parent_Child_Tools add-on](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#parent-child-tools)).
 * Select the tubular mesh and click **Clean Mesh for Processing​**.  This will delete any problematic non-manifold regions from the mesh, and fill in the holes with smooth surfaces.  Such regions often result from the mesh generation process, but can prevent VMTK from processing.
   * Modified vertices are returned in a selected state (highlighted orange in Edit mode), so that you can easily see where modifications have been made.
   * If the function deletes any large pieces of the mesh, you will have to undo and clean those regions of the mesh by hand, then try this button again until it works.  
   * If this function deletes large pieces of the mesh, it is very likely that VMTK also will not be able to process the mesh as it is, and you will have to clean the mesh by hand enough so that this function is able to run without deleting any important parts of the mesh.
-* Select the mesh and click **Write Mesh to vtp**. This will bring up a window where you can choose where to save the vtp file.  Make sure it is called "mesh.vtp".
-* See the [Instructions for Computing Centerlines](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Center-Lines-and-Cross-Sections#instructions-for-computing-centerlines) section below for instructions on how to get the centerline using VMTK, or optionally to create one by hand.
 <br>
 
 
 
-## Load Centerline File from VMTK
+# Generate Centerlines
+
+Three different methods for creating the centerline of a tubular structure are provided.
+1. Using the external tool VMTK:  will provide a very nice centerline, but takes a bit of effort.
+2. Approximate centerlines:  create an approximate centerline in Blender that works for most purposes.
+3. Create a centerline by hand:  also an option.
+
+## 1. Create Centerline Using VMTK
+
+Export the mesh so that it can be loaded in VMTK:
+* Select the mesh and click **Write Mesh to vtp**. This will bring up a window where you can choose where to save the vtp file.  Make sure it is called "mesh.vtp".
+* See the [Instructions for Computing Centerlines in VMTK](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Center-Lines-and-Cross-Sections#instructions-for-computing-centerlines-in-vmtk) section below for instructions on how to get the centerline using VMTK.
 
 Click **Load Centerline from vtp**, navigate to the "centerline.vtp" file, click "Load centerline from vtp file".
 
@@ -35,6 +46,46 @@ Click **Load Centerline from vtp**, navigate to the "centerline.vtp" file, click
 </p>
 <br>
 
+## 2. Generate an Approximate Centerline
+
+With the tubular structure in Edit mode, select a point near each end of the object.
+<p align="center">
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx1.png" />
+</p>
+
+Click **Approximate Centerline**.  This function will create a coarse approximation of a centerline with 25 points.
+<p align="center">
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx2.png" />
+</p>
+
+* The user must inspect the points of this new centerline object.  All points must be adjusted to lie within the tubular mesh, and any jagged sections should be approximately smoothed.
+<p align="center">
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx_fix1.png" />
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx_fix2.png" />
+</p>
+
+* Once the approximate centerline has been adjusted, click **Update Approx. Centerline** to add more points to approximately equal the desired **Number of Centerline Points** (which will then be updated), and smooth the curve, so that it is ready for further analysis.
+<p align="center">
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx_fix3.png" />
+</p>
+<br>
+
+
+## 3. Create a Centerline by Hand
+
+Any method for creating a 2D mesh object is acceptable, the **Update Centerline** button must simply be clicked with the desired object selected.  The following is one method for creating a centerline object in Blender:
+
+* Given at least one line segment, click and drag end point to the desired final locations (end points of the mesh).
+* Use *Mesh Tools - Subdivide* to get more vertices; adjust their locations as necessary.
+* Use *Mesh Tools - Remove Doubles* with a non-zero "Merge Distance" to achieve the vertex spacing of your choice.
+* Once the desired centerline is achieved, **Update Centerline** must be clicked.
+
+**Note about centerline precision**: Extreme precision of centerline vertices is not required.  As long as the centerline runs near the middle of the mesh with near-evenly spaced vertices, the tools in this add-on will function sufficiently well.  The centerline must always be completely in the interior of the mesh.
+<br>
+<br>
+
+
+# Analysis Based on the Centerline Object
 
 ## Get Cross-sectional Surface Areas
 
@@ -97,7 +148,7 @@ Clicking **Write Centerline Data** will export all the data that has been calcul
 
 
 
-## Detect Boutons (Experimental)
+# Detect Boutons (Experimental)
 
 The **Detect Boutons** button places colored spheres on centerline vertices whose cross-sections meet certain geometric criteria that might indicate the presence of a bouton (a swelling of the tubular structure).
 
@@ -125,9 +176,7 @@ Extract a sub-region of an axon by selecting two points from the centerline to b
 <br><br>
 
 
-# Instructions for Computing Centerlines
-
-## Centerlines from VMTK
+# Instructions for Computing Centerlines in VMTK
 
 * Install VMTK as instructed on their [website](http://www.vmtk.org/download/).
 * From the command line, navigate to the folder containing your "mesh.vtp" file, then run the following two commands:  
@@ -141,13 +190,3 @@ Extract a sub-region of an axon by selecting two points from the centerline to b
 * A file "centerline.vtp" will be created, which can be read back into Blender using the tools above.  The temporary file "tmp.vtp" can be deleted or ignored.
 
 Complete instructions can be found on the [VMTK Computing Centerlines website](http://www.vmtk.org/tutorials/Centerlines.html).
-<br>
-
-## A Method for Manually Creating or Extending Centerlines
-
-* Given at least one line segment, click and drag end point to the desired final locations (end points of the mesh).
-* Use *Mesh Tools - Subdivide* to get more vertices; adjust their locations as necessary.
-* Use *Mesh Tools - Remove Doubles* with a non-zero "Merge Distance" to achieve the vertex spacing of your choice.
-* Once the desired centerline is achieved, **Update Centerline** must be clicked.
-
-**Note about centerline precision**: Extreme precision of centerline vertices is not required.  As long as the centerline runs near the middle of the mesh with near-evenly spaced vertices, the tools in this add-on will function sufficiently well.  The centerline must always be completely in the interior of the mesh.
