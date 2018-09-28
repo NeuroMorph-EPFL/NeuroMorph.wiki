@@ -31,7 +31,7 @@ Three different methods for creating the centerline of a tubular structure are p
 
 Export the mesh so that it can be loaded in VMTK:
 * Select the mesh and click **Write Mesh to vtp**. This will bring up a window where you can choose where to save the vtp file.  Make sure it is called "mesh.vtp".
-* See the [Instructions for Computing Centerlines in VMTK](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Center-Lines-and-Cross-Sections#instructions-for-computing-centerlines-in-vmtk) section below for instructions on how to get the centerline using VMTK.
+* See the [Instructions for Computing Centerlines in VMTK](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Center-Lines-and-Cross-Sections#instructions-for-computing-centerlines-in-vmtk) section at the bottom of this document for instructions on how to get the centerline using VMTK.
 
 Click **Load Centerline from vtp**, navigate to the "centerline.vtp" file, click "Load centerline from vtp file".
 
