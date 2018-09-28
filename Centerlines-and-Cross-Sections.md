@@ -31,7 +31,7 @@ Three different methods for creating the centerline of a tubular structure are p
 
 Export the mesh so that it can be loaded in VMTK:
 * Select the mesh and click **Write Mesh to vtp**. This will bring up a window where you can choose where to save the vtp file.  Make sure it is called "mesh.vtp".
-* See the [Instructions for Computing Centerlines in VMTK](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Center-Lines-and-Cross-Sections#instructions-for-computing-centerlines-in-vmtk) section at the bottom of this document for instructions on how to get the centerline using VMTK.
+* See the [Instructions for Computing Centerlines in VMTK](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Centerlines-and-Cross-Sections#instructions-for-computing-centerlines-in-vmtk) section at the bottom of this document for instructions on how to get the centerline using VMTK.
 
 Click **Load Centerline from vtp**, navigate to the "centerline.vtp" file, click "Load centerline from vtp file".
 
@@ -39,7 +39,7 @@ Click **Load Centerline from vtp**, navigate to the "centerline.vtp" file, click
 
 * If the loaded centerline does not span the entire length of the mesh, you have two options:
   * Clean the mesh further and re-process in VMTK.
-  * Extend the centerline by hand using standard Blender functionality, making sure that the centerline points are roughly evenly spaced.  See [A Method for Manually Creating or Extending Centerlines](link) section below.  Once the desired centerline is achieved, **Update Centerline** must be clicked.  
+  * Extend the centerline by hand using standard Blender functionality, making sure that the centerline points are roughly evenly spaced, and remain inside the mesh.  See the [Create a Centerline by Hand](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Centerlines-and-Cross-Sections#3-create-a-centerline-by-hand) section below.  Once the desired centerline is achieved, **Update Centerline** must be clicked.  
 
 <p align="center">
 <img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Centerline_bright.png" />
