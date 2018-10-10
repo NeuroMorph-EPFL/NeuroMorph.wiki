@@ -7,7 +7,7 @@ VMTK is only able to generate centerlines of "clean" meshes.  This add-on provid
 <img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_panel.png" /> 
 </p>
 
-## Clean Mesh for Processing
+# Clean Mesh for Processing
 
 This function must be used before processing a mesh in VMTK, but it can also be used in many other situations when a simple mesh with clean water-tight geometry is desired.
 
@@ -48,7 +48,7 @@ Click **Load Centerline from vtp**, navigate to the "centerline.vtp" file, click
 
 ## 2. Generate an Approximate Centerline
 
-With the tubular structure in Edit mode, select a point near each end of the object.  If an end has a flat cap, for example if it was chopped off at the edge of an image stack, it is best to choose points not on the flat cap but instead near the end of the long surface.
+With the tubular structure in Edit mode, select a point near each end of the object.  It is best to choose points not on the very tips of the ends, but instead points near the end on the long surface.
 <p align="center">
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx1.png" />
 </p>
