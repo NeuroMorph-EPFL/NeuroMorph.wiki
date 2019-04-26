@@ -53,18 +53,18 @@ With the tubular structure in Edit mode, select a point near each end of the obj
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx1.png" />
 </p>
 
-Click **Approximate Centerline**.  This function will create a coarse approximation of a centerline with 25 points.
+Click **Approximate Centerline**.  This function will create a coarse approximation of a centerline using a quarter of the current **Number of Centerline Points**.
 <p align="center">
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx2.png" />
 </p>
 
-* The user must inspect the points of this new centerline object.  All points must be adjusted to lie within the tubular mesh, and any jagged sections should be approximately smoothed.
+* *Handling Mesh Intersections:* All vertices of the centerline approximation will lie inside the mesh.  However, it is possible that some edges connecting these vertices will intersect the mesh.  If this happens, the tool will detect these intersections, flash a warning to the user, and place a red ball at the location of each edge that intersects the mesh, for the user to inspect.  These marker balls are called "Edge Intersects Mesh Near Here" in the Blender Outliner.  The user should adjust the approximate centerline as necessary so that it lies completely inside the mesh, and then delete these marker balls.
 <p align="center">
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx_fix1.png" />
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx_fix2.png" />
 </p>
 
-* Once the approximate centerline has been adjusted, click **Update Approx. Centerline** to add more points to approximately equal the desired **Number of Centerline Points** (which will then be updated), and smooth the curve, so that it is ready for further analysis.
+* *Updating After Manual Adjustment:* If the approximate centerline has been adjusted by hand, click **Update Approx. Centerline** to add more points to approximately equal the desired **Number of Centerline Points** (which will then be updated), and smooth the curve, so that it is ready for further analysis.  If no adjusting was necessary, the tool will have already done this step automatically, and this button should not be clicked again.
 <p align="center">
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx_fix3.png" />
 </p>
