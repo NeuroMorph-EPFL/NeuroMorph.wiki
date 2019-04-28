@@ -53,13 +53,15 @@ With the tubular structure in Edit mode, select a point near each end of the obj
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx1.png" />
 </p>
 
-Click **Approximate Centerline**.  This function will create a coarse approximation of a centerline using a quarter of the current **Number of Centerline Points**.
+Click **Approximate Centerline**.  This function will create a coarse approximation of a centerline using a quarter of the current **Number of Centerline Points**, so this value should be increased or decreased for long or short structures.  Processing may take a couple minutes.
 <p align="center">
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx2.png" />
 </p>
 
-* *Handling Mesh Intersections:* All vertices of the centerline approximation will lie inside the mesh.  However, it is possible that some edges connecting these vertices will intersect the mesh.  If this happens, the tool will detect these intersections, flash a warning to the user, and place a red ball at the location of each edge that intersects the mesh, for the user to inspect.  These marker balls are called "Edge Intersects Mesh Near Here" in the Blender Outliner.  The user should adjust the approximate centerline as necessary so that it lies completely inside the mesh, and then delete these marker balls.
+* *Handling Mesh Intersections:* All vertices of the centerline approximation will lie inside the mesh.  However, it is possible that some edges connecting these vertices will intersect the mesh.  If this happens, the tool will detect these intersections and place a red ball at the center of each edge that intersects the mesh, for the user to inspect.  These marker balls are called "Edge Intersects Mesh Near Here" in the Blender Outliner.  If any such balls exist, the user should adjust the approximate centerline as necessary so that it lies completely inside the mesh, and then delete these marker balls.
+  * For long axons, increasing the **Number of Centerline Points** will result in fewer edges intersecting the mesh.
 <p align="center">
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/edge_mesh_intersect.png" />
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx_fix1.png" />
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx_fix2.png" />
 </p>
