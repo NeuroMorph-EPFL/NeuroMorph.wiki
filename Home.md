@@ -11,6 +11,6 @@ Use the navigation bar on the right to view the documentation for the 5 NeuroMor
 Please visit the [**NeuroMorph project website**](http://neuromorph.epfl.ch) for more information about the project.
 
 <p align="center">
-<img height="400px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/NeuroMorph_splash.png" /> 
+<img height="400px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/NeuroMorph_cropped.jpg" /> 
 </p>
 
