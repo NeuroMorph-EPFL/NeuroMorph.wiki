@@ -1,6 +1,6 @@
 ## Installing
 
-After installing [Blender](https://www.blender.org/),
+After installing [Blender](https://www.blender.org/) (latest compatible version is [v2.79b](https://download.blender.org/release/Blender2.79/)),
 
 * Download the desired NeuroMorph add-ons (".py" files) from the [NeuroMorph GitHub page](https://github.com/NeuroMorph-EPFL/NeuroMorph).
 
