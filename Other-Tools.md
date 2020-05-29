@@ -20,11 +20,17 @@ A pipeline for importing IMOD meshes into Blender.
 
 # Fiji Area Lists Export
 
-Script for Fiji to export TrakEM2 area lists as Wavefront (.obj) files. Optionally will display all 3D objects in Meshlab or OBJ Viewer automatically upon export, for efficient inspection. This script is meant to replace the functionality of the old 3D Viewer.
+Script for [Fiji](https://fiji.sc/) to export TrakEM2 area lists as Wavefront (.obj) files. Optionally will display all 3D objects in Meshlab or OBJ Viewer automatically upon export, for efficient inspection. This script is meant to replace the functionality of the old 3D Viewer.
 
 [Meshlab](http://www.meshlab.net/#download) or [OBJ Viewer](http://timmaxwell.org/pages/objviewer/index.html) must already be installed in order for the automatic display to work.
-<br>
 
+* In Fiji, go to File - Open and navigate to the Fiji_script_export_area_list_to_obj.py script file.  
+* With TrakEM2 open, in the "Z space" tab, select the area lists you want to export.  
+* In the text of the script itself, define:
+  * **resample**: the sampling resolution.  When this is low (eg 1.0), the computation time can be very slow.  We recommend that you start with a value like 3 or 10.  
+  * **filepath**: the folder where you would like the exported .obj files to be saved.  
+  * If you would like the 3D objects to be viewed automatically in Meshlab or in OBJ Viewer once they are created, define **open_in_meshlab** or **open_in_OBJ_Viewer** to be "yes" or "no", and also define **my_operating_system**.  This option is currently only available for "mac" or "linux".  
+<br>
 
 
 # Parent-Child Tools
