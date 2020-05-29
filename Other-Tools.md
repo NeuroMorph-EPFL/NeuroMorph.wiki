@@ -30,6 +30,11 @@ Script for [Fiji](https://fiji.sc/) to export TrakEM2 area lists as Wavefront (.
   * **resample**: the sampling resolution.  When this is low (eg 1.0), the computation time can be very slow.  We recommend that you start with a value like 3 or 10.  
   * **filepath**: the folder where you would like the exported .obj files to be saved.  
   * If you would like the 3D objects to be viewed automatically in Meshlab or in OBJ Viewer once they are created, define **open_in_meshlab** or **open_in_OBJ_Viewer** to be "yes" or "no", and also define **my_operating_system**.  This option is currently only available for "mac" or "linux".  
+* Click "Run" under the script.  Depending on the sampling resolution and the number and size of objects being exported, this may take a couple minutes.
+
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/fiji_obj_export_screenshot.png" />
+</p>
 <br>
 
 
