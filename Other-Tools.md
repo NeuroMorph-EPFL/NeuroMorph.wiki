@@ -1,6 +1,9 @@
 [**Import Objects**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Import-Objects)
 Import object models from .obj files obtained through 3D image segmentation software into Blender.
 
+[**Fiji Area Lists Export**](#fiji-area-list-export)
+Script for Fiji to export TrakEM2 area lists as Wavefront (.obj) files and optionally view in 3D.
+
 [**Parent-Child Tools**](#parent-child-tools)
 An easy interface to show/hide/delete all children of an object and assign the parent of selected objects.
 
@@ -13,6 +16,15 @@ Macro for Fiji to creates image stacks in the X and Y dimensions, given an origi
 [**IMOD to Blender**](#imod-to-blender)
 A pipeline for importing IMOD meshes into Blender.
 <br><br>
+
+
+# Fiji Area Lists Export
+
+Script for Fiji to export TrakEM2 area lists as Wavefront (.obj) files. Optionally will display all 3D objects in Meshlab or OBJ Viewer automatically upon export, for efficient inspection. This script is meant to replace the functionality of the old 3D Viewer.
+
+[Meshlab](http://www.meshlab.net/#download) or [OBJ Viewer](http://timmaxwell.org/pages/objviewer/index.html) must already be installed in order for the automatic display to work.
+<br>
+
 
 
 # Parent-Child Tools
