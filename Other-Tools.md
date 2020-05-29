@@ -1,7 +1,7 @@
 [**Import Objects**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Import-Objects)
 Import object models from .obj files obtained through 3D image segmentation software into Blender.
 
-[**Fiji Area Lists Export**](#fiji-area-list-export)
+[**Fiji Area Lists Export**](#fiji-area-lists-export)
 Script for Fiji to export TrakEM2 area lists as Wavefront (.obj) files and optionally view in 3D.
 
 [**Generate 3D Image Stacks**](#generate-3d-image-stacks)
