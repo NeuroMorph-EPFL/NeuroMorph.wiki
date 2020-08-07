@@ -22,6 +22,7 @@
   * [Sphere to Surface Distances](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Proximity-Analysis#sphere-to-surface-distances)
 * [**Other Tools**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools)
   * [Import Objects](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Import-Objects)  
+  * [Fiji Area Lists Export](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#fiji-area-lists-export)  
   * [Parent-Child Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#parent-child-tools)
   * [NeuroMorph Naming](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#neuromorph-naming)
   * [Generate 3D Image Stacks](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#generate-3d-image-stacks)
