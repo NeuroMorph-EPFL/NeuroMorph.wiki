@@ -139,7 +139,7 @@ Draw curves on an image, combine several curves into a surface.
 Select a grid point on an image and make visible any objects in the scene that contain that point that are currently hidden.
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/retrieve_obj_panel.png" /> 
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/retrieve_obj_panel_2.79.png" /> 
 </p>
 
 * **Display Grid**:  Overlays a grid of **nx** by **ny** points on the active image.  (For images from the X or Y image stacks, **nz** is also used.)
