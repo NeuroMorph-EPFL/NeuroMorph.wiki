@@ -51,6 +51,7 @@ Then install as above.
   * [Sphere to Surface Distances](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Proximity-Analysis-2.79#sphere-to-surface-distances)
 * [**Other Tools**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools-2.79)
   * [Import Objects](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Import-Objects-2.79)  
+  * [Fiji Area Lists Export](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools-2.79#fiji-area-lists-export)  
   * [Parent-Child Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools-2.79#parent-child-tools)
   * [NeuroMorph Naming](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools-2.79#neuromorph-naming)
   * [Generate 3D Image Stacks](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#generate-3d-image-stacks)
