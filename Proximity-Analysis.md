@@ -9,12 +9,6 @@ The [**Sphere to Surface Distances**](#sphere-to-surface-distances) tool compute
 
 # Proximity Analysis
 
-### Selecting Objects for Analysis
-* Select first object, then click **Set Object 1**.
-* Select second object, then click **Set Object 2**.
-* Object order does not matter.
-
-
 ### Define Search Distance
 * Enter the desired search distance as the **Max Distance**.  The computation will search for all distinct regions of the two object surfaces that are within this distance of each other.  See "d" in the image below.
 
@@ -24,13 +18,14 @@ The [**Sphere to Surface Distances**](#sphere-to-surface-distances) tool compute
 
 ### Perform Calculation
 
-* Define the output file name and location where the interacting region surface areas will be exported.
+* Define the **Output file** name and location where the interacting region surface areas will be exported.  
+* Select the two mesh objects for analysis.  (Click on one, then holding shift, click on the other.)  
 * Click **Compute Interactions**.  Computation time grows exponentially with the number of vertices, so can take minutes (or even hours) for large objects.
 
 
 ### Output
 
-* All interacting sub-regions of the two input objects will be created as children of the original objects.  The objects are initially not visible, but can be viewed individually, or all made visible using the [NeuroMorph Parent-Child Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools).  For example, see pairs of interacting regions below.
+* All interacting sub-regions of the two input objects will be created as children of the original objects.  The objects are initially not visible, but can be viewed individually, or all made visible using the [NeuroMorph Parent-Child Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#parent-child-tools).  For example, see pairs of interacting regions below.
 
 <p align="center">
 <img height="175px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/proximity_before.png" /> <img height="175px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/proximity_after.png" /> 
@@ -41,7 +36,7 @@ The [**Sphere to Surface Distances**](#sphere-to-surface-distances) tool compute
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/proximity_after_real.png" />
 </p>
 
-* The output .csv file contains a column with the names of the sub-regions of the first object (eg ob1.001), their surface areas, the corresponding regions of the second object (eg ob2.027), their surface areas, and the centroid of the two regions.
+* The output .csv file contains a column with the names of the sub-regions of the first object (eg "ob1.001"), their surface areas, the corresponding regions of the second object (eg "ob2.027"), their surface areas, and the centroid of the two regions.
 
 * **Note: Regions where Surface Area = 0**:  
   * Edges and vertices that are not part of any faces are removed at the end of the procedure.  This means that there may be a region of mesh faces on one object with no corresponding region on the second object, because the corresponding region consisted only of vertices or edges, so had a surface area of 0.
