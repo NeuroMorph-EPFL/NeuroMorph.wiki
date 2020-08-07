@@ -13,7 +13,7 @@ The use of this module is not required to use the rest of the NeuroMorph toolkit
 The script inserts a panel called "Import Objects" into the Scene context of the Properties panel at the bottom right of the Blender interface.  The user is then able to define settings appropriate for the specific .obj files to be imported.
 
 <p align="center">
-<img height="500px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/importing_panel_location.png" />  
+<img height="500px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/importing_panel_location_2.79.png" />  
 </p>
 
 * **Use Remesh**:  Apply Blender's remesh modifier to the objects on import.  (If unselected, no changes will be made to the objects on import.)
