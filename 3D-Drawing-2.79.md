@@ -4,7 +4,7 @@ The [**Retrieve Object from Image**](#retrieve-object-from-image) module is an a
 
 <p align="center">
 <img align="top" height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/annotations.png" />  
-<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/3D_drawing_panel.png" /> 
+<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/3D_drawing_panel_2.79.png" /> 
 </p>
 <br>
 
