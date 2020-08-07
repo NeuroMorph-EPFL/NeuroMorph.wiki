@@ -57,7 +57,7 @@ Quickly measure lengths on a single image or across many images in the image sta
 * Segment lengths can be exported by clicking **Export Segments Lengths**.
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/segment_measure1.png" /> <img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/segment_measure2.png" /> 
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/segment_measure1.png" /> <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/segment_measure2.png" /> 
 </p>
 <br>
 
