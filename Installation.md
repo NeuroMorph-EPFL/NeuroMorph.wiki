@@ -1,25 +1,36 @@
 ## Installing
 
-After installing [Blender](https://www.blender.org/) (latest compatible version is [v2.79b](https://download.blender.org/release/Blender2.79/)),
+After installing [Blender](https://www.blender.org/) version 2.80 or higher,
 
 * Download the desired NeuroMorph add-ons (".py" files) from the [NeuroMorph GitHub page](https://github.com/NeuroMorph-EPFL/NeuroMorph).
 
-* Open Blender and go to *Menu - File - User Preferences - Addons - Install from File* (at the bottom).
+* Open Blender and go to *Preferences*, either form the *Edit* menu, or from the *Preferences* editor panel.
 
-* Navigate to the folder that contains the downloaded ".py" add-on files. Select each one and click "Install from File".
+* Click on the *Add-ons* button on the left.
 
-* On the left-hand side, select the "User" category, then select each add-on by ticking its check box.
+* Click *Install* at the top.
 
-* Click "Save User Settings" at the bottom and close the window.
+* Navigate to the folder that contains the downloaded ".py" add-on files. Select one add-on file and click *Install Add-on*.
 
-* The add-ons will appear in the "NeuroMorph" tab on the left of the Blender interface.
+* In the drop-down, select *User* (not *All*).
+
+* Tick the check box next to the add-on.
+
+* Repeat for each add-on.  Note: to see a list of all add-ons installed, you might need to delete the contents of the search box.
+
+* The add-ons will appear in the NeuroMorph tab in the upper right of the Blender interface.  You first need to expand the tools:
+
+<p align="left">
+<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/addon_loc1_circled.png" />  
+<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/addon_loc2_circled.png" /> 
+</p>
 
 
 ## Updating
 
 To install a newer version of an add-on, first remove the previous version:
-* From *Menu - File - User Preferences - Addons*, select the "User" category on the left-hand side.
+* In *Preferences - Add-ons*, select the *User* category in the drop-down.
 
-* Click on the arrow next to the add-on, then click "Remove".
+* Click on the arrow to the left of the tick box for the add-on, then click *Remove*.
 
-Then install as above.
+Then re-install the ".py" add-on file as above.
