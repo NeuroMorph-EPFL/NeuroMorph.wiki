@@ -4,7 +4,7 @@ VMTK is only able to generate centerlines of "clean" meshes.  This add-on provid
 
 <p align="center">
 <img align="top" height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Centerline_crosssections.png" /> 
-<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_panel.png" /> 
+<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_panel_2.79.png" /> 
 </p>
 
 # Clean Mesh for Processing
