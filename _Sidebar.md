@@ -1,6 +1,7 @@
 ## NeuroMorph Documentation  
 [Home](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki)  
 [Installation](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Installation)  
+[Legacy Instructions for Blender 2.79](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Instructions-for-Blender-2.79)
 
 #### Modules  
 * [**3D Drawing**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing)  
