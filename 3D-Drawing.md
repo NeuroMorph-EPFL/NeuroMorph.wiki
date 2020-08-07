@@ -44,6 +44,24 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
 <br>
 
 
+## Measure Segments from Scroll Mode
+
+Quickly measure lengths on a single image or across many images in the image stack.
+
+* From scroll mode, **press P** to mark one end of the segment, and P again to mark the other end.  The endpoints can be on the same image or on different images in the stack.
+
+* A segment object will be created, and its length will be displayed in the NeuroMorph panel.
+
+* The segment objects will be created as children of a "SegmentParent" object in the Scene Outliner.  Clicking on a segment will display its length in the NeuroMorph panel.
+
+* Segment lengths can be exported by clicking **Export Segments Lengths**.
+
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/segment_measure1.png" /> <img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/segment_measure2.png" /> 
+</p>
+<br>
+
+
 
 ## Mark Points on Images
 
