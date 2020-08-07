@@ -1,4 +1,4 @@
-The [**3D Drawing**](#navigating-with-the-image-stack-ladder) module allows the user to scroll through images stacks in all 3 dimensions, place spherical markers (vesicles) on images in 3D, and draw curves on images that can be constructed into both open surfaces (synapses) and closed surfaces (mitochondria) in 3D. Open surfaces with holes can also be constructed.
+The [**3D Drawing**](#navigating-with-the-image-stack-ladder) module allows the user to scroll through images stacks in all 3 dimensions, quickly measure segment lengths, place spherical markers (vesicles) on images in 3D, and draw curves on images that can be constructed into both open surfaces (synapses) and closed surfaces (mitochondria) in 3D. Open surfaces with holes can also be constructed.
 
 The [**Retrieve Object from Image**](#retrieve-object-from-image) module is an additional tool to aid in scene exploration and connectivity analysis when there are many hidden objects in the scene.
 
@@ -21,6 +21,13 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
 
 ## Display Images from an Image Stack
 
+**Note:**  Images will only be displayed when Blender's *Viewport Shading* is set to "Material Preview" or "Render Preview", which can be set in the upper right corner of the 3D Viewport.  We recommend to use NeuroMorph in the "Material Preview" mode.
+
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/viewport_shading_circled.png" /> 
+</p>
+
+
 * **Image Stack Dimensions (microns)**: The x-, y-, and z-dimensions of the original image stack used to obtain the mesh objects, in microns. (Must be consistent with the imported meshes, else the images will display incorrectly.)
 
 * **Source Z**: Click to navigate to the folder containing the images of the original image stack (the Z-dimension).
@@ -30,11 +37,10 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
 * **Show Image at Vertex**:  Displays image plane(s) from stack at the location of highlighted mesh point (in Edit mode), either from the Image Stack Ladder or from any scene object.  Can display multiple images at once.  (It is not recommended to click this button with more than just a few highlighted points.)
   * Check the **Center to Image** box to center the view to the new image.
 
-* **Scroll Through Image Stack**:  From an active image, use the mouse scroll wheel to scroll through the image stack and have the images displayed at their proper locations superimposed on the mesh objects.  (Shortcut: *ctrl-y*)
-  * Can add markers, draw and erase on images from scroll mode.
+* **Scroll Through Image Stack**:  From an active image, use the mouse scroll wheel to scroll through the image stack and have the images displayed at their proper locations superimposed on the mesh objects.  (Shortcut: *ctrl-x*)
+  * It is possible to measure, add markers, and draw on images from scroll mode.
   * Optionally scroll through the image stack faster by pressing shift while scrolling, moving the image by the **shift step** instead of 1.
 
-* **Include images in render**:  Must be checked to have images rendered as visible textured planes in an animation.
 <br>
 
 
@@ -66,10 +72,6 @@ Draw curves on an image, combine several curves into a surface.
 * **Draw Object Outline**:  Draw curve on image surface using Blender's grease pencil.
   * Shortcut: *ctrl-d*
   * From scroll mode both *ctrl-d* and simply *d* will work.
-
-* **Erase** part of the curve if necessary and continue to draw to achieve the desired curve.
-  * Shortcut:  *ctrl-e*
-  * From scroll mode both *ctrl-e* and simply *e* will work.
 
 <p align="center">
 <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp_drawing.png" />
