@@ -3,7 +3,7 @@ The [**Proximity Analysis**](#proximity-analysis) module calculates the regions 
 The [**Sphere to Surface Distances**](#sphere-to-surface-distances) tool computes the closest distance from each vesicle sphere to a synapse mesh. Outputs list of distances from each vesicle.
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/prox_panel.png" /> 
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/prox_panel_2.79.png" /> 
 </p>
 
 
