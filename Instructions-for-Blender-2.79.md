@@ -1,6 +1,6 @@
 ## Instructions for Blender 2.79
 
-This page contains legacy instructions for the installation and use of NeuroMorph in Blender 2.79 and below.
+This page contains legacy instructions for the installation and use of NeuroMorph in Blender 2.79.
 
 
 ## Installing
@@ -27,8 +27,7 @@ To install a newer version of an add-on, first remove the previous version:
 
 * Click on the arrow next to the add-on, then click "Remove".
 
-Then install as above.
-[Installation](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Installation-2.79)  
+Then install as above.  
 
 
 
