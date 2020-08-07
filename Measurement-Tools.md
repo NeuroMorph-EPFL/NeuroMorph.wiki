@@ -2,7 +2,7 @@ This module measures surface areas, volumes, and lengths of regions of meshes sp
 
 <p align="center">
 <img align="top" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/measurements.png" /> 
-<img align="top" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Measurement_Tools_panel.png" />
+<img align="top" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/measurement_tools_panel.png" />
 </p>
 <br>
 
