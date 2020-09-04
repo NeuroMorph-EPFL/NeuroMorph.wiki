@@ -97,8 +97,7 @@ Draw curves on an image, combine several curves into a surface.
 
 * **Use This Curve**:  Once you are satisfied with the drawn curve, click to convert drawn curve to Blender mesh object curve.
   * Shortcut:  *ctrl-shift-d* 
-
-* **Convert Curve on Release**:  For faster annotations, check this box to convert drawn curve to mesh curve immediately on mouse release.
+  * From scroll mode, this happens automatically as soon as you release the mouse click after drawing a curve.
 
 <p align="center">
 <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp1.png" />
@@ -108,7 +107,7 @@ Draw curves on an image, combine several curves into a surface.
 
 * **Closed Curve**:  Check this box if you are drawing closed tube-like surfaces.  Note that this add-on cannot handle branching.
 
-* **Construct Mesh Surface from Curves**:  Select several mesh curves, then click to combine them into a single smooth mesh surface.  For a smoother surface, use more individual curves.
+* **Construct Mesh Surface from Curves**:  Select several mesh curves, then click this button to combine them into a single smooth mesh surface.  For a smoother surface, use more individual curves.
 
 <p align="center">
 <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp2.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp3.png" />
@@ -120,7 +119,7 @@ Draw curves on an image, combine several curves into a surface.
 
 * The 2D surface construction tool is able to handle any number of holes in the surface mesh.
 
-* To "draw" a hole, simply draw the surface curves that are on either side of the hole, leaving a gap where the hole should be.  Both sides of the hole must be drawn on the same image slice (see red curves on the right), otherwise the tool will not recognize the two curves as being on either side of a single hole.  
+* To "draw" a hole, simply draw the surface curves that are on either side of the hole, leaving a gap where the hole should be.  Both sides of the hole must be drawn on the same image slice, otherwise the tool will not recognize the two curves as being on either side of a single hole.  
 
 * Select all curves and click **Construct Mesh Surface from Curves** as before. 
 
@@ -149,6 +148,9 @@ Draw curves on an image, combine several curves into a surface.
 * **Add Transparency**:  Define transparency and color of selected object.  Provides alpha (transparency) and color boxes for user input.
 
 * **Delete Transparency**:  Removes transparency of selected object.
+
+*Note: The color material created from the Add Transparency button will be visible in all Viewport Shading modes. This tool can be used to update old color materials to Blender 2.8, or to extend colors to other material shading modes.*
+
 <br>
 <br>
 
@@ -158,9 +160,7 @@ Draw curves on an image, combine several curves into a surface.
 
 Select a grid point on an image and make visible any objects in the scene that contain that point that are currently hidden.
 
-<p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/retrieve_obj_panel.png" /> 
-</p>
+*This tool has not yet been updated to Blender 2.8*
 
 * **Display Grid**:  Overlays a grid of **nx** by **ny** points on the active image.  (For images from the X or Y image stacks, **nz** is also used.)
 
