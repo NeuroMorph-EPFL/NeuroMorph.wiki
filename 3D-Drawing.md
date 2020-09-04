@@ -34,12 +34,12 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
   * Optionally, also add image stacks in the X- and/or Y- dimensions, to be able to visualize images in all 3 dimensions.
   * The X and Y image stacks can be generated using the provided [Generate 3D Image Stacks](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#generate-3d-image-stacks) macro for [Fiji](https://fiji.sc/).
 
-* **Show Image at Vertex**:  Displays image plane(s) from stack at the location of highlighted mesh point (in Edit mode), either from the Image Stack Ladder or from any scene object.  Can display multiple images at once.  (It is not recommended to click this button with more than just a few highlighted points.)
+* **Show Image at Vertex**:  Displays image plane(s) from stack at the location of highlighted mesh point (in Edit mode), either from the Image Stack Ladder or from any scene object.  Can display multiple images at once.  (It is not recommended to click this button with more than just a few points selected.)
   * Check the **Center to Image** box to center the view to the new image.
 
-* **Scroll Through Image Stack**:  From an active image, use the mouse scroll wheel to scroll through the image stack and have the images displayed at their proper locations superimposed on the mesh objects.  (Shortcut: *ctrl-x*)
-  * It is possible to measure, add markers, and draw on images from scroll mode.
-  * Optionally scroll through the image stack faster by pressing shift while scrolling, moving the image by the **shift step** instead of 1.
+* **Scroll Through Image Stack**:  With one image selected, use the mouse scroll wheel to scroll through the image stack and have the images displayed at their proper locations superimposed on the mesh objects.  (Shortcut: *ctrl-x*)
+  * It is possible to measure, add markers, and draw on images from scroll mode (see below).
+  * Optionally, scroll through the image stack faster by pressing shift while scrolling, moving the image by the **shift step** instead of 1.
 
 <br>
 
@@ -73,7 +73,7 @@ Place spheres of any size on images with a single click.
   * Adjust radius by setting **marker radius (microns)**.
   * Shortcut: *alt-m*, works from scroll mode.
 
-* **Coarse Markers**:  Create coarse marker spheres with fewer vertices, keep this checked when using scenes with many markers.
+* **Coarse Markers**:  Create coarse marker spheres that use fewer vertices; keep this checked for scenes with many markers.
 
 <p align="center">
 <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/marking_vesicles1.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/marking_vesicles2.png" /> 
