@@ -11,13 +11,14 @@ This module measures surface areas, volumes, and lengths of regions of meshes sp
 
 * Select the mesh object to be measured and enter Edit Mode by clicking tab on the keyboard.
 
-* Select the vertices of the subregion to be measured.  This can be done using the lasso select (shortcut: *ctrl - left click*) to drag the mouse to form a freehand selection area.  Non-visible vertices can be selected by disabling the ["limit selection to visible"](https://blenderartists.org/uploads/default/original/3X/9/2/927718e196fdc809ec34fcd5dd91da527f8bd1a1.jpeg) option in Blender at the bottom of the Blender interface in Edit Mode).  Vertices can be deselected by hitting the *a* key.
+* Select the vertices of the subregion to be measured.  This can be done using the lasso select (shortcut: *ctrl - right click*) to drag the mouse to form a freehand selection area.
+  * All vertices can be selected by hitting the *a* key, or deselected by hitting *a* twice.  
+  * Non-visible vertices can be selected by activating the "Toggle X-Ray" option at the top right of the Blender interface:  <img src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/toggle x-ray.png" />  
 
 <p align="center">
 <img height="170px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Select_lasso1.png" /> 
 <img height="170px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Select_lasso2.png" />
-</p>
-<br>
+</p>  
 
 * Click on either the **Surface Area** or the **Volume** button. Make sure to give a name to the feature measured, eg. "spine1".
   * **Surface Area**:  Measures the surface area of the continuous region defined by the currently selected vertices.  Creates a new mesh object as a child of the active object called "name"_surf that consists of exactly those vertices selected.
@@ -31,12 +32,12 @@ This module measures surface areas, volumes, and lengths of regions of meshes sp
   * **Both**:  Calls both Surface Area and Volume.
   * **Multi Object**:  Measures both surface area and volume of all selected objects.  This button is useful for measuring many small closed objects at once, and only the "name"_vol objects (which contain both surface area and volume measurements) are created.
 
-* The measured feature will be a child of the original object, and will be hidden (to make visible, click on the eye icon). It will be listed in the "Outliner" window on the right.
+* The newly created object of measurement will be added to the scene as a child of the original object, and will be hidden (to make visible, click on the eye icon). It will be listed in the "Outliner" window on the right.
 
-* The measured values are displayed in the "Geometry Properties" panel of the "Object" context in the Properties window (bottom right of the Blender interface).
+* The measured values of the currently selected object are displayed in the "Object Properties" tab of the "Properties" editor.  Scroll down to the section called "NeuroMorph Geometry Properties".  Click on the newly created child object to see its calculated properties.
 
 <p align="center">
-<img src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/ObjectProperties_cropped.png" />
+<img src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/geometry_properties.png" />
 </p>
 <br>
 
@@ -44,9 +45,9 @@ This module measures surface areas, volumes, and lengths of regions of meshes sp
 
 ## Length Measurements
 
-All length measurements calculated will be displayed directly in the panel.  
+All length measurements calculated will be displayed directly in the panel.  If a length object is created, then its length will also be displayed under "NeuroMorph Geometry Properties" as described above.  
 
-Uncheck "Create Length Object" if you do not want to create a child object of edges used in the length calculation.
+Uncheck "Create Length Object" if you do not want to create a child object of the edges used in the length calculation.
 
 * **Distance Between 2 Points**:  Length of line segment connecting two points in space (select two vertices, the click).  Child object will be called "name"_dist_3D_seg.  Example of two such segments seen here.
 
@@ -54,13 +55,13 @@ Uncheck "Create Length Object" if you do not want to create a child object of ed
 <img height="250px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Distpath2.png" />
 </p>
 
+* **Length of Selected Edges**:  Total distance of all selected edges (select all desired edges or points to include, then click).  Child object will be called "name"_dist_edges.
+
 * **Shortest Distance on Mesh**:  Shortest path between two points through vertices on the mesh (select two vertices, the click).  Child object will be called "name"_dist_on_mesh.
 
 <p align="center">
 <img height="250px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Distpath3.png" />
 </p>
-
-* **Length of Selected Edges**:  Total distance of all selected edges (select all desired edges or points to include, then click).  Child object will be called "name"_dist_edges.
 <br>
 
 
