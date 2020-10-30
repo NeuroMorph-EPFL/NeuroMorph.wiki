@@ -23,9 +23,9 @@ This function must be used before attempting to generate a centerline, but it ca
 # Generate Centerlines
 
 Three different methods for creating the centerline of a tubular structure are provided.
-1. Using the external tool VMTK:  will provide a very nice centerline, but takes a bit of effort.
-2. Approximate centerlines:  create an approximate centerline in Blender that works for most purposes.
-3. Create a centerline by hand:  also an option.
+1. Use the external tool VMTK.  This will provide a very nice centerline, but takes a bit of effort.  *(Panel row M1)*
+2. Use the provided NeuroMorph function to generate an approximate centerline.  The centerline this produces is sufficient for most purposes, but often requires some adjustment by the user.  *(Panel row M2)*
+3. Create a centerline by hand using built-in Blender functionality.  *(Panel row M3)*
 
 Note: Branching is not supported in this tool.  However, branching structures can be analyses by generating separate centerlines for each branch.  
 
@@ -41,7 +41,7 @@ Click **Load Centerline from vtp**, navigate to the "centerline.vtp" file, click
 
 * If the loaded centerline does not span the entire length of the mesh, you have two options:
   * Clean the mesh further and re-process in VMTK.
-  * Extend the centerline by hand using standard Blender functionality, making sure that the centerline points are roughly evenly spaced, and remain inside the mesh.  See the [Create a Centerline by Hand](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Centerlines-and-Cross-Sections#3-create-a-centerline-by-hand) section below.  Once the desired centerline is achieved, **Update Centerline** must be clicked.  
+  * Extend the centerline by hand using built-in Blender functionality, making sure that the centerline points are roughly evenly spaced, and remain inside the mesh.  See the [Create a Centerline by Hand](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Centerlines-and-Cross-Sections#3-create-a-centerline-by-hand) section below.  Once the desired centerline is achieved, **Use Selected Centerline** must be clicked to inform the system about the changes.  
 
 <p align="center">
 <img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Centerline_bright.png" />
@@ -68,7 +68,7 @@ Click **Approximate Centerline**.  This function will create a coarse approximat
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx_fix2.png" />
 </p>
 
-* *Updating After Manual Adjustment:* If the approximate centerline has been adjusted by hand, click **Update Approx. Centerline** to add more points to approximately equal the desired **Number of Centerline Points** (which will then be updated), and smooth the curve, so that it is ready for further analysis.  If no adjusting was necessary, the tool will have already done this step automatically, and this button should not be clicked again.
+* *Updating After Manual Adjustment:* If the approximate centerline has been adjusted by hand, the **Update Approx. Centerline** button should then be clicked.  This will add more points to approximately equal the desired **Number of Centerline Points** (which will then be updated), and smooth the curve, so that it is ready for further analysis.  If no adjusting was necessary, the tool will do this step automatically, and this button should not be clicked again.
 <p align="center">
 <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx_fix3.png" />
 </p>
@@ -77,14 +77,15 @@ Click **Approximate Centerline**.  This function will create a coarse approximat
 
 ## 3. Create a Centerline by Hand
 
-Any method for creating a 2D mesh object is acceptable, the **Update Centerline** button must simply be clicked with the desired object selected.  The following is one method for creating a centerline object in Blender:
+Any method for creating a 2D mesh object is acceptable, the **Use Selected Centerline** button must simply be clicked with the desired object selected.  The following is one method for creating a centerline object in Blender:
 
-* Given at least one line segment, click and drag end point to the desired final locations (end points of the mesh).
-* Use *Mesh Tools - Subdivide* to get more vertices; adjust their locations as necessary.
-* Use *Mesh Tools - Remove Doubles* with a non-zero "Merge Distance" to achieve the vertex spacing of your choice.
-* Once the desired centerline is achieved, **Update Centerline** must be clicked.
+* Start with a mesh consisting of one line segment, for example by creating a plane (*Add - Mesh - Plane*) and removing two of its vertices. 
+* Click and drag the two endpoints of the segment to the desired end points of the mesh.
+* From Edit mode, Use *Edge - Subdivide* to get more vertices; drag and drop new midpoints to adjust their locations as necessary.
+* Use *Mesh - Merge - By Distance* with a non-zero "Merge Distance" to achieve the vertex spacing of your choice.
+* Once the desired centerline is achieved, **Use Selected Centerline** must be clicked.
 
-**Note about centerline precision**: Extreme precision of centerline vertices is not required.  As long as the centerline runs near the middle of the mesh with near-evenly spaced vertices, the tools in this add-on will function sufficiently well.  The centerline must always be completely in the interior of the mesh.
+**Note about centerline precision**: Extreme precision of centerline vertices is not required.  As long as the centerline runs near the middle of the mesh with near-evenly spaced vertices, the tools in this add-on will function sufficiently well.  However, the centerline must always be completely contained in the interior of the mesh.
 <br>
 <br>
 
