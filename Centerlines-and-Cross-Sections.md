@@ -27,7 +27,10 @@ Three different methods for creating the centerline of a tubular structure are p
 2. Use the provided NeuroMorph function to generate an approximate centerline.  The centerline this produces is sufficient for most purposes, but often requires some adjustment by the user.  *(Panel row M2)*
 3. Create a centerline by hand using built-in Blender functionality.  *(Panel row M3)*
 
-Note: Branching is not supported in this tool.  However, branching structures can be analyses by generating separate centerlines for each branch.  
+Please note: 
+* The centerline might not be visible in Solid mode, even if the surrounding mesh object is transparent. We recommend using "Material Preview" mode for all NeuroMorph operations, see instructions for changing the Viewport Shading mode [here](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing#display-images-from-an-image-stack).
+* Centerline branching is not supported in this tool.  However, branching structures can be analyses by generating separate centerlines for each branch.  
+
 
 ## 1. Create Centerline Using VMTK
 
