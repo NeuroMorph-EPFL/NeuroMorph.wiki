@@ -149,7 +149,7 @@ Draw curves on an image, combine several curves into a surface.
 
 * **Delete Transparency**:  Removes transparency of selected object.
 
-*Note:*
+*Notes:*
 * *The color material created from the Add Transparency button will be visible in all Viewport Shading modes. As [described above](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing#display-images-from-an-image-stack), we recommend using the "Material Preview" mode with all NeuroMorph tools.*
 * *This tool can be used to update old color materials to Blender 2.8, or to extend colors to other material shading modes.*
 
