@@ -57,7 +57,7 @@ This tool computes the closest distance from the center of each sphere (vesicle)
 </p>
 
 ### Set-up
-* Each vesicle is assumed to be a spherical mesh object.  The shape of the vesicle objects is ignored, and distances are calculated from the center of mass of each vesicle object.
+* Each vesicle is assumed to be a spherical mesh object.  The shape of the vesicle objects is ignored, and distances are calculated from the center of mass of each vesicle object, so other shapes can also be used.
 * The vesicle spheres are all distinct child objects of the synapse mesh object.
 * The synapse object has no child objects other than the vesicle spheres.
 * The synapse object can be either a 2D surface or the outline of a 3D solid object.
