@@ -8,7 +8,7 @@ Creates tight bounding boxes of selected objects and exports their dimensions.
 [**Quick Lengths**](#quick-lengths)
 *Documentation coming soon.*
 
-[**Object List**](#quick-lengths)
+[**Object List**](#object-list)
 *Documentation coming soon.*
 
 [**NeuroMorph Naming**](#neuromorph-naming)
