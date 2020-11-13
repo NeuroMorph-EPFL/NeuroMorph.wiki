@@ -2,6 +2,9 @@
 [**Parent-Child Tools**](#parent-child-tools)
 An easy interface to show/hide/delete all children of an object and assign the parent of selected objects.
 
+[**Bounding Boxes**](#bounding-boxes)
+Creates tight bounding boxes of selected objects and exports their dimensions.
+
 [**NeuroMorph Naming**](#neuromorph-naming)
 An interface for naming objects according to a naming convention developed for neural structures.
 
@@ -41,6 +44,25 @@ An easy interface to show/hide/select/delete all children of an object and assig
 * **Assign Parent Object**:  Assigns all selected objects to be children of the object chosen from the drop-down menu.
 <br>
 
+
+# Bounding Boxes
+
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/bounding_box_panel.png" />
+</p>
+
+Creates tight bounding boxes for selected objects, and exports their dimensions.
+* **Input**:  one selected object, which can be any of the following:
+  * A single object
+  * An object with many children:  the tool will find the bounding boxes of all the children, and ignore the parent.
+  * An object that consists of several distinct joined objects: the tool will first separate the object into its distinct parts, and find the bounding boxes of each distinct part.
+* **Output**: 
+  * A new scene object called BBox_(input_object_name)_parent, containing all the bounding box objects as children.  They will be named in correspondence with the object they enclose.
+  * If the input object consisted of several distinct joined object, then a new scene object will be created to hold the separated sub-objects as children.
+  * A .csv file will be exported to the location defined by the user in the tool.  This file will contain the maximum, middle, and minimum lengths of each bounding box.  In order to help detect long objects, the tool also provides two further measurements:
+    * The ratio of the maximum length to the average value of the middle and minimum lengths.
+    * The volume of the mesh contained inside the bounding box.  This value is only meaningful if the mesh is clean (that is, a "manifold", non-self-intersecting water-tight object); more information about cleaning meshes can be found [here](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Centerlines-and-Cross-Sections#clean-mesh-for-processing).
+<br>
 
 
 # NeuroMorph Naming
