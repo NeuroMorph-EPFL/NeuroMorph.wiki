@@ -1,59 +1,25 @@
-[**Import Objects**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Import-Objects)
-Import object models from .obj files obtained through 3D image segmentation software into Blender.
-
-[**Fiji Area Lists Export**](#fiji-area-lists-export)
-Script for Fiji to export TrakEM2 area lists as Wavefront (.obj) files and optionally view in 3D.
-
-[**Generate 3D Image Stacks**](#generate-3d-image-stacks)
-Macro for Fiji to creates image stacks in the X and Y dimensions, given an original image stack.
-
+***For Blender:***  
 [**Parent-Child Tools**](#parent-child-tools)
 An easy interface to show/hide/delete all children of an object and assign the parent of selected objects.
 
 [**NeuroMorph Naming**](#neuromorph-naming)
 An interface for naming objects according to a naming convention developed for neural structures.
 
+[**Import Objects**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Import-Objects)
+Import object models from .obj files obtained through 3D image segmentation software into Blender.
+
+***For Fiji:***  
+[**Fiji Area Lists Export**](#fiji-area-lists-export)
+Script for Fiji to export TrakEM2 area lists as Wavefront (.obj) files and optionally view in 3D.
+
+[**Generate 3D Image Stacks**](#generate-3d-image-stacks)
+Macro for Fiji to creates image stacks in the X and Y dimensions, given an original image stack.
+
+***For IMOD:***  
 [**IMOD to Blender**](#imod-to-blender)
 A pipeline for importing IMOD meshes into Blender.
 <br><br>
 
-
-# Fiji Area Lists Export
-
-Script for [Fiji](https://fiji.sc/) to export TrakEM2 area lists as Wavefront (.obj) files. Optionally will display all 3D objects in Meshlab or OBJ Viewer automatically upon export, for efficient inspection. This script is meant to replace the functionality of the old 3D Viewer, and is an extension of the script to generate 3D meshes found [here](https://imagej.net/TrakEM2_Scripting).
-
-[Meshlab](http://www.meshlab.net/#download) or [OBJ Viewer](http://timmaxwell.org/pages/objviewer/index.html) must already be installed in order for the automatic display to work.
-
-* In Fiji, go to File - Open and navigate to the Fiji_script_export_area_list_to_obj.py script file.  
-* With TrakEM2 open, in the "Z space" tab, select the area lists you want to export.  
-* In the text of the script itself, define:
-  * **resample**: the sampling resolution.  When this is low (eg 1.0), the computation time can be very slow.  We recommend that you start with a value like 3 or 10.  
-  * **filepath**: the folder where you would like the exported .obj files to be saved.  
-  * If you would like the 3D objects to be viewed automatically in Meshlab or in OBJ Viewer once they are created, define **open_in_meshlab** or **open_in_OBJ_Viewer** to be "yes" or "no", and also define **my_operating_system**.  This option is currently only available for "mac" or "linux".  
-* Click "Run" under the script.  Depending on the sampling resolution and the number and size of objects being exported, this may take a couple minutes.
-
-<p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/fiji_obj_export_screenshot.png" />
-</p>
-<br>
-
-
-# Generate 3D Image Stacks
-
-Macro for [Fiji](https://fiji.sc/) that creates image stacks in the X and Y dimensions, given an original image stack (which we define to be stacked in the Z dimension).  
-*Contributed by Tom Boissonnet*
-
-<p align="center">
-<img height="300px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/3D_images.png" />
-</p>
-
-To use:  
-* Open the original image stack in Fiji (*File - Import - Image Sequence*)  
-* Open the Generate_3D_image_stacks.ijm macro file in Fiji  
-* Click "Run"  
-* Choose the desired location of the new image stack folders  
-* Confirm the voxel dimensions from the original imaging procedure  
-<br>
 
 
 # Parent-Child Tools
@@ -99,6 +65,45 @@ Previously part of the deprecated NeuroMorph Measurement Tools, provides an opti
 
 * **Update Object Name**:  Changes name of currently selected object to abide by the naming convention.
 <br>
+
+
+# Fiji Area Lists Export
+
+Script for [Fiji](https://fiji.sc/) to export TrakEM2 area lists as Wavefront (.obj) files. Optionally will display all 3D objects in Meshlab or OBJ Viewer automatically upon export, for efficient inspection. This script is meant to replace the functionality of the old 3D Viewer, and is an extension of the script to generate 3D meshes found [here](https://imagej.net/TrakEM2_Scripting).
+
+[Meshlab](http://www.meshlab.net/#download) or [OBJ Viewer](http://timmaxwell.org/pages/objviewer/index.html) must already be installed in order for the automatic display to work.
+
+* In Fiji, go to File - Open and navigate to the Fiji_script_export_area_list_to_obj.py script file.  
+* With TrakEM2 open, in the "Z space" tab, select the area lists you want to export.  
+* In the text of the script itself, define:
+  * **resample**: the sampling resolution.  When this is low (eg 1.0), the computation time can be very slow.  We recommend that you start with a value like 3 or 10.  
+  * **filepath**: the folder where you would like the exported .obj files to be saved.  
+  * If you would like the 3D objects to be viewed automatically in Meshlab or in OBJ Viewer once they are created, define **open_in_meshlab** or **open_in_OBJ_Viewer** to be "yes" or "no", and also define **my_operating_system**.  This option is currently only available for "mac" or "linux".  
+* Click "Run" under the script.  Depending on the sampling resolution and the number and size of objects being exported, this may take a couple minutes.
+
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/fiji_obj_export_screenshot.png" />
+</p>
+<br>
+
+
+# Generate 3D Image Stacks
+
+Macro for [Fiji](https://fiji.sc/) that creates image stacks in the X and Y dimensions, given an original image stack (which we define to be stacked in the Z dimension).  
+*Contributed by Tom Boissonnet*
+
+<p align="center">
+<img height="300px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/3D_images.png" />
+</p>
+
+To use:  
+* Open the original image stack in Fiji (*File - Import - Image Sequence*)  
+* Open the Generate_3D_image_stacks.ijm macro file in Fiji  
+* Click "Run"  
+* Choose the desired location of the new image stack folders  
+* Confirm the voxel dimensions from the original imaging procedure  
+<br>
+
 
 
 # IMOD to Blender
