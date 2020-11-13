@@ -5,11 +5,18 @@ An easy interface to show/hide/delete all children of an object and assign the p
 [**Bounding Boxes**](#bounding-boxes)
 Creates tight bounding boxes of selected objects and exports their dimensions.
 
+[**Quick Lengths**](#quick-lengths)
+*Documentation coming soon.*
+
+[**Object List**](#quick-lengths)
+*Documentation coming soon.*
+
 [**NeuroMorph Naming**](#neuromorph-naming)
 An interface for naming objects according to a naming convention developed for neural structures.
 
 [**Import Objects**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Import-Objects)
-Import object models from .obj files obtained through 3D image segmentation software into Blender.
+Import object models from .obj files obtained through 3D image segmentation software into Blender.  
+<br>
 
 ***For Fiji:***  
 [**Fiji Area Lists Export**](#fiji-area-lists-export)
@@ -63,6 +70,18 @@ Creates minimum bounding boxes for selected objects, and exports their dimension
   * A .csv file will be exported to the location defined by the user in the tool.  This file will contain the maximum, middle, and minimum lengths of each bounding box.  In order to help detect long objects, the tool also provides two further measurements:
     * The ratio of the maximum length to the average value of the middle and minimum lengths.
     * The volume of the mesh contained inside the bounding box.  This value is only meaningful if the mesh is clean (that is, a "manifold", non-self-intersecting water-tight object); more information about cleaning meshes can be found [here](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Centerlines-and-Cross-Sections#clean-mesh-for-processing).
+<br>
+
+
+# Quick Lengths
+
+*Documentation coming soon.*  
+<br>
+
+
+# Object List
+
+*Documentation coming soon.*  
 <br>
 
 
