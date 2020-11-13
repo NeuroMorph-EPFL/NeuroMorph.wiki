@@ -2,9 +2,9 @@ This module is used to import one or many object models from .obj files obtained
 
 See the [**Presetting Measurement Units from TrakEM2 and ilastik**](#presetting-measurement-units-from-trakem2-and-ilastik) section below for information specific to these software tools.
 
-The import procedure allows the objects to be remeshed and rescaled according to user needs.  Remeshing can smooth and downsample an input mesh, making it more manageable for real-time operations.  The rescaling ensures that the Blender units corresponds to the correct measurement scale, which in the intended application is usually microns.
+The import procedure allows the objects to be remeshed and rescaled according to user needs.  Remeshing can smooth and downsample an input mesh, making it more manageable for real-time operations.  The rescaling ensures that the Blender units correspond to the correct measurement scale, which in the intended application is usually microns.
 
-The use of this module is not required to use the rest of the NeuroMorph toolkit.  However, its use ensures appropriate mesh scaling which is important for obtaining measurements in the correct units and for correctly overlying images from the original image stack onto the imported mesh objects.  
+The use of this module is not required in order to use the rest of the NeuroMorph toolkit.  However, its use ensures appropriate mesh scaling which is important for obtaining measurements in the correct units and for correctly overlaying images from the original image stack onto the imported mesh objects.  
 <br>
 
 
