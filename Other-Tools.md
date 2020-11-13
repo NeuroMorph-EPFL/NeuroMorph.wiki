@@ -48,10 +48,11 @@ An easy interface to show/hide/select/delete all children of an object and assig
 # Bounding Boxes
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/bounding_box_panel.png" />
+<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/bounding_box_panel.png" />
+<img align="top" height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/bb_mitos.png" />
 </p>
 
-Creates tight bounding boxes for selected objects, and exports their dimensions.
+Creates minimum bounding boxes for selected objects, and exports their dimensions.
 * **Input**:  one selected object, which can be any of the following:
   * A single object
   * An object with many children:  the tool will find the bounding boxes of all the children, and ignore the parent.
