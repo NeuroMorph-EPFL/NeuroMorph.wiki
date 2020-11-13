@@ -23,6 +23,8 @@
 * [**Other Tools**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools)
   * [Parent-Child Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#parent-child-tools)
   * [Bounding Boxes](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#bounding-boxes)
+  * [Quick Lengths](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#quick-lengths)
+  * [Object List](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#object-list)
   * [NeuroMorph Naming](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#neuromorph-naming)
   * [Import Objects](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Import-Objects)  
   * [Fiji Area Lists Export](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#fiji-area-lists-export)  
