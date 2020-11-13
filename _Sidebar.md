@@ -21,10 +21,11 @@
   * [Proximity Analysis](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Proximity-Analysis#proximity-analysis)
   * [Sphere to Surface Distances](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Proximity-Analysis#sphere-to-surface-distances)
 * [**Other Tools**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools)
+  * [Parent-Child Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#parent-child-tools)
+  * [Bounding Boxes](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#bounding-boxes)
+  * [NeuroMorph Naming](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#neuromorph-naming)
   * [Import Objects](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Import-Objects)  
   * [Fiji Area Lists Export](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#fiji-area-lists-export)  
-  * [Parent-Child Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#parent-child-tools)
-  * [NeuroMorph Naming](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#neuromorph-naming)
   * [Generate 3D Image Stacks](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#generate-3d-image-stacks)
   * [IMOD to Blender](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#imod-to-blender)
   
