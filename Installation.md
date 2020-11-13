@@ -1,22 +1,26 @@
 ## Installing
 
-After installing [Blender](https://www.blender.org/) version 2.80 or higher,
+After installing [Blender](https://www.blender.org/) version 2.80 or higher (preferably 2.83 LTS),
 
-* Download the desired NeuroMorph add-ons (".py" files) from the [NeuroMorph GitHub page](https://github.com/NeuroMorph-EPFL/NeuroMorph).  To download all tools, click on the green "Code" button at the top of the GitHub page and "Download ZIP".
+* Download the desired NeuroMorph add-ons (".py" files) from the [NeuroMorph GitHub page](https://github.com/NeuroMorph-EPFL/NeuroMorph).  To download all tools, click on the green "Code" button at the top of the GitHub page and "Download ZIP".  Unzip this file on your computer.
 
-* Open Blender and go to *Preferences*, either form the *Edit* menu, or from the *Preferences* editor panel.
+* Open Blender and go to *Preferences*, either form the *Edit* menu, or from the Editor Type selector.  This is what the *Preferences* panel looks like:
+
+<p align="left">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/preferences_panel.png" />  
+</p>
 
 * Click on the *Add-ons* button on the left.
 
 * Click *Install* at the top.
 
-* Navigate to the folder that contains the downloaded ".py" add-on files. Select one add-on file and click *Install Add-on*.
+* Navigate to the **NeuroMorph_Blender_2.8** folder on your computer that you just downloaded.  This contains the ".py" add-on files. Select one add-on file and click *Install Add-on*.
 
 * In the drop-down, select *User* (not *All*).
 
 * Tick the check box next to the add-on.
 
-* Repeat for each add-on.  Note: to see a list of all add-ons installed, you might need to delete the contents of the search box.
+* Repeat for each add-on you wish you use.  Note: to see a list of all add-ons installed, you might need to delete the contents of the search box.
 
 * The add-ons will appear in the NeuroMorph tab in the upper right of the Blender interface.  You first need to expand the tools:
 
@@ -33,4 +37,4 @@ To install a newer version of an add-on, first remove the previous version:
 
 * Click on the arrow to the left of the tick box for the add-on, then click *Remove*.
 
-Then re-install the ".py" add-on file as above.
+Then re-install the ".py" add-on file as above, starting by clicking *Install*.
