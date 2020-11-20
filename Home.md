@@ -11,6 +11,7 @@ Use the navigation bar on the right to view the documentation for the 5 NeuroMor
 * [**Centerlines and Cross Sections**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Centerlines-and-Cross-Sections)
 * [**Proximity Analysis**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Proximity-Analysis)   
 * [**Other Tools**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools)  
+* [**Non-Blender Tools**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Non-Blender-Tools)
 <br>
 
 **Publications:**
