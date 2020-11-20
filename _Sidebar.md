@@ -27,7 +27,7 @@
   * [Object List](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#object-list)
   * [NeuroMorph Naming](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#neuromorph-naming)
   * [Import Objects](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Import-Objects)  
-  * [Fiji Area Lists Export](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#fiji-area-lists-export)  
-  * [Generate 3D Image Stacks](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#generate-3d-image-stacks)
-  * [IMOD to Blender](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#imod-to-blender)
-  
+* [**Non-Blender Tools**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Non-Blender-Tools)
+  * [Fiji Area Lists Export](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Non-Blender-Tools#fiji-area-lists-export)  
+  * [Generate 3D Image Stacks](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Non-Blender-Tools#generate-3d-image-stacks)
+  * [IMOD to Blender](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Non-Blender-Tools#imod-to-blender)
