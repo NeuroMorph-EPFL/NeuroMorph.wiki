@@ -1,4 +1,3 @@
-***For Blender:***  
 [**Parent-Child Tools**](#parent-child-tools)
 An easy interface to show/hide/delete all children of an object and assign the parent of selected objects.
 
