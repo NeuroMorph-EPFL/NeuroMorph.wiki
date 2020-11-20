@@ -1,0 +1,81 @@
+***For Fiji:***  
+[**Fiji Area Lists Export**](#fiji-area-lists-export)
+Script for Fiji to export TrakEM2 area lists as Wavefront (.obj) files and optionally view in 3D.
+
+[**Generate 3D Image Stacks**](#generate-3d-image-stacks)
+Macro for Fiji to creates image stacks in the X and Y dimensions, given an original image stack.
+
+***For IMOD:***  
+[**IMOD to Blender**](#imod-to-blender)
+A pipeline for importing IMOD meshes into Blender.
+<br><br>
+
+
+
+# Fiji Area Lists Export
+
+Script for [Fiji](https://fiji.sc/) to export TrakEM2 area lists as Wavefront (.obj) files. Optionally will display all 3D objects in Meshlab or OBJ Viewer automatically upon export, for efficient inspection. This script is meant to replace the functionality of the old 3D Viewer, and is an extension of the script to generate 3D meshes found [here](https://imagej.net/TrakEM2_Scripting).
+
+[Meshlab](http://www.meshlab.net/#download) or [OBJ Viewer](http://timmaxwell.org/pages/objviewer/index.html) must already be installed in order for the automatic display to work.
+
+* In Fiji, go to File - Open and navigate to the Fiji_script_export_area_list_to_obj.py script file.  
+* With TrakEM2 open, in the "Z space" tab, select the area lists you want to export.  
+* In the text of the script itself, define:
+  * **resample**: the sampling resolution.  When this is low (eg 1.0), the computation time can be very slow.  We recommend that you start with a value like 3 or 10.  
+  * **filepath**: the folder where you would like the exported .obj files to be saved.  
+  * If you would like the 3D objects to be viewed automatically in Meshlab or in OBJ Viewer once they are created, define **open_in_meshlab** or **open_in_OBJ_Viewer** to be "yes" or "no", and also define **my_operating_system**.  This option is currently only available for "mac" or "linux".  
+* Click "Run" under the script.  Depending on the sampling resolution and the number and size of objects being exported, this may take a couple minutes.
+
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/fiji_obj_export_screenshot.png" />
+</p>
+<br>
+
+
+# Generate 3D Image Stacks
+
+Macro for [Fiji](https://fiji.sc/) that creates image stacks in the X and Y dimensions, given an original image stack (which we define to be stacked in the Z dimension).  
+*Contributed by Tom Boissonnet*
+
+<p align="center">
+<img height="300px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/3D_images.png" />
+</p>
+
+To use:  
+* Open the original image stack in Fiji (*File - Import - Image Sequence*)  
+* Open the Generate_3D_image_stacks.ijm macro file in Fiji  
+* Click "Run"  
+* Choose the desired location of the new image stack folders  
+* Confirm the voxel dimensions from the original imaging procedure  
+<br>
+
+
+
+# IMOD to Blender
+
+These instructions describe how to move an [IMOD](http://bio3d.colorado.edu/imod/) model into Blender for use with NeuroMorph tools.  
+*Contributed by Tom Boissonnet*
+
+* In IMOD, set the pixel scales.
+  * ex: if 10nm in X,Y and 16nm in Z -> X:1  Y:1  Z:1.6
+
+* These three steps generate an .obj file from your IMOD mesh, and must be executed in the same console you usually use to launch IMOD.
+
+  * Move to the directory where your imod project is located:  
+    ```cd c:\MyFolders\NotSameAsYou\imodProject\```
+
+  * Execute the following command to generate the mesh of your model.  WARNING: It modifies the way your model is represented in IMOD. Save a copy of the original project.  Documentation [here](http://bio3d.colorado.edu/imod/doc/man/imodmesh.html).  
+    ```imodmesh.exe nameOfMyModel.imod```
+
+  * Execute the following command to export the IMOD model into obj files (importable with NeuroMorphTools).  Documentation [here](http://bio3d.colorado.edu/imod/doc/man/imod2obj.html).  
+    ```imod2obj.exe nameOfMyModel.imod newObjFileName.obj```
+
+* The imported .obj file will be mirrored in the Y axis in Blender. This can be corrected using the python script **correct_Y_mirroring.py** (provided on the NeuroMorph github page), which should be placed in the same directory as the .obj file.
+
+  * Ensure python is installed on your machine (should be the case if you are running Blender).
+  * Determine the height of your image stack in pixels, and divide by 2 to obtain the Y axis value for mirroring, ex: 450 pixels.
+  * Execute the following command in the console from the same directory of the .obj file, where 
+    * objFileName.obj is the exported IMOD file to transform
+    * resultFile.obj is the corrected file to use in Blender
+    * 450 is your calculated Y axis value for mirroring.  
+    ```python correct_Y_mirroring.py objFileName.obj resultFile.obj 450```
