@@ -46,7 +46,10 @@ An easy interface to show/hide/select/delete all children of an object and assig
 <img align="top" height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/bb_mitos.png" />
 </p>
 
-Creates minimum bounding boxes for selected objects, and exports their dimensions.
+Creates minimum bounding boxes for selected objects, and exports their dimensions.  
+
+*Note: The tool provides tight bounding boxes for all objects that are physically distinct in space.  However, if some input objects overlap (as can be the case for example when importing a large collection mitochondria), those objects whose geometries intersect in space will be contained within a single bounding box.  Users can fix this by editing the meshes beforehand so that the objects are physically separated.*  
+
 * **Input**:  one selected object, which can be any of the following:
   * A single object
   * An object with many children:  the tool will find the bounding boxes of all the children, and ignore the parent.
