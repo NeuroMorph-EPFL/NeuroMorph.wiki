@@ -33,7 +33,7 @@ Script for [Fiji](https://fiji.sc/) to export TrakEM2 area lists as Wavefront (.
 * Click "Run" under the script.  Depending on the sampling resolution and the number and size of objects being exported, this may take a couple minutes.
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/fiji_obj_export_screenshot.png" />
+<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/fiji_obj_export_screenshot.png" />
 </p>
 <br>
 
@@ -44,7 +44,7 @@ Macro for [Fiji](https://fiji.sc/) that creates image stacks in the X and Y dime
 *Contributed by Tom Boissonnet*
 
 <p align="center">
-<img height="300px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/3D_images.png" />
+<img height="300px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/3D_images.png" />
 </p>
 
 To use:  
@@ -61,7 +61,7 @@ To use:
 An easy interface to show/hide/select/delete all children of an object and assign the parent of selected objects.
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/parentchildtools_2.79.png" />
+<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/parentchildtools_2.79.png" />
 </p>
 
 * **Show Children**:  Make visible all children of active object.
@@ -80,7 +80,7 @@ An easy interface to show/hide/select/delete all children of an object and assig
 # NeuroMorph Naming
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/naming_2.79.png" />
+<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/naming_2.79.png" />
 </p>
 
 Previously part of the deprecated NeuroMorph Measurement Tools, provides an optional interface for naming objects according to a naming convention developed for neural structures that depends on the object type and numerical index. The object type options are:
