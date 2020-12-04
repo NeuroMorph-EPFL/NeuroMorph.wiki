@@ -3,8 +3,8 @@ The [**3D Drawing**](#navigating-with-the-image-stack-ladder) module allows the 
 The [**Retrieve Object from Image**](#retrieve-object-from-image) module is an additional tool to aid in scene exploration and connectivity analysis when there are many hidden objects in the scene.
 
 <p align="center">
-<img align="top" height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/annotations.png" />  
-<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/3D_drawing_panel.png" /> 
+<img align="top" height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/annotations.png" />  
+<img align="top" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/3D_drawing_panel.png" /> 
 </p>
 <br>
 
@@ -14,7 +14,7 @@ The [**Retrieve Object from Image**](#retrieve-object-from-image) module is an a
 This tool allows the user to load, scroll through, and draw on images in 3D image stacks.  A standard image stack (images in the X-Y plane are stacked in the Z dimension) must always be loaded; X- and Y- stacks can optionally also be used.  The tool will create a red "Image Stack Ladder" object, which is a column the height of the image stack, with a vertex in the ladder for every image plane.  This object allows the user to navigate through the images by clicking on any vertex and displaying the image at that point.  Once an image is loaded, the stack can be scrolled through with the mouse scroll wheel.
 
 <p align="center">
-<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/ISL1.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/ISL2.png" /> 
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/ISL1.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/ISL2.png" /> 
 </p>
 <br>
 
@@ -24,7 +24,7 @@ This tool allows the user to load, scroll through, and draw on images in 3D imag
 **Note:**  Images will only be displayed when Blender's *Viewport Shading* is set to "Material Preview" or "Render Preview", which can be set in the upper right corner of the 3D Viewport.  We recommend to use NeuroMorph in the "Material Preview" mode.
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/viewport_shading_circled.png" /> 
+<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/viewport_shading_circled.png" /> 
 </p>
 
 
@@ -57,7 +57,7 @@ Quickly measure lengths on a single image or across many images in the image sta
 * Segment lengths can be exported by clicking **Export Segments Lengths**.
 
 <p align="center">
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/segment_measure1.png" /> <img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/segment_measure2.png" /> 
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/segment_measure1.png" /> <img height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/segment_measure2.png" /> 
 </p>
 <br>
 
@@ -76,7 +76,7 @@ Place spheres of any size on images with a single click.
 * **Coarse Markers**:  Create coarse marker spheres that use fewer vertices; keep this checked for scenes with many markers.
 
 <p align="center">
-<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/marking_vesicles1.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/marking_vesicles2.png" /> 
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/marking_vesicles1.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/marking_vesicles2.png" /> 
 </p>
 <br>
 
@@ -92,7 +92,7 @@ Draw curves on an image, combine several curves into a surface.
   * From scroll mode both *ctrl-d* and simply *d* will work.
 
 <p align="center">
-<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp_drawing.png" />
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Gp_drawing.png" />
 </p>
 
 * **Use This Curve**:  Once you are satisfied with the drawn curve, click to convert drawn curve to Blender mesh object curve.
@@ -100,7 +100,7 @@ Draw curves on an image, combine several curves into a surface.
   * From scroll mode, this happens automatically as soon as you release the mouse click after drawing a curve.
 
 <p align="center">
-<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp1.png" />
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Gp1.png" />
 </p>
 
 * **Drawing Precision**:  Adjust number of points to use when creating curves and surfaces (points per image length, eg 500).  For large images, this value must be increased.
@@ -110,7 +110,7 @@ Draw curves on an image, combine several curves into a surface.
 * **Construct Mesh Surface from Curves**:  Select several mesh curves, then click this button to combine them into a single smooth mesh surface.  For a smoother surface, use more individual curves.
 
 <p align="center">
-<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp2.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Gp3.png" />
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Gp2.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Gp3.png" />
 </p>
 <br>
 
@@ -124,7 +124,7 @@ Draw curves on an image, combine several curves into a surface.
 * Select all curves and click **Construct Mesh Surface from Curves** as before. 
 
 <p align="center">
-<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Hole1.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Hole2.png" />
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Hole1.png" /> <img height="250px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Hole2.png" />
 </p>
 <br>
 
@@ -138,7 +138,7 @@ Draw curves on an image, combine several curves into a surface.
 * The tool cannot handle branching tubes at this time.
 
 <p align="center">
-<img height="150px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/mito_curves.png" /> <img height="150px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/mito_surface.png" />
+<img height="150px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/mito_curves.png" /> <img height="150px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/mito_surface.png" />
 </p>
 <br>
 
@@ -169,7 +169,7 @@ Select a grid point on an image and make visible any objects in the scene that c
 * **Display Object at Selected Vertex**:  Makes visible all objects that contain the currently selected grid point(s) (in Edit mode).  If objects are stored in separate layers, they will be made visible in their respective layers.  (It is not recommended to click this button with the entire grid highlighted.)
 
 <p align="center">
-<img height="270px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Imagegrid_highlighted.png" /> <img height="270px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Objectretrieved.png" />
+<img height="270px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Imagegrid_highlighted.png" /> <img height="270px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Objectretrieved.png" />
 </p>
 
 * **Show Names**:  Displays the names of currently selected objects in the scene and their child objects.
