@@ -3,8 +3,8 @@ This module processes centerlines of tubular structures, such as axons, as gener
 VMTK is only able to generate centerlines of "clean" meshes.  This add-on provides a tool to help clean meshes in Blender, but meshes with significant non-manifold self-intersecting regions may require non-trivial manual adjustments.  Alternately, an approximate centerline may be constructed by hand, and the functions of this add-on will still work.
 
 <p align="center">
-<img align="top" height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Centerline_crosssections.png" /> 
-<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_panel_2.79.png" /> 
+<img align="top" height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Centerline_crosssections.png" /> 
+<img align="top" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/centerline_panel_2.79.png" /> 
 </p>
 
 # Clean Mesh for Processing
@@ -42,7 +42,7 @@ Click **Load Centerline from vtp**, navigate to the "centerline.vtp" file, click
   * Extend the centerline by hand using standard Blender functionality, making sure that the centerline points are roughly evenly spaced, and remain inside the mesh.  See the [Create a Centerline by Hand](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Centerlines-and-Cross-Sections#3-create-a-centerline-by-hand) section below.  Once the desired centerline is achieved, **Update Centerline** must be clicked.  
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Centerline_bright.png" />
+<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Centerline_bright.png" />
 </p>
 <br>
 
@@ -50,25 +50,25 @@ Click **Load Centerline from vtp**, navigate to the "centerline.vtp" file, click
 
 With the tubular structure in Edit mode, select a point near each end of the object.  It is best to choose points not on the very tips of the ends, but instead points near the end on the long surface.
 <p align="center">
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx1.png" />
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/centerline_approx1.png" />
 </p>
 
 Click **Approximate Centerline**.  This function will create a coarse approximation of a centerline using a quarter of the current **Number of Centerline Points**, so this value should be increased or decreased for long or short structures.  Processing may take a couple minutes.
 <p align="center">
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx2.png" />
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/centerline_approx2.png" />
 </p>
 
 * *Handling Mesh Intersections:* All vertices of the centerline approximation will lie inside the mesh.  However, it is possible that some edges connecting these vertices will intersect the mesh.  If this happens, the tool will detect these intersections and place a red ball at the center of each edge that intersects the mesh, for the user to inspect.  These marker balls are called "Edge Intersects Mesh Near Here" in the Blender Outliner.  If any such balls exist, the user should adjust the approximate centerline as necessary so that it lies completely inside the mesh, and then delete these marker balls.
   * For long axons, increasing the **Number of Centerline Points** will result in fewer edges intersecting the mesh.
 <p align="center">
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/edge_mesh_intersect.png" /> <br>
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx_fix1.png" />
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx_fix2.png" />
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/edge_mesh_intersect.png" /> <br>
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/centerline_approx_fix1.png" />
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/centerline_approx_fix2.png" />
 </p>
 
 * *Updating After Manual Adjustment:* If the approximate centerline has been adjusted by hand, click **Update Approx. Centerline** to add more points to approximately equal the desired **Number of Centerline Points** (which will then be updated), and smooth the curve, so that it is ready for further analysis.  If no adjusting was necessary, the tool will have already done this step automatically, and this button should not be clicked again.
 <p align="center">
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/centerline_approx_fix3.png" />
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/centerline_approx_fix3.png" />
 </p>
 <br>
 
@@ -96,8 +96,8 @@ Select a mesh and its corresponding centerline object, then click **Get Cross-se
 * This function uses the **Search Radius around Centerline Point** to determine the size of the planes it generates perpendicular to the centerline, whose intersections with the mesh result in the cross-sectional areas.  This value should generally be at least twice the expected maximum radius of the tubular mesh.  When this value is too small, irregular geometry can result in the intersecting plane not reaching all the way from the centerline to the mesh in every direction, and the function will fail.  Using a value that is too large will significantly increase processing time.
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Centerline_crosssections_full.png" /> 
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/graph_SA.png" />
+<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Centerline_crosssections_full.png" /> 
+<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/graph_SA.png" />
 </p>
 <br>
 
@@ -116,8 +116,8 @@ Select a mesh object (assumed to be a number of possibly overlapping but distinc
 * This function only considers the centroid of each distinct object of the input mesh object.  Non-spherical objects can also be processed.  Distinct objects of the input mesh are determined using Blender's "Separate - By loose parts" function.
 
 <p align="center">
-<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/vesicle_proj.png" /> 
-<img height="250px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/graph_vscl_ctrline.png" />
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/vesicle_proj.png" /> 
+<img height="250px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/graph_vscl_ctrline.png" />
 </p>
 <br>
 
@@ -129,8 +129,8 @@ Select a mesh object (assumed to be a number of possibly distinct surface meshes
 The image on the right shows the individual polygons on a surface that would be projected to the highlighted centerline vertex.
 
 <p align="center">
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/syn_proj.png" /> 
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Proj_areas_straight_arrows.png" />
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/syn_proj.png" /> 
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Proj_areas_straight_arrows.png" />
 </p>
 <br>
 
@@ -161,7 +161,7 @@ The **Detect Boutons** button places colored spheres on centerline vertices whos
 * *Large cross-sectional radius*: If the maximum radius of the cross section at a vertex is greater than **Minimum Max Radius** (eg 0.2), then a *blue* sphere is placed at the centerline vertex.  The radius is measured from the centroid of the cross section (the average location of all its vertices) to each of its vertices separately, and the maximum radius is defined as the largest of these distances.
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Bouton_markers.png" />
+<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Bouton_markers.png" />
 </p>
 <br>
 
@@ -173,7 +173,7 @@ Extract a sub-region of an axon by selecting two points from the centerline to b
 * This tool uses the **Search Radius around Centerline Point** to determine the size of the planes it generates perpendicular to the centerline.  These planes are then joined into a box, and the the tool extracts the region of the axon mesh that is inside this box.  For particularly large boutons, the search radius value may need to be increased.
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Bouton_vol.png" />
+<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Bouton_vol.png" />
 </p>
 <br><br>
 
