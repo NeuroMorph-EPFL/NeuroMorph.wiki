@@ -27,7 +27,7 @@ Script for [Fiji](https://fiji.sc/) to export TrakEM2 area lists as Wavefront (.
 * Click "Run" under the script.  Depending on the sampling resolution and the number and size of objects being exported, this may take a couple minutes.
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/fiji_obj_export_screenshot.png" />
+<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/fiji_obj_export_screenshot.png" />
 </p>
 <br>
 
@@ -38,7 +38,7 @@ Macro for [Fiji](https://fiji.sc/) that creates image stacks in the X and Y dime
 *Contributed by Tom Boissonnet*
 
 <p align="center">
-<img height="300px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/3D_images.png" />
+<img height="300px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/3D_images.png" />
 </p>
 
 To use:  
