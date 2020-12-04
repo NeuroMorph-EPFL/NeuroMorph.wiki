@@ -27,6 +27,6 @@ Please visit the [**NeuroMorph project website**](http://neuromorph.epfl.ch) for
 <br>
 
 <p align="center">
-<img height="400px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/NeuroMorph_cropped.jpg" /> 
+<img height="400px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/NeuroMorph_cropped.jpg" /> 
 </p>
 
