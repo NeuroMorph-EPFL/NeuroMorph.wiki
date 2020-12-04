@@ -13,7 +13,7 @@ The [**Sphere to Surface Distances**](#sphere-to-surface-distances) tool compute
 * Enter the desired search distance as the **Max Distance**.  The computation will search for all distinct regions of the two object surfaces that are within this distance of each other.  See "d" in the image below.
 
 <p align="center">
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/proximity_close_d.png" />
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/proximity_close_d.png" />
 </p>
 
 ### Perform Calculation
@@ -28,12 +28,12 @@ The [**Sphere to Surface Distances**](#sphere-to-surface-distances) tool compute
 * All interacting sub-regions of the two input objects will be created as children of the original objects.  The objects are initially not visible, but can be viewed individually, or all made visible using the [NeuroMorph Parent-Child Tools](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#parent-child-tools).  For example, see pairs of interacting regions below.
 
 <p align="center">
-<img height="175px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/proximity_before.png" /> <img height="175px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/proximity_after.png" /> 
+<img height="175px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/proximity_before.png" /> <img height="175px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/proximity_after.png" /> 
 </p>
 
 <p align="center">
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/proximity_before_real.png" /> 
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/proximity_after_real.png" />
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/proximity_before_real.png" /> 
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/proximity_after_real.png" />
 </p>
 
 * The output .csv file contains a column with the names of the sub-regions of the first object (eg "ob1.001"), their surface areas, the corresponding regions of the second object (eg "ob2.027"), their surface areas, and the centroid of the two regions.
@@ -52,8 +52,8 @@ The [**Sphere to Surface Distances**](#sphere-to-surface-distances) tool compute
 This tool computes the closest distance from the center of each sphere (vesicle) to a mesh surface (synapse).
 
 <p align="center">
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/syn_vsc_light.png" /> 
-<img height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/graph_vscl_hist.png" />
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/syn_vsc_light.png" /> 
+<img height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/graph_vscl_hist.png" />
 </p>
 
 ### Set-up
