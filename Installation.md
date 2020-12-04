@@ -7,7 +7,7 @@ After installing [Blender](https://www.blender.org/) version 2.80 or higher (pre
 * Open Blender and go to *Preferences*, either form the *Edit* menu, or from the Editor Type selector.  This is what the *Preferences* panel looks like:
 
 <p align="left">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/preferences_panel.png" />  
+<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/preferences_panel.png" />  
 </p>
 
 * Click on the *Add-ons* button on the left.
@@ -25,8 +25,8 @@ After installing [Blender](https://www.blender.org/) version 2.80 or higher (pre
 * The add-ons will appear in the NeuroMorph tab in the upper right of the Blender interface.  You first need to expand the tools:
 
 <p align="left">
-<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/addon_loc1_circled.png" />  
-<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/addon_loc2_circled.png" /> 
+<img align="top" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/addon_loc1_circled.png" />  
+<img align="top" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/addon_loc2_circled.png" /> 
 </p>
 
 
