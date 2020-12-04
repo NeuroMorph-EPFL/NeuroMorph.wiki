@@ -8,7 +8,7 @@ Creates tight bounding boxes of selected objects and exports their dimensions.
 Export the lengths measured by the built-in Blender measure tool.
 
 [**Object List**](#object-list)
-*Documentation coming soon.*
+Export a list of all objects in the scene, along with the names and counts of their child objects.
 
 [**NeuroMorph Naming**](#neuromorph-naming)
 An interface for naming objects according to a naming convention developed for neural structures.
@@ -78,7 +78,11 @@ Clicking on **Export Lengths** in the Quick Lengths panel will export these meas
 
 # Object List
 
-*Documentation coming soon.*  
+<p align="center">
+<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/export_obj_list_panel.png" />
+</p>
+
+Export a csv file that lists all objects in the scene as columns, with the names and counts of their child objects as rows.  For example, if an object has 20 child objects all named *bouton.xx*, the file will list "bouton" with a count of 20.  The tool only processes on the first level of the object hierarchy, so if a child object itself has children, these will not be counted.
 <br>
 
 
