@@ -24,7 +24,7 @@ Import object models from .obj files obtained through 3D image segmentation soft
 An easy interface to show/hide/select/delete all children of an object and assign the parent of selected objects.
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/parentchildtools.png" />
+<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/parentchildtools.png" />
 </p>
 
 * **Show Children**:  Make visible all children of active object.
@@ -42,8 +42,8 @@ An easy interface to show/hide/select/delete all children of an object and assig
 # Bounding Boxes
 
 <p align="center">
-<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/bounding_box_panel.png" />
-<img align="top" height="200px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/bb_mitos.png" />
+<img align="top" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/bounding_box_panel.png" />
+<img align="top" height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/bb_mitos.png" />
 </p>
 
 Creates minimum bounding boxes for selected objects, and exports their dimensions.  
@@ -66,8 +66,8 @@ Creates minimum bounding boxes for selected objects, and exports their dimension
 # Quick Lengths
 
 <p align="center">
-<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/quick_length_panel.png" />
-<img align="top" height="400px" src="https://raw.githubusercontent.com/NeuroMorph-EPFL/Images_for_Documentation/main/Images/quick_lengths_screenshot.png" />
+<img align="top" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/quick_length_panel.png" />
+<img align="top" height="400px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/quick_lengths_screenshot.png" />
 </p>
 
 Blender provides a tool to quickly measure lengths, it is the button seen in the bottom left of the screenshot above.  Using this tool, simply click and drag the cursor from one end of the object to be measured to the other, and release the mouse.  
@@ -79,7 +79,7 @@ Clicking on **Export Lengths** in the Quick Lengths panel will export these meas
 # Object List
 
 <p align="center">
-<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/export_obj_list_panel.png" />
+<img align="top" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/export_obj_list_panel.png" />
 </p>
 
 Export a csv file that lists all objects in the scene as columns, with the names and counts of their child objects as rows.  For example, if an object has 200 child objects all named *vesicle.xx*, the file will list "vesicle" with a count of 200.  The tool only processes on the first level of the object hierarchy, so if a child object itself has children, these will not be counted.  
@@ -89,7 +89,7 @@ Export a csv file that lists all objects in the scene as columns, with the names
 # NeuroMorph Naming
 
 <p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/naming.png" />
+<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/naming.png" />
 </p>
 
 Previously part of the deprecated NeuroMorph Measurement Tools, provides an optional interface for naming objects according to a naming convention developed for neural structures that depends on the object type and numerical index. The object type options are:
