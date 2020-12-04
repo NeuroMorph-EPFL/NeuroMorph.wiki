@@ -67,7 +67,7 @@ Creates minimum bounding boxes for selected objects, and exports their dimension
 
 <p align="center">
 <img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/quick_length_panel.png" />
-<img align="top" height="400px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/quick_lengths_screenshot.png" />
+<img align="top" height="400px" src="https://raw.githubusercontent.com/NeuroMorph-EPFL/Images_for_Documentation/main/Images/quick_lengths_screenshot.png" />
 </p>
 
 Blender provides a tool to quickly measure lengths, it is the button seen in the bottom left of the screenshot above.  Using this tool, simply click and drag the cursor from one end of the object to be measured to the other, and release the mouse.  
