@@ -1,8 +1,8 @@
 This module measures surface areas, volumes, and lengths of regions of meshes specified by a user-defined selection of vertices.  New objects are created as children of the original mesh object, and the measurements are stored in appropriate property variables of these children objects in the Geometry Properties panel of the Object context (bottom right of the Blender interface, see below for details).  Measurements can be exported into a .csv file that can be read by Excel.  
 
 <p align="center">
-<img align="top" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/measurements.png" /> 
-<img align="top" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Measurement_Tools_panel_2.79.png" />
+<img align="top" src ="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/measurements.png" /> 
+<img align="top" src ="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Measurement_Tools_panel_2.79.png" />
 </p>
 <br>
 
@@ -14,8 +14,8 @@ This module measures surface areas, volumes, and lengths of regions of meshes sp
 * Select the vertices of the subregion to be measured.  This can be done using the lasso select (shortcut: *ctrl - left click*) to drag the mouse to form a freehand selection area.  Non-visible vertices can be selected by disabling the ["limit selection to visible"](https://blenderartists.org/uploads/default/original/3X/9/2/927718e196fdc809ec34fcd5dd91da527f8bd1a1.jpeg) option in Blender at the bottom of the Blender interface in Edit Mode).  Vertices can be deselected by hitting the *a* key.
 
 <p align="center">
-<img height="170px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Select_lasso1.png" /> 
-<img height="170px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Select_lasso2.png" />
+<img height="170px" src ="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Select_lasso1.png" /> 
+<img height="170px" src ="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Select_lasso2.png" />
 </p>
 <br>
 
@@ -24,8 +24,8 @@ This module measures surface areas, volumes, and lengths of regions of meshes sp
   * **Volume**:  Measures the volume of the continuous regions defined by the current selected vertices.  Creates a new mesh object as a child of the active object called "name"_vol that consists of the selected vertices, and in addition, any additional vertices that are required to close any open holes of the selected region, as volume can only be defined on a closed mesh.  Provides both volume and surface area measurements, where the surface area includes the areas of the triangles required to close any open holes, so may be larger than the surface area found from the "Surface Area" button.
 
 <p align="center">
-<img height="200px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Openmesh.png" /> 
-<img height="200px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Closedmesh.png" />
+<img height="200px" src ="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Openmesh.png" /> 
+<img height="200px" src ="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Closedmesh.png" />
 </p>
 
   * **Both**:  Calls both Surface Area and Volume.
@@ -36,7 +36,7 @@ This module measures surface areas, volumes, and lengths of regions of meshes sp
 * The measured values are displayed in the "Geometry Properties" panel of the "Object" context in the Properties window (bottom right of the Blender interface).
 
 <p align="center">
-<img src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/ObjectProperties_cropped.png" />
+<img src ="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/ObjectProperties_cropped.png" />
 </p>
 <br>
 
@@ -51,13 +51,13 @@ Uncheck "Create Length Object" if you do not want to create a child object of ed
 * **Distance Between 2 Points**:  Length of line segment connecting two points in space (select two vertices, the click).  Child object will be called "name"_dist_3D_seg.  Example of two such segments seen here.
 
 <p align="center">
-<img height="250px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Distpath2.png" />
+<img height="250px" src ="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Distpath2.png" />
 </p>
 
 * **Shortest Distance on Mesh**:  Shortest path between two points through vertices on the mesh (select two vertices, the click).  Child object will be called "name"_dist_on_mesh.
 
 <p align="center">
-<img height="250px" src ="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/Distpath3.png" />
+<img height="250px" src ="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Distpath3.png" />
 </p>
 
 * **Length of Selected Edges**:  Total distance of all selected edges (select all desired edges or points to include, then click).  Child object will be called "name"_dist_edges.
