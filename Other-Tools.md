@@ -5,7 +5,7 @@ An easy interface to show/hide/delete all children of an object and assign the p
 Creates tight bounding boxes of selected objects and exports their dimensions.
 
 [**Quick Lengths**](#quick-lengths)
-*Documentation coming soon.*
+Export the lengths measured by the built-in Blender measure tool.
 
 [**Object List**](#object-list)
 *Documentation coming soon.*
@@ -65,7 +65,14 @@ Creates minimum bounding boxes for selected objects, and exports their dimension
 
 # Quick Lengths
 
-*Documentation coming soon.*  
+<p align="center">
+<img align="top" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/quick_length_panel.png" />
+<img align="top" height="400px" src="https://github.com/NeuroMorph-EPFL/NeuroMorph/blob/master/Images/quick_lengths_screenshot.png" />
+</p>
+
+Blender provides a tool to quickly measure lengths, it is the button seen in the bottom left of the screenshot above.  Using this tool, simply click and drag the cursor from one end of the object to be measured to the other, and release the mouse.  
+
+Clicking on **Export Lengths** in the Quick Lengths panel will export these measurements to a csv file.  The length and endpoints of the measurements will be exported.  If a measurement is further divided, these divisions will be ignored.  
 <br>
 
 
