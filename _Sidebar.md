@@ -7,7 +7,6 @@
 * [**3D Drawing**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing)  
   * [Mark Points on Images](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing#mark-points-on-images)
   * [Draw Surfaces on Images](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing#draw-surfaces-on-images)
-  * [Retrieve Object from Image](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing#retrieve-object-from-image)
 * [**Measurement Tools**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Measurement-Tools)  
   * [Surface Area and Volume Measurements](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Measurement-Tools#surface-area-and-volume-measurements)
   * [Length Measurements](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Measurement-Tools#length-measurements)
