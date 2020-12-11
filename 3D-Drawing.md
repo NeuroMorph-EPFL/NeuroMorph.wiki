@@ -1,6 +1,5 @@
-The [**3D Drawing**](#navigating-with-the-image-stack-ladder) module allows the user to scroll through images stacks in all 3 dimensions, quickly measure segment lengths, place spherical markers (vesicles) on images in 3D, and draw curves on images that can be constructed into both open surfaces (synapses) and closed surfaces (mitochondria) in 3D. Open surfaces with holes can also be constructed.
+This module allows the user to scroll through images stacks in all 3 dimensions, quickly measure segment lengths, place spherical markers (vesicles) on images in 3D, and draw curves on images that can be constructed into both open surfaces (synapses) and closed surfaces (mitochondria) in 3D. Open surfaces with holes can also be constructed.
 
-The [**Retrieve Object from Image**](#retrieve-object-from-image) module is an additional tool to aid in scene exploration and connectivity analysis when there are many hidden objects in the scene.
 
 <p align="center">
 <img align="top" height="200px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/annotations.png" />  
@@ -152,30 +151,3 @@ Draw curves on an image, combine several curves into a surface.
 *Notes:*
 * *The color material created from the Add Transparency button will be visible in all Viewport Shading modes. As [described above](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing#display-images-from-an-image-stack), we recommend using the "Material Preview" mode with all NeuroMorph tools.*
 * *This tool can be used to update old color materials to Blender 2.8, or to extend colors to other material shading modes.*
-
-<br>
-<br>
-
-
-
-# Retrieve Object from Image
-
-Select a grid point on an image and make visible any objects in the scene that contain that point.
-
-<p align="center">
-<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/retrieve_object_panel.png" /> 
-</p>
-
-*Note: this addon is found in the "Other Tools" folder, but it is intended to be used with the images loaded from the NeuroMorph 3D Drawing tool.*
-
-* **Display Grid**:  Overlays a grid of **nx** by **ny** points on the active image.  (For images from the X or Y image stacks, **nz** is also used.)
-
-* **Display Object at Selected Vertex**:  Select one or several grid points (from Edit mode), then click this button.  This will make visible all objects in the scene that contain the currently selected grid point(s).  (It is not recommended to click this button with the entire grid highlighted.)
-
-<p align="center">
-<img height="270px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Imagegrid_highlighted.png" /> <img height="270px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Objectretrieved.png" />
-</p>
-
-* **Show Name**:  Display the name of currently selected object.
-
-* **Hide All Names**:  Hide all displayed names.
