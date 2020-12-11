@@ -121,7 +121,7 @@ Select a grid point on an image and make visible any objects in the scene that c
 <img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/retrieve_object_panel.png" /> 
 </p>
 
-*Note: this addon is intended to be used with the images loaded from the NeuroMorph 3D Drawing tool.*
+*Note: this addon is intended to be used with the images loaded from the [NeuroMorph 3D Drawing](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing) tool.*
 
 * **Display Grid**:  Overlays a grid of **nx** by **ny** points on the active image.  (For images from the X or Y image stacks, **nz** is also used.)
 
