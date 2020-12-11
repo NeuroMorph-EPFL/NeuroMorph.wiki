@@ -26,6 +26,7 @@
   * [Quick Lengths](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#quick-lengths)
   * [Object List](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#object-list)
   * [NeuroMorph Naming](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#neuromorph-naming)
+  * [Retrieve Object from Image](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Other-Tools#retrieve-object-from-image)
   * [Import Objects](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Import-Objects)  
 * [**Non-Blender Tools**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Non-Blender-Tools)
   * [Fiji Area Lists Export](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Non-Blender-Tools#fiji-area-lists-export)  
