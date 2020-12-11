@@ -5,6 +5,8 @@
 
 #### Modules  
 * [**3D Drawing**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing)  
+  * [Display Images from an Image Stack](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing#display-images-from-an-image-stack)
+  * [Measure Segments from Scroll Mode](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing#measure-segments-from-scroll-mode)
   * [Mark Points on Images](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing#mark-points-on-images)
   * [Draw Surfaces on Images](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/3D-Drawing#draw-surfaces-on-images)
 * [**Measurement Tools**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Measurement-Tools)  
