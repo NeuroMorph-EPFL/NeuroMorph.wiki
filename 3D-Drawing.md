@@ -160,18 +160,22 @@ Draw curves on an image, combine several curves into a surface.
 
 # Retrieve Object from Image
 
-Select a grid point on an image and make visible any objects in the scene that contain that point that are currently hidden.
+Select a grid point on an image and make visible any objects in the scene that contain that point.
 
-*This tool has not yet been updated to Blender 2.8*
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/retrieve_object_panel.png" /> 
+</p>
+
+*Note: this addon is found in the "Other Tools" folder, but it is intended to be used with the images loaded from the NeuroMorph 3D Drawing tool.*
 
 * **Display Grid**:  Overlays a grid of **nx** by **ny** points on the active image.  (For images from the X or Y image stacks, **nz** is also used.)
 
-* **Display Object at Selected Vertex**:  Makes visible all objects that contain the currently selected grid point(s) (in Edit mode).  If objects are stored in separate layers, they will be made visible in their respective layers.  (It is not recommended to click this button with the entire grid highlighted.)
+* **Display Object at Selected Vertex**:  Select one or several grid points (from Edit mode), then click this button.  This will make visible all objects in the scene that contain the currently selected grid point(s).  (It is not recommended to click this button with the entire grid highlighted.)
 
 <p align="center">
 <img height="270px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Imagegrid_highlighted.png" /> <img height="270px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Objectretrieved.png" />
 </p>
 
-* **Show Names**:  Displays the names of currently selected objects in the scene and their child objects.
+* **Show Name**:  Display the name of currently selected object.
 
-* **Hide Names**: Hides the names of currently selected objects in the scene and their child objects.
+* **Hide All Names**:  Hide all displayed names.
