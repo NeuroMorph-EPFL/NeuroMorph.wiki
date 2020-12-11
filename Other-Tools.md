@@ -13,6 +13,9 @@ Export a list of all objects in the scene, along with the names and counts of th
 [**NeuroMorph Naming**](#neuromorph-naming)
 An interface for naming objects according to a naming convention developed for neural structures.
 
+[**Retrieve Object from Image**](#retrieve-object-from-image)
+Make hidden objects visible, to aid in scene exploration and connectivity analysis.
+
 [**Import Objects**](https://github.com/NeuroMorph-EPFL/NeuroMorph/wiki/Import-Objects)
 Import object models from .obj files obtained through 3D image segmentation software into Blender.  
 <br>
@@ -107,3 +110,28 @@ Previously part of the deprecated NeuroMorph Measurement Tools, provides an opti
 * "Synapse":  depends on the identity of the dendrite and the axon it connects, and also the identity of the dendritic spine and axonal bouton. For example, the name of an inhibitory synapse connecting spine 4 of dendrite 14 and bouton 2 of axon 23 will be syn_d14s4a23b2_I.
 
 * **Update Object Name**:  Changes name of currently selected object to abide by the naming convention.
+<br>  
+
+
+# Retrieve Object from Image
+
+Select a grid point on an image and make visible any objects in the scene that contain that point.
+
+<p align="center">
+<img src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/retrieve_object_panel.png" /> 
+</p>
+
+*Note: this addon is intended to be used with the images loaded from the NeuroMorph 3D Drawing tool.*
+
+* **Display Grid**:  Overlays a grid of **nx** by **ny** points on the active image.  (For images from the X or Y image stacks, **nz** is also used.)
+
+* **Display Object at Selected Vertex**:  Select one or several grid points (from Edit mode), then click this button.  This will make visible all objects in the scene that contain the currently selected grid point(s).  (It is not recommended to click this button with the entire grid highlighted.)
+
+<p align="center">
+<img height="270px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Imagegrid_highlighted.png" /> <img height="270px" src="https://github.com/NeuroMorph-EPFL/Images_for_Documentation/blob/main/Images/Objectretrieved.png" />
+</p>
+
+* **Show Name**:  Display the name of currently selected object.
+
+* **Hide All Names**:  Hide all displayed names.
+
