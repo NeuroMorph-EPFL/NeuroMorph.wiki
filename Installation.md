@@ -1,6 +1,6 @@
 ## Installing
 
-After installing [Blender](https://www.blender.org/) version 2.80 or higher (preferably 2.83 LTS),
+After installing Blender version 2.80 or higher (preferably [Blender 2.83 LTS](https://www.blender.org/download/lts/)),
 
 * Download the desired NeuroMorph add-ons (".py" files) from the [NeuroMorph GitHub page](https://github.com/NeuroMorph-EPFL/NeuroMorph).  To download all tools, click on the green "Code" button at the top of the GitHub page and "Download ZIP".  Unzip this file on your computer.
 
