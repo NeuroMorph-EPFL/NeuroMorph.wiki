@@ -1,6 +1,6 @@
 ## Download
 
-* Install Blender version 2.80 or higher (preferably [Blender 2.83 LTS](https://www.blender.org/download/lts/)).
+* Install Blender, preferably [Blender 2.83 LTS](https://www.blender.org/download/lts/) (Long Term Support version).
 
 * Download the NeuroMorph add-ons (".py" files) from the [NeuroMorph GitHub page](https://github.com/NeuroMorph-EPFL/NeuroMorph).  Click on the green "Code" button at the top of the GitHub page and "Download ZIP".  Unzip this file on your computer.  
 
@@ -25,7 +25,8 @@
 
 * Tick the check box next to the add-on.
 
-* Repeat for each add-on you wish you use.  Note: to see a list of all add-ons installed, you might need to delete the contents of the search box.
+* Repeat for each add-on you wish you use.  
+  * Note: to see a list of all add-ons installed, you might need to delete the contents of the search box.
 
 * The add-ons will appear in the NeuroMorph tab in the upper right of the Blender interface.  You first need to expand the tools:
 
